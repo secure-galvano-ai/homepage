@@ -72,6 +72,10 @@ BOOKING_URL_EN = (
 # (href, label) — the Erstgespraech-CTA is appended separately.
 NAV_LINKS = [
     ("leistungen.html", "Leistungen"),
+    # Seit 04.12.2026 (Stefan): Begleitung in die agentische KI als eigener Reiter direkt
+    # nach "Leistungen" -- das Thema ist das zweite Standbein neben der Datenauswertung.
+    # Sechs Eintraege plus Knopf; Hamburger-Grenze in base.css mitpruefen.
+    ("agentic-ai.html", "Agentic AI"),
     # "Demo" steht bewusst an zweiter Stelle: Reihenfolge nach der Kaufentscheidung --
     # was macht ihr, wie sieht das aus, wer seid ihr. Vier Eintraege plus CTA liegen im
     # empfohlenen Rahmen von vier bis sechs (31.08.2026).
@@ -91,6 +95,7 @@ NAV_LINKS = [
 FOOTER_LINKS = [
     ("Startseite", "index.html", False),
     ("Leistungen", "leistungen.html", False),
+    ("Agentic AI", "agentic-ai.html", False),
     ("Demo", "demo.html", False),
     ("Über mich", "ueber-mich.html", False),
     ("Ethik &amp; Werte", "ethik.html", False),
@@ -120,6 +125,8 @@ FOOTER_COPY = (
 PAGES = {
     "index.html": None,
     "leistungen.html": "leistungen.html",
+    # Seit 04.12.2026 (Stefan), nur deutsch -- nicht in PAIRS.
+    "agentic-ai.html": "agentic-ai.html",
     # Seit 31.08.2026 mit eigenem Nav-Eintrag (Stefan). Die Seite behaelt die
     # Navigation bewusst -- sie ist Teil der Website, keine bezahlte Landingpage,
     # bei der man die Nav entfernen wuerde.

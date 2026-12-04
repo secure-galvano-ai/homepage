@@ -23,5 +23,6 @@ Prerequisite for the analyses: process readings are recorded in a database syste
 
 - [English site](https://secure-galvano-ai.com/en/)
 - [About Stefan Maier](https://secure-galvano-ai.com/ueber-mich.html)
+- [Agentic AI (German)](https://secure-galvano-ai.com/agentic-ai.html): Guiding companies into agentic AI — AI agents read data from connected systems (mail, calendar, ERP, process data), prepare quotes, shift reports and KPIs, and a person reviews and releases. Introduced one process step at a time, with a self-defined harness (who may do what), human in the loop, EU data boundary and the EU AI Act in mind. Talks with live demo and workshops on request.
 - [Ethics & values](https://secure-galvano-ai.com/en/ethics.html): AI should relieve skilled workers and give them time for what matters — time saved goes to improvement, training and getting home on time, every job is kept, management and HR are involved from the start, people make the decision (human in the loop).
 - [Free 30-minute intro call](https://secure-galvano-ai.com/termin)
