@@ -14,7 +14,7 @@
    Fassung weiterleben. */
 "use strict";
 
-const LAGER = "aufgaben-77eafc5a996e";
+const LAGER = "aufgaben-257ec6af4191";
 const SEITE = "./";
 
 self.addEventListener("install", (e) => {
