@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI: KI-Agenten für Ihre Abläufe — secure galvano ai</title>
+    <meta name="description" content="KI-Agenten holen Daten aus Ihren Systemen, erstellen Angebote, Schichtberichte und Kennzahlen und legen sie zur Freigabe vor. Schritt für Schritt eingeführt.">
+    <link rel="canonical" href="https://secure-galvano-ai.com/agentic-ai.html">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:title" content="Agentic AI: KI-Agenten für Ihre Abläufe — secure galvano ai">
+    <meta property="og:description" content="Ein Ablauf nach dem anderen: KI-Agenten bereiten vor, der Mensch prüft und gibt frei. Beispiele aus Angebot und Produktion, mit Governance und Datenschutz.">
+    <meta property="og:image" content="https://secure-galvano-ai.com/assets/img/og-image.jpg">
+    <meta property="og:url" content="https://secure-galvano-ai.com/agentic-ai.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_AT">
+    <meta property="og:site_name" content="secure galvano ai">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Schriften vorladen (README § Regeln, die dauerhaft gelten: ohne Preload CLS 0,153).
+         crossorigin ist Pflicht, sonst laedt der Browser jede Schrift zweimal. -->
+    <link rel="preload" href="fonts/Montserrat-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Montserrat-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Montserrat-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/OpenSans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/OpenSans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="fonts/fonts.css" rel="stylesheet">
+    <link href="assets/css/base.css" rel="stylesheet">
+    <style>
+        /* Seite "Agentic AI" (Stefan, 04.12.2026). Aufbau und Bildsprache wie ethik.html
+           (page-hero, ew-*-Bausteine), kuerzer und mit mehr Abbildungen. Alle Abbildungen
+           sind Inline-SVG bzw. HTML in den Markenfarben -- keine Screenshots, keine Fotos. */
+        .page-hero {
+            padding: 140px 0 70px;
+            background: linear-gradient(165deg, var(--dunkelblau) 0%, var(--dunkelblau-mid) 60%, var(--blau-tint) 100%);
+            color: var(--weiss);
+            position: relative;
+            overflow: hidden;
+        }
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            top: -40%; right: -15%;
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .page-hero-content { position: relative; z-index: 1; max-width: 820px; }
+        .page-hero .section-label { color: var(--cyan-akzent); margin-bottom: 16px; }
+        .page-hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 20px; letter-spacing: -0.01em; }
+        .page-hero p { font-size: 1.05rem; color: rgba(255, 255, 255, 0.8); line-height: 1.75; max-width: 740px; }
+        .ag-hero-knoepfe { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+
+        .ew-section { padding: 80px 0; }
+        .ew-section.grau { background: var(--hellgrau); }
+        .ew-section .section-header { margin-bottom: 44px; }
+        .ew-section .section-header p { max-width: 680px; line-height: 1.7; }
+        .ew-text { color: var(--text-body); line-height: 1.8; font-size: 1.02rem; }
+        .ew-text p + p { margin-top: 16px; }
+        .ew-text a, .ew-karte a, .ag-text a { color: var(--schild-blau); text-decoration: underline; }
+
+        .ew-figur {
+            background: var(--weiss);
+            border: 1px solid var(--silber);
+            border-radius: 16px;
+            padding: 28px 28px 22px;
+            margin: 0;
+        }
+        .ew-figur svg { display: block; width: 100%; height: auto; }
+        .ew-figur figcaption { margin-top: 14px; font-size: 0.84rem; color: var(--text-light); line-height: 1.6; }
+        .ew-karten { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .ew-karte { background: var(--hellgrau); border-radius: 16px; padding: 28px; border-top: 3px solid var(--schild-blau); }
+        .ew-karte h3 { font-size: 1.08rem; color: var(--dunkelblau); margin-bottom: 12px; line-height: 1.35; display: flex; align-items: center; gap: 12px; }
+        .ew-karte h3 svg { flex-shrink: 0; width: 26px; height: 26px; stroke: var(--schild-blau); }
+        .ew-karte p { font-size: 0.93rem; color: var(--text-body); line-height: 1.7; }
+        .grau .ew-karte { background: var(--weiss); }
+
+        /* Prozesskette (HTML statt SVG: bricht am Handy senkrecht um) */
+        .ag-kette { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 34px; }
+        .ag-glied {
+            position: relative;
+            background: var(--weiss);
+            border: 1px solid var(--silber);
+            border-radius: 14px;
+            padding: 22px 16px 20px;
+            text-align: center;
+        }
+        .ag-glied:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 50%; right: -24px;
+            width: 12px; height: 12px;
+            border-top: 2.5px solid var(--schild-blau);
+            border-right: 2.5px solid var(--schild-blau);
+            transform: translateY(-50%) rotate(45deg);
+        }
+        .ag-icon {
+            width: 54px; height: 54px; margin: 0 auto 14px;
+            border-radius: 50%;
+            background: var(--hellgrau);
+            display: flex; align-items: center; justify-content: center;
+        }
+        .ag-icon svg { width: 26px; height: 26px; stroke: var(--schild-blau); }
+        .ag-glied h3 { font-size: 0.98rem; color: var(--dunkelblau); margin-bottom: 6px; line-height: 1.3; }
+        .ag-glied p { font-size: 0.86rem; color: var(--text-body); line-height: 1.55; }
+        .ag-glied.agent { border: 2px solid var(--schild-blau); }
+        .ag-glied.mensch { background: var(--dunkelblau); border-color: var(--dunkelblau); }
+        .ag-glied.mensch h3 { color: var(--weiss); }
+        .ag-glied.mensch p { color: rgba(255, 255, 255, 0.8); }
+        .ag-glied.mensch .ag-icon { background: rgba(255, 255, 255, 0.1); }
+        .ag-glied.mensch .ag-icon svg { stroke: var(--cyan-akzent); }
+        .ag-glied.frei .ag-icon svg { stroke: var(--logo-gruen); }
+        .ag-merksatz { max-width: 760px; margin: 36px auto 0; text-align: center; color: var(--text-body); line-height: 1.75; font-size: 1.02rem; }
+
+        /* Beispiele: Bild und Text im Wechsel */
+        .ag-beispiel { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+        .ag-beispiel + .ag-beispiel { margin-top: 64px; }
+        .ag-beispiel.umgekehrt .ew-figur { order: 2; }
+        .ag-kopf { font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--schild-blau); margin-bottom: 8px; }
+        .ag-text h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); color: var(--dunkelblau); margin-bottom: 14px; line-height: 1.3; }
+        .ag-text p { color: var(--text-body); line-height: 1.75; font-size: 0.98rem; }
+        .ag-liste { list-style: none; display: grid; gap: 8px; margin-top: 16px; }
+        .ag-liste li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.94rem; color: var(--text-body); line-height: 1.5; }
+        .ag-liste svg { flex-shrink: 0; width: 20px; height: 20px; margin-top: 1px; stroke: var(--logo-gruen); }
+
+        /* Abbildungen (SVG-Klassen) */
+        .ag-box { fill: var(--weiss); stroke: var(--silber); stroke-width: 1.5; }
+        .ag-box.hell { fill: var(--hellgrau); }
+        .ag-box.dunkel { fill: var(--dunkelblau); stroke: var(--dunkelblau); }
+        .ag-box.blau { fill: var(--schild-blau); stroke: var(--schild-blau); }
+        .ag-box.tint { fill: rgba(43, 94, 167, 0.14); stroke: var(--schild-blau); }
+        .ag-titel { fill: var(--dunkelblau); font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; font-size: 15px; }
+        .ag-unter { fill: var(--text-light); font-family: 'Open Sans', Arial, sans-serif; font-size: 13px; }
+        .ag-titel.w { fill: var(--weiss); }
+        .ag-unter.w { fill: rgba(255, 255, 255, 0.82); }
+        .ag-unter.c { fill: var(--cyan-akzent); }
+        .ag-zitat { fill: var(--dunkelblau); font-family: 'Open Sans', Arial, sans-serif; font-style: italic; font-size: 14px; }
+        .ag-nummer { fill: var(--schild-blau); font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; font-size: 26px; }
+        .ag-nummer.w { fill: var(--cyan-akzent); }
+        .ag-linie { fill: none; stroke: var(--schild-blau); stroke-width: 2; stroke-dasharray: 5 5; }
+        .ag-linie.grau { stroke: var(--silber); }
+        .ag-strich { fill: var(--silber); }
+        .ag-balken { fill: var(--schild-blau); }
+        .ag-kurve { fill: none; stroke: var(--schild-blau); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+        .ag-agent { fill: var(--dunkelblau); }
+        .ag-agent-ring { fill: none; stroke: var(--cyan-akzent); stroke-width: 2; stroke-dasharray: 4 4; }
+        .ag-agent-kern { fill: var(--cyan-akzent); }
+        .ag-pfeil { fill: var(--schild-blau); }
+        .ag-strich-icon { fill: none; stroke: var(--schild-blau); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+        /* Know-how: Bild und Text nebeneinander */
+        .ew-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .ag-abstand { margin-top: 40px; }
+
+        /* Vertrauen: vier Regeln */
+        .ag-regeln { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .ag-regel { background: var(--weiss); border: 1px solid var(--silber); border-left: 4px solid var(--schild-blau); border-radius: 12px; padding: 18px 22px; }
+        .ag-regel h3 { font-size: 1rem; color: var(--dunkelblau); margin-bottom: 6px; line-height: 1.35; }
+        .ag-regel p { font-size: 0.92rem; color: var(--text-body); line-height: 1.65; }
+        .ag-regel a { color: var(--schild-blau); text-decoration: underline; }
+
+        /* Abschluss */
+        .ew-abschluss { padding: 72px 0; background: var(--hellgrau); border-top: 1px solid var(--silber); text-align: center; }
+        .ew-abschluss h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); color: var(--dunkelblau); margin-bottom: 16px; }
+        .ew-abschluss p { color: var(--text-body); font-size: 1.02rem; line-height: 1.75; max-width: 680px; margin: 0 auto 28px; }
+        .ew-abschluss p a { color: var(--schild-blau); text-decoration: underline; }
+        .ew-abschluss .ew-klein { margin: 14px auto 0; font-size: 0.82rem; color: var(--text-light); }
+        .ag-knoepfe { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+        .btn-hell { background: var(--weiss); color: var(--dunkelblau); border: 1.5px solid var(--schild-blau); }
+        .btn-hell:hover { background: var(--schild-blau); color: var(--weiss); }
+
+        @media (max-width: 1000px) {
+            .ag-kette { grid-template-columns: 1fr; gap: 30px; max-width: 420px; margin: 0 auto; }
+            .ag-glied:not(:last-child)::after { top: auto; bottom: -21px; right: 50%; transform: translateX(50%) rotate(135deg); }
+            .ag-glied { display: grid; grid-template-columns: 54px 1fr; gap: 16px; align-items: center; text-align: left; }
+            .ag-icon { margin: 0; }
+        }
+        @media (max-width: 900px) {
+            .ew-section { padding: 60px 0; }
+            .ag-beispiel, .ew-zwei, .ew-karten, .ag-regeln { grid-template-columns: 1fr; gap: 24px; }
+            .ag-beispiel.umgekehrt .ew-figur { order: 0; }
+            .ag-beispiel + .ag-beispiel { margin-top: 48px; }
+        }
+        @media (max-width: 600px) {
+            .ew-figur { padding: 16px 14px 14px; }
+        }
+    </style>
+    <script src="assets/js/consent.js" defer></script>
+    <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+
+<!-- BEGIN nav -->
+<!-- AUTO-GENERATED by _generate_layout.py -- do not edit by hand -->
+<nav class="nav" id="nav">
+    <div class="container nav-inner">
+        <a href="index.html" class="nav-logo">
+            <img src="assets/img/logo.png" alt="secure galvano ai">
+            <span>secure galvano ai</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="leistungen.html">Leistungen</a></li>
+            <li><a href="agentic-ai.html" class="active">Agentic AI</a></li>
+            <li><a href="demo.html">Demo</a></li>
+            <li><a href="ueber-mich.html">Über mich</a></li>
+            <li><a href="ethik.html">Ethik &amp; Werte</a></li>
+            <li><a href="forschung.html">Forschung</a></li>
+            <li><a href="en/index.html" class="nav-lang" hreflang="en" lang="en" data-funnel="lang-en">EN</a></li>
+            <li><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="nav-cta" data-funnel="cta-nav">Erstgespräch</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menü" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+<!-- END nav -->
+
+<!-- Seite "Agentic AI" (Stefan, 04.12.2026): Begleitung in die agentische KI. Kein Betrieb
+     genannt, keine echten Daten; die Beispiele sind Muster, keine Projektberichte. Keine
+     Superlative -- Formulierung "nimmt vorweg, was Hersteller gerade erst einfuehren". -->
+<section class="page-hero">
+    <div class="container">
+        <div class="page-hero-content">
+            <p class="section-label">Agentic AI</p>
+            <h1>KI-Agenten übernehmen die Routine — Ihre Leute behalten das letzte Wort</h1>
+            <p>Ein KI-Agent beantwortet nicht nur Fragen, er erledigt Aufgaben: Er holt Daten aus Ihren Systemen, erstellt ein Ergebnis und legt es zur Prüfung vor. secure galvano ai begleitet Unternehmen auf dem Weg in die agentische KI — mit einem eigenen, täglich produktiv genutzten System, das vorwegnimmt, was Hersteller gerade erst in ihre Werkzeuge einführen.</p>
+            <div class="ag-hero-knoepfe">
+                <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic-hero">Kostenloses Erstgespräch</a>
+                <a href="#beispiele" class="btn btn-outline" data-funnel="link-agentic-beispiele">Beispiele ansehen</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="ew-section grau" id="prinzip">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-label">Das Prinzip</p>
+            <h2>Ein Ablauf, Schritt für Schritt automatisiert</h2>
+            <p>Jeder Ablauf folgt demselben Muster. Begonnen wird mit einem Schritt — der nächste kommt dazu, wenn der vorige verlässlich läuft.</p>
+        </div>
+        <ol class="ag-kette" aria-label="Prozesskette: Eingang, Agent liest Daten, Ergebnis, Mensch prüft, Freigabe">
+            <li class="ag-glied">
+                <div class="ag-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l3-8h12l3 8"/><path d="M3 13v6h18v-6"/><path d="M3 13h5l1 3h6l1-3h5"/></svg></div>
+                <div><h3>Eingang</h3><p>Eine Anfrage, ein Termin oder ein Messwert kommt an.</p></div>
+            </li>
+            <li class="ag-glied agent">
+                <div class="ag-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5"/><path d="M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></svg></div>
+                <div><h3>Agent liest Daten</h3><p>über Konnektoren aus Mail, Kalender, ERP und Anlage.</p></div>
+            </li>
+            <li class="ag-glied">
+                <div class="ag-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 12h7"/><path d="M9 16h5"/></svg></div>
+                <div><h3>Ergebnis</h3><p>Entwurf, Bericht oder Kennzahl entsteht.</p></div>
+            </li>
+            <li class="ag-glied mensch">
+                <div class="ag-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+                <div><h3>Mensch prüft</h3><p>Die Fachkraft kontrolliert und korrigiert.</p></div>
+            </li>
+            <li class="ag-glied frei">
+                <div class="ag-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div>
+                <div><h3>Freigabe</h3><p>Erst dann geht das Ergebnis hinaus.</p></div>
+            </li>
+        </ol>
+        <p class="ag-merksatz">Der Agent arbeitet vor, der Mensch entscheidet. Was früher Stunden zwischen Postfach, Tabelle und Telefon gekostet hat, liegt als prüfbarer Entwurf bereit.</p>
+    </div>
+</section>
+
+<section class="ew-section" id="beispiele">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-label">Beispiele</p>
+            <h2>So sieht das im Betrieb aus</h2>
+            <p>Drei Muster, die sich auf viele Unternehmen übertragen lassen.</p>
+        </div>
+
+        <div class="ag-beispiel" id="angebot">
+            <figure class="ew-figur">
+                <svg viewBox="0 0 420 256" role="img" aria-labelledby="fig-angebot">
+                    <title id="fig-angebot">Anfrage, Kundendaten und Kalkulation fließen in den KI-Agenten, der einen Angebotsentwurf erstellt; ein Mensch prüft ihn</title>
+                    <path class="ag-linie" d="M140 44 C160 44 158 128 176 128"/>
+                    <path class="ag-linie" d="M140 128 H176"/>
+                    <path class="ag-linie" d="M140 212 C160 212 158 128 176 128"/>
+                    <path class="ag-linie" d="M240 128 C258 128 256 96 276 96"/>
+                    <path class="ag-linie" d="M348 176 V194"/>
+                    <rect class="ag-box" x="1" y="16" width="139" height="56" rx="10"/>
+                    <text class="ag-titel" x="70" y="40" text-anchor="middle">Anfrage</text>
+                    <text class="ag-unter" x="70" y="59" text-anchor="middle">per Mail</text>
+                    <rect class="ag-box" x="1" y="100" width="139" height="56" rx="10"/>
+                    <text class="ag-titel" x="70" y="124" text-anchor="middle">Kundendaten</text>
+                    <text class="ag-unter" x="70" y="143" text-anchor="middle">frühere Aufträge</text>
+                    <rect class="ag-box" x="1" y="184" width="139" height="56" rx="10"/>
+                    <text class="ag-titel" x="70" y="208" text-anchor="middle">Kalkulation</text>
+                    <text class="ag-unter" x="70" y="227" text-anchor="middle">Preise und Zeiten</text>
+                    <circle class="ag-agent" cx="208" cy="128" r="32"/>
+                    <circle class="ag-agent-ring" cx="208" cy="128" r="22"/>
+                    <circle class="ag-agent-kern" cx="208" cy="128" r="7"/>
+                    <text class="ag-titel" x="208" y="182" text-anchor="middle">KI-Agent</text>
+                    <rect class="ag-box" x="276" y="16" width="143" height="160" rx="10"/>
+                    <text class="ag-titel" x="292" y="44">Angebots-</text>
+                    <text class="ag-titel" x="292" y="62">entwurf</text>
+                    <rect class="ag-strich" x="292" y="80" width="110" height="7" rx="3"/>
+                    <rect class="ag-strich" x="292" y="96" width="92" height="7" rx="3"/>
+                    <rect class="ag-strich" x="292" y="112" width="102" height="7" rx="3"/>
+                    <text class="ag-unter" x="292" y="152">Preis</text>
+                    <rect class="ag-balken" x="338" y="141" width="64" height="14" rx="4"/>
+                    <rect class="ag-box dunkel" x="276" y="194" width="143" height="46" rx="23"/>
+                    <text class="ag-titel w" x="348" y="222" text-anchor="middle">Mensch prüft</text>
+                </svg>
+                <figcaption>Der Agent bereitet vor, versendet wird erst nach Ihrer Freigabe.</figcaption>
+            </figure>
+            <div class="ag-text">
+                <p class="ag-kopf">Beispiel 1 · Angebot</p>
+                <h3>Preisgestaltung und Angebotserstellung</h3>
+                <p>Eine Anfrage kommt per Mail. Der Agent liest Teil, Menge und Termin heraus, sucht frühere Aufträge des Kunden und die gültigen Kalkulationsgrundlagen und legt einen Angebotsentwurf mit Preisvorschlag an. Wer im Vertrieb zuständig ist, prüft, passt an und schickt ab.</p>
+                <ul class="ag-liste">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Angebote auf einheitlicher Kalkulationsbasis</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Kein Suchen in alten Mails und Tabellen</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Der Agent sendet nie selbst</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ag-beispiel umgekehrt" id="produktion">
+            <figure class="ew-figur">
+                <svg viewBox="0 0 420 256" role="img" aria-labelledby="fig-produktion">
+                    <title id="fig-produktion">Schichtplan, Berichte und Prozessdaten fließen in den KI-Agenten, der Dashboard, Schichtbericht und Meldungen liefert</title>
+                    <path class="ag-linie" d="M140 44 C160 44 158 128 176 128"/>
+                    <path class="ag-linie" d="M140 128 H176"/>
+                    <path class="ag-linie" d="M140 212 C160 212 158 128 176 128"/>
+                    <path class="ag-linie" d="M240 128 C258 128 256 44 276 44"/>
+                    <path class="ag-linie" d="M240 128 H276"/>
+                    <path class="ag-linie" d="M240 128 C258 128 256 212 276 212"/>
+                    <rect class="ag-box" x="1" y="16" width="139" height="56" rx="10"/>
+                    <text class="ag-titel" x="70" y="40" text-anchor="middle">Kalender</text>
+                    <text class="ag-unter" x="70" y="59" text-anchor="middle">Schichtplan</text>
+                    <rect class="ag-box" x="1" y="100" width="139" height="56" rx="10"/>
+                    <text class="ag-titel" x="70" y="124" text-anchor="middle">Berichte</text>
+                    <text class="ag-unter" x="70" y="143" text-anchor="middle">aus jeder Schicht</text>
+                    <rect class="ag-box" x="1" y="184" width="139" height="56" rx="10"/>
+                    <text class="ag-titel" x="70" y="208" text-anchor="middle">Prozessdaten</text>
+                    <text class="ag-unter" x="70" y="227" text-anchor="middle">aus der Anlage</text>
+                    <circle class="ag-agent" cx="208" cy="128" r="32"/>
+                    <circle class="ag-agent-ring" cx="208" cy="128" r="22"/>
+                    <circle class="ag-agent-kern" cx="208" cy="128" r="7"/>
+                    <text class="ag-titel" x="208" y="182" text-anchor="middle">KI-Agent</text>
+                    <rect class="ag-box tint" x="276" y="16" width="143" height="56" rx="10"/>
+                    <text class="ag-titel" x="290" y="40">Dashboard</text>
+                    <text class="ag-unter" x="290" y="59">Kennzahlen</text>
+                    <rect class="ag-balken" x="382" y="46" width="8" height="14" rx="2"/>
+                    <rect class="ag-balken" x="394" y="38" width="8" height="22" rx="2"/>
+                    <rect class="ag-balken" x="406" y="30" width="8" height="30" rx="2"/>
+                    <rect class="ag-box tint" x="276" y="100" width="143" height="56" rx="10"/>
+                    <text class="ag-titel" x="290" y="124">Bericht</text>
+                    <text class="ag-unter" x="290" y="143">Entwurf je Schicht</text>
+                    <rect class="ag-box dunkel" x="276" y="184" width="143" height="56" rx="10"/>
+                    <text class="ag-titel w" x="290" y="208">Meldung</text>
+                    <text class="ag-unter c" x="290" y="227">bei Schichtausfall</text>
+                </svg>
+                <figcaption>Ein Assistent für den Shopfloor: Daten aus drei Quellen, drei Ergebnisse.</figcaption>
+            </figure>
+            <div class="ag-text">
+                <p class="ag-kopf">Beispiel 2 · Produktion</p>
+                <h3>Assistenzsystem für die Produktion</h3>
+                <p>Der Agent greift auf Kalendereinträge, Schichtberichte und Prozessdaten zu. Daraus entstehen ein Shopfloor-Dashboard mit den wichtigsten Kennzahlen, ein Schichtbericht als Entwurf zur Übergabe und eine Meldung an die Verantwortlichen, sobald eine Schicht nicht besetzt ist.</p>
+                <ul class="ag-liste">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Kennzahlen ohne Abtippen</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Schichtübergabe auf einen Blick</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Ausfälle früh sichtbar statt am Morgen</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ag-beispiel" id="live-demo">
+            <figure class="ew-figur">
+                <svg viewBox="0 0 420 256" role="img" aria-labelledby="fig-zwilling">
+                    <title id="fig-zwilling">Eine Anlage wird per Sprache beschrieben, der KI-Agent baut daraus einen digitalen Zwilling und Auswertungen</title>
+                    <path class="ag-linie" d="M150 128 H176"/>
+                    <path class="ag-linie" d="M240 128 C256 128 256 84 270 84"/>
+                    <path class="ag-linie" d="M240 128 C256 128 256 214 270 214"/>
+                    <path class="ag-box hell" d="M11 46 H141 Q149 46 149 54 V196 Q149 204 141 204 H48 L30 222 L32 204 H11 Q3 204 3 196 V54 Q3 46 11 46 Z"/>
+                    <rect class="ag-box blau" x="18" y="58" width="16" height="24" rx="8"/>
+                    <path class="ag-strich-icon" d="M12 76 a14 14 0 0 0 28 0 M26 90 v6"/>
+                    <text class="ag-zitat" x="18" y="122">„Entfetten,</text>
+                    <text class="ag-zitat" x="18" y="142">zwei Spülen,</text>
+                    <text class="ag-zitat" x="18" y="162">Beschichten,</text>
+                    <text class="ag-zitat" x="18" y="182">Trockner …“</text>
+                    <circle class="ag-agent" cx="208" cy="128" r="32"/>
+                    <circle class="ag-agent-ring" cx="208" cy="128" r="22"/>
+                    <circle class="ag-agent-kern" cx="208" cy="128" r="7"/>
+                    <text class="ag-titel" x="208" y="182" text-anchor="middle">KI-Agent</text>
+                    <rect class="ag-box" x="270" y="10" width="149" height="148" rx="10"/>
+                    <line class="ag-linie grau" x1="282" y1="36" x2="408" y2="36"/>
+                    <rect class="ag-box blau" x="318" y="29" width="22" height="14" rx="3"/>
+                    <line class="ag-strich-icon" x1="329" y1="43" x2="329" y2="58"/>
+                    <rect class="ag-box tint" x="284" y="62" width="26" height="50" rx="3"/>
+                    <rect class="ag-box tint" x="314" y="62" width="26" height="50" rx="3"/>
+                    <rect class="ag-box tint" x="344" y="62" width="26" height="50" rx="3"/>
+                    <rect class="ag-box tint" x="374" y="62" width="26" height="50" rx="3"/>
+                    <text class="ag-titel" x="344" y="137" text-anchor="middle">Digitaler Zwilling</text>
+                    <rect class="ag-box" x="270" y="176" width="149" height="76" rx="10"/>
+                    <text class="ag-unter" x="282" y="196">Auswertung</text>
+                    <polyline class="ag-kurve" points="284,236 304,226 322,230 342,214 362,218 382,204 404,208"/>
+                </svg>
+                <figcaption>Live im Raum, mit künstlich erzeugten Daten — ohne echte Betriebsdaten.</figcaption>
+            </figure>
+            <div class="ag-text">
+                <p class="ag-kopf">Beispiel 3 · Live-Demo</p>
+                <h3>Anlage beschreiben, Zwilling entsteht</h3>
+                <p>Im Vortrag oder Workshop beschreibt jemand aus dem Publikum eine Anlage in eigenen Worten. Der Agent baut daraus einen digitalen Zwilling mit künstlich erzeugten Daten und erste Auswertungen — live, vor den Augen Ihres Führungskreises.</p>
+                <ul class="ag-liste">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Agentische KI zum Anfassen statt Folien</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Ideen für eigene Anwendungsfälle im Raum</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Keine echten Daten nötig</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="ew-section grau" id="erfahrung">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-label">Erprobt im eigenen Betrieb</p>
+            <h2>Was Hersteller gerade einführen, läuft hier schon täglich</h2>
+        </div>
+        <div class="ew-zwei">
+            <figure class="ew-figur">
+                <svg viewBox="0 0 420 290" role="img" aria-labelledby="fig-netz">
+                    <title id="fig-netz">Ein KI-Agent in der Mitte, über Konnektoren verbunden mit E-Mail, Kalender, Dokumenten, ERP, Prozessdaten und Software-Code</title>
+                    <line class="ag-linie" x1="210" y1="145" x2="355" y2="145"/>
+                    <line class="ag-linie" x1="210" y1="145" x2="285" y2="52"/>
+                    <line class="ag-linie" x1="210" y1="145" x2="135" y2="52"/>
+                    <line class="ag-linie" x1="210" y1="145" x2="65" y2="145"/>
+                    <line class="ag-linie" x1="210" y1="145" x2="135" y2="238"/>
+                    <line class="ag-linie" x1="210" y1="145" x2="285" y2="238"/>
+                    <rect class="ag-box" x="300" y="125" width="118" height="40" rx="20"/>
+                    <text class="ag-titel" x="359" y="150" text-anchor="middle">E-Mail</text>
+                    <rect class="ag-box" x="226" y="32" width="118" height="40" rx="20"/>
+                    <text class="ag-titel" x="285" y="57" text-anchor="middle">Kalender</text>
+                    <rect class="ag-box" x="76" y="32" width="118" height="40" rx="20"/>
+                    <text class="ag-titel" x="135" y="57" text-anchor="middle">Dokumente</text>
+                    <rect class="ag-box" x="2" y="125" width="118" height="40" rx="20"/>
+                    <text class="ag-titel" x="61" y="150" text-anchor="middle">ERP</text>
+                    <rect class="ag-box" x="70" y="218" width="130" height="40" rx="20"/>
+                    <text class="ag-titel" x="135" y="243" text-anchor="middle">Prozessdaten</text>
+                    <rect class="ag-box" x="226" y="218" width="118" height="40" rx="20"/>
+                    <text class="ag-titel" x="285" y="243" text-anchor="middle">Code</text>
+                    <circle class="ag-agent" cx="210" cy="145" r="40"/>
+                    <circle class="ag-agent-ring" cx="210" cy="145" r="28"/>
+                    <circle class="ag-agent-kern" cx="210" cy="145" r="9"/>
+                </svg>
+                <figcaption>Ein Agent, viele Konnektoren: Jede angebundene Quelle macht den nächsten Ablauf möglich.</figcaption>
+            </figure>
+            <div class="ew-text">
+                <p>secure galvano ai arbeitet selbst jeden Tag mit einem agentischen System: Konnektoren zu Mail, Kalender und Dokumenten, automatisierte Unternehmensabläufe vom Posteingang bis zur Wiedervorlage und eine automatisierte Softwareentwicklung mit festen Prüfschritten.</p>
+                <p>Dieses System nimmt vorweg, was Hersteller gerade erst in Werkzeuge wie ihre Büro-Assistenten einführen. Die Erfahrung daraus fließt in Ihr Projekt — damit die KI-Systeme, die Ihr Unternehmen in den nächsten Jahren haben wird, von Anfang an zusammenspielen.</p>
+            </div>
+        </div>
+        <div class="ew-karten ag-abstand">
+            <div class="ew-karte">
+                <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.6 10.5l6.8-3"/><path d="M8.6 13.5l6.8 3"/></svg>Vernetzen</h3>
+                <p>Ihre KI bekommt Zugang zu den Systemen, in denen die Arbeit liegt — mit klaren Rechten, was sie lesen und was sie schreiben darf.</p>
+            </div>
+            <div class="ew-karte">
+                <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 16v-4"/><path d="M11 16V8"/><path d="M16 16V4"/></svg>Ausbauen</h3>
+                <p>Ein Ablauf nach dem anderen: Was sich bewährt, bekommt den nächsten Schritt. Was nicht trägt, wird verworfen, bevor es teuer wird.</p>
+            </div>
+            <div class="ew-karte">
+                <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c3 2 9 2 12 0v-5"/></svg>Befähigen</h3>
+                <p>Ihre Mitarbeitenden lernen, mit Agenten zu arbeiten: Aufträge formulieren, Ergebnisse prüfen, Regeln verbessern.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="ew-section" id="vertrauen">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-label">Governance und Datenschutz</p>
+            <h2>Sie legen die Regeln fest</h2>
+            <p>Ein Agent bekommt nur so viel Selbstständigkeit, wie sich ein Ablauf verdient hat.</p>
+        </div>
+        <div class="ew-zwei">
+            <figure class="ew-figur">
+                <svg viewBox="0 0 420 236" role="img" aria-labelledby="fig-stufen">
+                    <title id="fig-stufen">Drei Stufen: Der Agent bereitet vor, dann erstellt er Entwürfe zur Freigabe, schließlich erledigt er Routine, der Mensch prüft Stichproben</title>
+                    <path class="ag-linie" d="M60 140 C120 110 180 90 205 84 C260 70 300 40 330 28"/>
+                    <polygon class="ag-pfeil" points="-7,-6 7,0 -7,6" transform="translate(332 27) rotate(-22)"/>
+                    <rect class="ag-box hell" x="1" y="150" width="132" height="84" rx="10"/>
+                    <text class="ag-nummer" x="16" y="182">1</text>
+                    <text class="ag-titel" x="16" y="204">Vorbereiten</text>
+                    <text class="ag-unter" x="16" y="223">Mensch erledigt</text>
+                    <rect class="ag-box tint" x="143" y="96" width="132" height="138" rx="10"/>
+                    <text class="ag-nummer" x="158" y="128">2</text>
+                    <text class="ag-titel" x="158" y="150">Entwurf</text>
+                    <text class="ag-unter" x="158" y="169">Mensch gibt frei</text>
+                    <rect class="ag-box blau" x="285" y="42" width="134" height="192" rx="10"/>
+                    <text class="ag-nummer w" x="300" y="74">3</text>
+                    <text class="ag-titel w" x="300" y="96">Routine</text>
+                    <text class="ag-unter w" x="300" y="115">Mensch prüft</text>
+                    <text class="ag-unter w" x="300" y="133">Stichproben</text>
+                </svg>
+                <figcaption>Human in the Loop als Einstieg: Jede Stufe wird erst erreicht, wenn die vorige verlässlich läuft.</figcaption>
+            </figure>
+            <div class="ag-regeln">
+                <div class="ag-regel">
+                    <h3>Eigener Harness</h3>
+                    <p>Ein selbst definiertes Regelwerk um den Agenten: welche Systeme er lesen und was er schreiben darf, wer wofür zuständig ist.</p>
+                </div>
+                <div class="ag-regel">
+                    <h3>Human in the Loop</h3>
+                    <p>Am Anfang legt der Agent nur Entwürfe vor. Ein Mensch prüft und gibt frei — nach außen geht nichts ohne Freigabe.</p>
+                </div>
+                <div class="ag-regel">
+                    <h3>Datenschutz</h3>
+                    <p>Daten bleiben in Ihren Systemen; Cloud-Dienste nur mit Verarbeitung in der EU (EU Data Boundary). Sensible Prozessdaten können lokal bleiben.</p>
+                </div>
+                <div class="ag-regel">
+                    <h3>EU AI Act</h3>
+                    <p>Menschliche Aufsicht und KI-Kompetenz der Mitarbeitenden sind von Anfang an eingeplant. Die Haltung dahinter: <a href="ethik.html" data-funnel="link-agentic-ethik">Ethik &amp; Werte</a>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="ew-abschluss" id="anfragen">
+    <div class="container">
+        <h2>Welcher Ablauf in Ihrem Haus ist der erste?</h2>
+        <p>Im kostenlosen Erstgespräch klären Sie, wo ein Agent den ersten Schritt übernehmen kann. Danach folgt der <a href="leistungen.html#ki-fahrplan" data-funnel="link-agentic-kifahrplan">KI-Fahrplan</a> für bis zu drei Anwendungsfälle. Für Ihren Führungskreis gibt es den Vortrag mit Live-Demo oder einen Workshop.</p>
+        <div class="ag-knoepfe">
+            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic">Kostenloses Erstgespräch</a>
+            <a href="mailto:smaier@rvh.at?subject=Vortrag%20oder%20Workshop%20Agentic%20AI&amp;body=Hallo%20Stefan%2C%0A%0Awir%20interessieren%20uns%20f%C3%BCr%20einen%20Vortrag%20oder%20Workshop%20zu%20Agentic%20AI.%0A%0AUnternehmen%3A%20%0ATeilnehmende%20(ca.)%3A%20%0AWunschtermin%3A%20%0A%0AVielen%20Dank%21" class="btn btn-hell" data-funnel="mail-agentic-vortrag">Vortrag oder Workshop anfragen</a>
+        </div>
+        <p class="ew-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
+    </div>
+</section>
+
+<!-- BEGIN wa-fab -->
+<!-- AUTO-GENERATED by _generate_layout.py -- do not edit by hand -->
+<!-- WhatsApp-Kontakt deaktiviert (07.09.2026) -->
+<!-- END wa-fab -->
+
+<!-- ===== STICKY MOBILE CTA (nur mobil, nach dem Hero; seit 03.11.2026 auf allen Inhaltsseiten) ===== -->
+<!-- BEGIN sticky-cta -->
+<!-- AUTO-GENERATED by _generate_layout.py -- do not edit by hand -->
+<div class="sticky-cta" id="stickyCta">
+    <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-sticky">Kostenloses Erstgespräch buchen</a>
+</div>
+<!-- END sticky-cta -->
+
+<!-- BEGIN footer -->
+<!-- AUTO-GENERATED by _generate_layout.py -- do not edit by hand -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="assets/img/logo.png" alt="secure galvano ai">
+                <span>secure galvano ai</span>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Startseite</a></li>
+                <li><a href="leistungen.html">Leistungen</a></li>
+                <li><a href="agentic-ai.html">Agentic AI</a></li>
+                <li><a href="demo.html">Demo</a></li>
+                <li><a href="ueber-mich.html">Über mich</a></li>
+                <li><a href="ethik.html">Ethik &amp; Werte</a></li>
+                <li><a href="forschung.html">Forschung</a></li>
+                <li><a href="sicherheit.html">Sicherheit</a></li>
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+                <li><a href="#" class="cookie-settings">Cookie-Einstellungen</a></li>
+            </ul>
+            <p class="footer-copy">Hinweise zur Verarbeitung personenbezogener Daten finden Sie in der <a href="datenschutz.html">Datenschutzerklärung</a>. &copy; 2025&ndash;2026 secure-galvano-ai</p>
+        </div>
+    </div>
+</footer>
+<!-- END footer -->
+
+<!-- geteiltes Verhalten (Nav-Scroll, Mobile-Menue, fade-up) -> assets/js/site.js -->
+
+</body>
+</html>
