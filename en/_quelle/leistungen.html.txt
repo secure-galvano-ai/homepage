@@ -174,7 +174,7 @@ Unsichtbare Anker: #datenanalyse, #danach, #einfuehrung, #ki-setup-check, #betre
 <div class="fcard" id="ki-fahrplan">
 <span class="num">WEG B · KI-ANWENDUNGSFALL</span>
 <h3>KI-Fahrplan</h3>
-<p>Die Standortanalyse findet oft Aufgaben, die die KI Ihres Hauses übernehmen kann — Aufträge einlesen, Berichte vorbereiten, Unterlagen durchsuchen. Für bis zu drei solcher Fälle klären wir Machbarkeit, Kosten und Nutzen und legen mit Ihrer IT einen Fahrplan fest.</p>
+<p>Die Standortanalyse findet oft Aufgaben, die die KI Ihres Hauses übernehmen kann — Aufträge einlesen, Berichte vorbereiten, Unterlagen durchsuchen. Für bis zu drei solcher Fälle klären wir Machbarkeit, Kosten und Nutzen und legen mit Ihrer IT einen Fahrplan fest. Solche Abläufe gibt es in jedem produzierenden Betrieb — etwa Schichtbericht, Kennzahlen oder Dokumentenverarbeitung —, deshalb steht dieser Weg auch über die Oberflächentechnik hinaus offen.</p>
 <p class="ablauf">Danach auf Wunsch Arbeitsabläufe aufbauen und Mitarbeitende schulen, nach Aufwand. Voraussetzung ist eine <a class="txt" href="#standortanalyse" data-funnel="link-standortanalyse-kifahrplan">Standortanalyse</a>.</p>
 <p class="preis">5.000 € netto für bis zu drei Anwendungsfälle.</p>
 </div>
