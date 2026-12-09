@@ -62,7 +62,7 @@ Verkehr auf die Seite gebracht hat.
 > **Rhythmus entschieden am 15.09.2026: monatlich, in diesem Lauf — kein zweiter Termin.**
 > Vorher stand im Beitragsprozess „bei Bedarf, etwa vierteljährlich". Das war richtig, solange
 > Content Zweitverwertung war; seit 21.10.2026 ist die persönliche LinkedIn-Nachricht der Motor
-> der Akquise (`Business Development/areas/marketing.md`), und ein Kanal, der die Akquise trägt,
+> der Akquise (`Business Development/areas/brand/marketing.md`), und ein Kanal, der die Akquise trägt,
 > wird nicht dreimal im Jahr angesehen. **Monatlich ist zugleich die
 > Obergrenze des Sinnvollen** — bei vier bis acht Beiträgen im Monat ist ein kürzerer Takt
 > Rauschen (§5), und die 7-Tage-Werte des Dashboards zeigen genau das.
