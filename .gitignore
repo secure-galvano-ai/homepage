@@ -6,3 +6,15 @@ __pycache__/
 # die sonst durchs Raster fallen und mitcommittet werden koennten.
 .env*
 _analytics/
+
+# --- Grundliste aus lea/konfig/gitignore_grundliste ---
+*_lokal.*
+*_vertraulich.*
+*.sqlite
+*.sqlite3
+*.db
+*.logandb
+*.enc
+.pytest_cache/
+.ruff_cache/
+.coverage
