@@ -1,8 +1,8 @@
 <title>KI in der Galvanik nutzbringend einsetzen | secure galvano ai</title>
-<meta name="description" content="Für Beschichtungsbetriebe, die ihr KI-Potenzial entfalten wollen: Anwendungen, die sich rechnen, und Werkzeuge für Ihre Anlagendaten. Von TÜV AUSTRIA geprüft.">
+<meta name="description" content="Für produzierende Betriebe, die ihr KI-Potenzial entfalten wollen: Anwendungen, die sich rechnen, und Werkzeuge für Ihre Anlagendaten. Von TÜV AUSTRIA geprüft.">
 <meta name="keywords" content="KI Galvanotechnik, Galvanik Software, Digitalisierung Galvanotechnik, Anomalieerkennung Galvanik, Standortanalyse Galvanik, Trusted AI Industrie, On-Premise Machine Learning, Stefan Maier Galvanik">
 <meta property="og:title" content="KI in Ihrem Betrieb nutzbringend einsetzen.">
-<meta property="og:description" content="Für Beschichtungsbetriebe, die ihr KI-Potenzial entfalten wollen. Wir zeigen, wo sich KI in Ihren Abläufen rechnet, und bauen Werkzeuge, die mit den Daten Ihrer Anlage arbeiten. Von TÜV AUSTRIA geprüft.">
+<meta property="og:description" content="Für produzierende Betriebe, die ihr KI-Potenzial entfalten wollen. Wir zeigen, wo sich KI in Ihren Abläufen rechnet, und bauen Werkzeuge, die mit den Daten Ihrer Anlage arbeiten. Von TÜV AUSTRIA geprüft.">
 <script type="application/ld+json">
 {
 "@context": "https://schema.org",
@@ -11,8 +11,8 @@
 "@type": "ProfessionalService",
 "@id": "https://secure-galvano-ai.com/#business",
 "name": "secure galvano ai",
-"alternateName": "Stefan Maier — KI für Galvanotechnik",
-"description": "KI-Potenziale und Datenauswertung für Galvanikbetriebe: findet die Ursache hinter Ausschuss und Reklamationen in den vorhandenen Anlagendaten, bevor die Ware beim Kunden landet. Ausgewertet auf eigenen Rechnern — kein KI-Dienst sieht Ihre Messwerte. Unabhängig geprüft von TÜV AUSTRIA Trusted AI (Modellprüfung).",
+"alternateName": "Stefan Maier — KI & Datensysteme für die Fertigung, mit Wurzeln in der Galvanotechnik",
+"description": "KI-Potenziale und Datenauswertung für produzierende Betriebe: findet die Ursache hinter Ausschuss und Reklamationen in den vorhandenen Anlagendaten, bevor die Ware beim Kunden landet. Ausgewertet auf eigenen Rechnern — kein KI-Dienst sieht Ihre Messwerte. Unabhängig geprüft von TÜV AUSTRIA Trusted AI (Modellprüfung).",
 "url": "https://secure-galvano-ai.com/",
 "logo": "https://secure-galvano-ai.com/assets/img/logo.png",
 "image": "https://secure-galvano-ai.com/assets/img/og-image.jpg",
