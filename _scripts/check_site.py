@@ -228,7 +228,7 @@ def main() -> int:
         # totes Redirect-Ziel genauso auffliegt wie ein toter interner Link.
         # Seit 12.10.2026 dazu die englische Fassung unter en/ (en/index.html steckt
         # schon im zweiten Muster, deshalb ueber eine Menge).
-        # rglob statt glob: die Kurzlinks liegen zwei Ebenen tief (en/li/, werkzeug/aufgaben/)
+        # rglob statt glob: die Kurzlinks liegen zwei Ebenen tief (en/li/)
         # und sind sonst aus jeder Pruefung herausgefallen.
         pages = ausgelieferte_seiten()
 

@@ -108,7 +108,7 @@ def historie_lesen() -> dict[str, dict[str, dict[str, list]]]:
     mehrfach zaehlen -- als Summenwert brauchbar, in einer Wochensumme falsch.
     """
     if not HISTORY.exists():
-        sys.exit(f"Historie fehlt: {HISTORY}\nLaeuft der Task 'Clarity Daily Pull'?")
+        sys.exit(f"Historie fehlt: {HISTORY}\nLaeuft der Task 'Vormittagspflege'?")
     daten: dict[str, dict[str, dict[str, list]]] = defaultdict(lambda: defaultdict(dict))
     for zeile in HISTORY.read_text(encoding="utf-8").splitlines():
         if not zeile.strip():
