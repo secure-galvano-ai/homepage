@@ -3,7 +3,7 @@
 // Warum es das gibt: Stefan, 16.11.2026: "auf den ersten Blick als Video erkennbar und so
 // interaktiv und einfach wie moeglich". Ein Poster mit kleinen nativen Controls las sich wie ein
 // Bild. Deshalb: grosser Play-Knopf als Overlay, stumme Vorschau ohne Klick, Klick spielt von vorn
-// mit Controls.
+// mit Controls und Ton (Videos vertont seit 15.12.2026, Stimme Christoph).
 //
 // Verhalten:
 // - Desktop (Hover moeglich): Mouseover spielt stumm ab Sekunde 0, Verlassen pausiert und bringt
@@ -81,6 +81,9 @@
         box.classList.add('voll');
         v.preload = 'auto';
         v.loop = false;
+        // Seit 15.12.2026 vertont: der Klick ist die Nutzergeste, die Ton erlaubt; die Vorschau
+        // bleibt stumm. Ueber die nativen Controls laesst sich der Ton wieder abschalten.
+        v.muted = false;
         v.controls = true;
         try { v.currentTime = 0; } catch (e) { /* siehe oben */ }
         v.play();
