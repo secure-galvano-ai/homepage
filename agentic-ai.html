@@ -121,6 +121,12 @@
         .ag-liste { list-style: none; display: grid; gap: 8px; margin-top: 16px; }
         .ag-liste li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.94rem; color: var(--text-body); line-height: 1.5; }
         .ag-liste svg { flex-shrink: 0; width: 20px; height: 20px; margin-top: 1px; stroke: var(--logo-gruen); }
+        /* Video zur Live-Demo (15.12.2026): ueber beide Spalten, Buehne wie demo.html (.demo-buehne),
+           selbst gehostet, laedt erst beim Klick (preload none). README § Demo-Seite, Live-Demo-Video. */
+        .ag-video { grid-column: 1 / -1; width: 100%; max-width: 880px; margin: 8px auto 0; }
+        .ag-buehne { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #1B2A4A; box-shadow: 0 14px 40px rgba(27, 42, 74, 0.18); }
+        .ag-buehne video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #1B2A4A; }
+        .ag-video figcaption { margin-top: 14px; font-size: 0.84rem; color: var(--text-light); line-height: 1.6; text-align: center; }
 
         /* Abbildungen (SVG-Klassen) */
         .ag-box { fill: var(--weiss); stroke: var(--silber); stroke-width: 1.5; }
@@ -419,6 +425,16 @@
                     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Keine echten Daten nötig</li>
                 </ul>
             </div>
+            <!-- Video der Live-Demo (15.12.2026): Serie "Verzinkung Musterfirma", Stimme Christoph (Azure),
+                 nur Beispieldaten. Selbst gehostet, kein YouTube; Tausch und Regeln: README § Demo-Seite. -->
+            <figure class="ag-video">
+                <div class="ag-buehne">
+                    <video controls preload="none" playsinline poster="assets/video/zwilling-live-demo-poster.webp" data-video="zwilling-live-demo" aria-label="Video zur Live-Demo: Aus der Beschreibung einer Verzinkungslinie entsteht ein digitaler Zwilling mit Auswertungen, 4 Minuten, mit Ton">
+                        <source src="assets/video/zwilling-live-demo.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <figcaption>Video, 4 Minuten, mit Ton: Eine Verzinkungslinie wird beschrieben, der Agent baut den Zwilling und auf Zuruf ein Ishikawa-Diagramm dazu. Musterfirma mit Beispieldaten, keine Messwerte.</figcaption>
+            </figure>
         </div>
     </div>
 </section>
