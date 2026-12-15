@@ -26,29 +26,9 @@
     <link href="fonts/fonts.css" rel="stylesheet">
     <link href="assets/css/base.css" rel="stylesheet">
     <style>
-        /* Seite "Agentic AI" (Stefan, 04.12.2026). Aufbau und Bildsprache wie ethik.html
-           (page-hero, ew-*-Bausteine), kuerzer und mit mehr Abbildungen. Alle Abbildungen
+        /* Seite "Agentic AI" (Stefan, 04.12.2026). Bildsprache wie ethik.html
+           (ew-*-Bausteine), Kopf und Video wie demo.html (base.css, .demo-*), kuerzer und mit mehr Abbildungen. Alle Abbildungen
            sind Inline-SVG bzw. HTML in den Markenfarben -- keine Screenshots, keine Fotos. */
-        .page-hero {
-            padding: 140px 0 70px;
-            background: linear-gradient(165deg, var(--dunkelblau) 0%, var(--dunkelblau-mid) 60%, var(--blau-tint) 100%);
-            color: var(--weiss);
-            position: relative;
-            overflow: hidden;
-        }
-        .page-hero::before {
-            content: '';
-            position: absolute;
-            top: -40%; right: -15%;
-            width: 500px; height: 500px;
-            background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
-            border-radius: 50%;
-        }
-        .page-hero-content { position: relative; z-index: 1; max-width: 820px; }
-        .page-hero .section-label { color: var(--cyan-akzent); margin-bottom: 16px; }
-        .page-hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 20px; letter-spacing: -0.01em; }
-        .page-hero p { font-size: 1.05rem; color: rgba(255, 255, 255, 0.8); line-height: 1.75; max-width: 740px; }
-        .ag-hero-knoepfe { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
 
         .ew-section { padding: 80px 0; }
         .ew-section.grau { background: var(--hellgrau); }
@@ -121,12 +101,6 @@
         .ag-liste { list-style: none; display: grid; gap: 8px; margin-top: 16px; }
         .ag-liste li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.94rem; color: var(--text-body); line-height: 1.5; }
         .ag-liste svg { flex-shrink: 0; width: 20px; height: 20px; margin-top: 1px; stroke: var(--logo-gruen); }
-        /* Video zur Live-Demo (15.12.2026): ueber beide Spalten, Buehne wie demo.html (.demo-buehne),
-           selbst gehostet, laedt erst beim Klick (preload none). README § Demo-Seite, Live-Demo-Video. */
-        .ag-video { grid-column: 1 / -1; width: 100%; max-width: 880px; margin: 8px auto 0; }
-        .ag-buehne { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: #1B2A4A; box-shadow: 0 14px 40px rgba(27, 42, 74, 0.18); }
-        .ag-buehne video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #1B2A4A; }
-        .ag-video figcaption { margin-top: 14px; font-size: 0.84rem; color: var(--text-light); line-height: 1.6; text-align: center; }
 
         /* Abbildungen (SVG-Klassen) */
         .ag-box { fill: var(--weiss); stroke: var(--silber); stroke-width: 1.5; }
@@ -188,13 +162,11 @@
         }
         @media (max-width: 600px) {
             .ew-figur { padding: 16px 14px 14px; }
-            /* Hauptknopf frei vom Cookie-Banner (06.12.2026): Auf 390x844 stand
-               cta-agentic-hero bei y 712-763, das Banner beginnt mobil bei y 714 --
-               der lange Hero-Absatz (10 Zeilen) schob ihn darunter. Nur Abstaende und
-               Zeilenhoehe, kein Text gekuerzt. Nachmessen: AENDERUNGSPROZESS.md Gate 3. */
-            .page-hero { padding-top: 100px; }
-            .page-hero p { font-size: 1rem; line-height: 1.6; }
-            .ag-hero-knoepfe { margin-top: 24px; }
+            /* Hauptknopf frei vom Cookie-Banner (06.12.2026, neu gemessen 15.12.2026 mit
+               .demo-hero): der lange Kopfabsatz schob ihn sonst unter das Banner (mobil ab
+               y 714). Nur Zeilenhoehe, kein Text gekuerzt. Nachmessen: AENDERUNGSPROZESS.md Gate 3. */
+            .demo-hero { padding-top: 100px; }
+            .demo-hero p { font-size: 1rem; line-height: 1.6; }
         }
     </style>
     <script src="assets/js/consent.js" defer></script>
@@ -213,7 +185,7 @@
         <ul class="nav-links" id="navLinks">
             <li><a href="leistungen.html">Leistungen</a></li>
             <li><a href="agentic-ai.html" class="active">Agentic AI</a></li>
-            <li><a href="demo.html">Demo</a></li>
+            <li><a href="demo.html">Machine Learning</a></li>
             <li><a href="ueber-mich.html">Über mich</a></li>
             <li><a href="ethik.html">Ethik &amp; Werte</a></li>
             <li><a href="forschung.html">Forschung</a></li>
@@ -230,17 +202,37 @@
 <!-- Seite "Agentic AI" (Stefan, 04.12.2026): Begleitung in die agentische KI. Kein Betrieb
      genannt, keine echten Daten; die Beispiele sind Muster, keine Projektberichte. Keine
      Superlative -- Formulierung "nimmt vorweg, was Hersteller gerade erst einfuehren". -->
-<section class="page-hero">
+<!-- Aufbau synchron zum Bereich "Machine Learning" (demo.html), Stefan 15.12.2026:
+     Ueberschrift -> Video -> "Was Sie im Video sehen" -> Rest. Bausteine in base.css
+     (.demo-hero, .demo-video, .demo-buehne, .demo-punkte). Ein Knopf im Kopf wie dort;
+     "Beispiele ansehen" entfiel, die Beispiele folgen direkt nach dem Video. -->
+<section class="demo-hero">
     <div class="container">
-        <div class="page-hero-content">
-            <p class="section-label">Agentic AI</p>
-            <h1>KI-Agenten übernehmen die Routine — Ihre Leute behalten das letzte Wort</h1>
-            <p>Ein KI-Agent beantwortet nicht nur Fragen, er erledigt Aufgaben: Er holt Daten aus Ihren Systemen, erstellt ein Ergebnis und legt es zur Prüfung vor. secure galvano ai begleitet Unternehmen der produzierenden Industrie auf dem Weg in die agentische KI — mit einem eigenen, täglich produktiv genutzten System, das vorwegnimmt, was Hersteller gerade erst in ihre Werkzeuge einführen.</p>
-            <div class="ag-hero-knoepfe">
-                <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic-hero">Kostenloses Erstgespräch</a>
-                <a href="#beispiele" class="btn btn-outline" data-funnel="link-agentic-beispiele">Beispiele ansehen</a>
-            </div>
+        <p class="section-label">Agentic AI</p>
+        <h1>KI-Agenten übernehmen die Routine — Ihre Leute behalten das letzte Wort</h1>
+        <p>Ein KI-Agent beantwortet nicht nur Fragen, er erledigt Aufgaben: Er holt Daten aus Ihren Systemen, erstellt ein Ergebnis und legt es zur Prüfung vor. secure galvano ai begleitet Unternehmen der produzierenden Industrie auf dem Weg in die agentische KI — mit einem eigenen, täglich produktiv genutzten System, das vorwegnimmt, was Hersteller gerade erst in ihre Werkzeuge einführen.</p>
+        <p class="demo-hero-knopf"><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic-hero">Kostenloses Erstgespräch buchen</a></p>
+    </div>
+</section>
+
+<!-- Video der Live-Demo (15.12.2026): Serie "Verzinkung Musterfirma", Stimme Christoph (Azure),
+     nur Beispieldaten. Selbst gehostet, kein YouTube; Tausch und Regeln: README § Demo-Seite.
+     Seit 15.12.2026 abends ganz oben statt in Beispiel 3 (Stefan). -->
+<section class="demo-video" id="video">
+    <div class="container fade-up">
+        <div class="demo-buehne">
+            <video controls preload="none" playsinline poster="assets/video/zwilling-live-demo-poster.webp" data-video="zwilling-live-demo" aria-label="Video zur Live-Demo: Aus der Beschreibung einer Verzinkungslinie entsteht ein digitaler Zwilling mit Auswertungen, 4 Minuten, mit Ton">
+                <source src="assets/video/zwilling-live-demo.mp4" type="video/mp4">
+            </video>
         </div>
+        <p class="demo-video-info">Video, 4 Minuten, mit Ton: Musterfirma mit Beispieldaten, keine Messwerte.</p>
+
+        <p class="section-label demo-punkte-titel">Was Sie im Video sehen</p>
+        <ul class="demo-punkte">
+            <li><span aria-hidden="true">1.</span><span><strong>Die Anlage wird beschrieben.</strong> Eine Verzinkungslinie, in eigenen Worten erzählt — so, wie es jemand aus dem Publikum im Vortrag oder Workshop tut.</span></li>
+            <li><span aria-hidden="true">2.</span><span><strong>Der Agent baut den Zwilling.</strong> Aus der Beschreibung entstehen ein digitaler Zwilling mit künstlich erzeugten Daten und erste Auswertungen.</span></li>
+            <li><span aria-hidden="true">3.</span><span><strong>Auf Zuruf die nächste Version.</strong> Ein Satz genügt, und der Agent ergänzt ein Ishikawa-Diagramm — der Mensch gibt die Richtung vor.</span></li>
+        </ul>
     </div>
 </section>
 
@@ -425,16 +417,6 @@
                     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Keine echten Daten nötig</li>
                 </ul>
             </div>
-            <!-- Video der Live-Demo (15.12.2026): Serie "Verzinkung Musterfirma", Stimme Christoph (Azure),
-                 nur Beispieldaten. Selbst gehostet, kein YouTube; Tausch und Regeln: README § Demo-Seite. -->
-            <figure class="ag-video">
-                <div class="ag-buehne">
-                    <video controls preload="none" playsinline poster="assets/video/zwilling-live-demo-poster.webp" data-video="zwilling-live-demo" aria-label="Video zur Live-Demo: Aus der Beschreibung einer Verzinkungslinie entsteht ein digitaler Zwilling mit Auswertungen, 4 Minuten, mit Ton">
-                        <source src="assets/video/zwilling-live-demo.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <figcaption>Video, 4 Minuten, mit Ton: Eine Verzinkungslinie wird beschrieben, der Agent baut den Zwilling und auf Zuruf ein Ishikawa-Diagramm dazu. Musterfirma mit Beispieldaten, keine Messwerte.</figcaption>
-            </figure>
         </div>
     </div>
 </section>
@@ -584,7 +566,7 @@
                 <li><a href="index.html">Startseite</a></li>
                 <li><a href="leistungen.html">Leistungen</a></li>
                 <li><a href="agentic-ai.html">Agentic AI</a></li>
-                <li><a href="demo.html">Demo</a></li>
+                <li><a href="demo.html">Machine Learning</a></li>
                 <li><a href="ueber-mich.html">Über mich</a></li>
                 <li><a href="ethik.html">Ethik &amp; Werte</a></li>
                 <li><a href="forschung.html">Forschung</a></li>

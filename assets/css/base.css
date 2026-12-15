@@ -463,3 +463,65 @@ img { max-width: 100%; height: auto; }
 .ev.vorschau .ev-start, .ev.voll .ev-start { display: none; }
 .ev.vorschau .ev-hinweis { display: block; }
 .ev.voll { cursor: auto; }
+
+/* ===== Demo-Bereiche "Machine Learning" (demo.html) und "Agentic AI" (agentic-ai.html) =====
+   Seit 15.12.2026 (Stefan) synchron aufgebaut: Ueberschrift (.demo-hero) -> Video
+   (.demo-video mit .demo-buehne) -> "Was Sie im Video sehen" (.demo-punkte) -> Rest der Seite.
+   Vorher lagen die Bausteine im Style-Block von demo.html; Aenderungen hier wirken auf beide. */
+.demo-hero {
+    padding: 130px 0 46px;
+    background: linear-gradient(165deg, var(--dunkelblau) 0%, var(--dunkelblau-mid) 60%, var(--blau-tint) 100%);
+    color: var(--weiss);
+    text-align: center;
+}
+.demo-hero .section-label { color: var(--cyan-akzent); }
+.demo-hero h1 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+    line-height: 1.22;
+    margin: 0 auto 16px;
+    max-width: 760px;
+}
+.demo-hero p {
+    max-width: 640px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 1.05rem;
+}
+.demo-hero p.demo-hero-knopf { margin-top: 22px; }
+.demo-video { padding: 44px 0 56px; background: var(--weiss); }
+.demo-video > .container { max-width: 860px; }
+.demo-buehne {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #1B2A4A;
+    box-shadow: 0 14px 40px rgba(27, 42, 74, 0.18);
+}
+.demo-buehne iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.demo-buehne video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #1B2A4A; }
+.demo-video-info { margin-top: 14px; font-size: 0.84rem; color: var(--text-light); line-height: 1.6; text-align: center; }
+.demo-video .demo-punkte-titel { margin-top: 30px; text-align: center; color: var(--schild-blau); }
+.demo-punkte {
+    list-style: none;
+    padding: 0;
+    margin: 18px auto 0;
+    max-width: 700px;
+    display: grid;
+    gap: 14px;
+}
+.demo-punkte li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    color: var(--text-body);
+    line-height: 1.55;
+}
+.demo-punkte strong { color: var(--dunkelblau); }
+.demo-punkte span[aria-hidden] { color: var(--logo-gruen); font-weight: 700; flex-shrink: 0; }
+@media (max-width: 768px) {
+    .demo-hero { padding: 108px 0 38px; }
+}

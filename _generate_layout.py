@@ -79,7 +79,9 @@ NAV_LINKS = [
     # "Demo" steht bewusst an zweiter Stelle: Reihenfolge nach der Kaufentscheidung --
     # was macht ihr, wie sieht das aus, wer seid ihr. Vier Eintraege plus CTA liegen im
     # empfohlenen Rahmen von vier bis sechs (31.08.2026).
-    ("demo.html", "Demo"),
+    # Seit 15.12.2026 (Stefan) heisst der Reiter "Machine Learning" -- Gegenstueck zu
+    # "Agentic AI", beide Demo-Bereiche gleich aufgebaut. Adresse bleibt demo.html.
+    ("demo.html", "Machine Learning"),
     # "Datenwerkstatt" (ausbildung.html) seit 03.11.2026 nicht mehr in Nav und Fuss (Stefan:
     # Fokus auf die Werkzeuge zur Fehlerursachenanalyse). Die Seite bleibt erreichbar, aber
     # noindex und ohne Verweis. Wieder aufnehmen: README § Architektur.
@@ -96,7 +98,7 @@ FOOTER_LINKS = [
     ("Startseite", "index.html", False),
     ("Leistungen", "leistungen.html", False),
     ("Agentic AI", "agentic-ai.html", False),
-    ("Demo", "demo.html", False),
+    ("Machine Learning", "demo.html", False),
     ("Über mich", "ueber-mich.html", False),
     ("Ethik &amp; Werte", "ethik.html", False),
     # "Sicherheit (PDF)" entfernt am 12.10.2026: Das PDF hatte keine Quelle mehr und trug

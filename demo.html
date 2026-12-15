@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Die Anwendung im Überblick — secure galvano ai</title>
+    <title>Machine Learning: die Anwendung im Überblick — secure galvano ai</title>
     <meta name="description" content="Knapp fünf Minuten Blick in die Anwendung: woher Ihre Prozessdaten kommen, was daran auffällt und was Ihre Fachkraft damit tut. Lokale Datenverarbeitung.">
     <link rel="canonical" href="https://secure-galvano-ai.com/demo.html">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <meta property="og:title" content="Prozessdaten auswerten — die Anwendung im Überblick | secure galvano ai">
+    <meta property="og:title" content="Machine Learning: Prozessdaten auswerten — die Anwendung im Überblick | secure galvano ai">
     <meta property="og:description" content="Woher die Daten kommen, was daran auffällt und was die Fachkraft damit tut. Entschieden wird von Menschen, nicht von der Software.">
     <meta property="og:image" content="https://secure-galvano-ai.com/assets/img/og-image.jpg">
     <meta property="og:url" content="https://secure-galvano-ai.com/demo.html">
@@ -26,53 +26,8 @@
     <style>
         /* Bewusst wenig eigenes CSS: Die Seite ist eine Landingpage mit EINEM Zweck.
            Alles Gemeinsame (Tokens, Nav, Buttons, Footer) kommt aus base.css. */
-        .demo-hero {
-            padding: 130px 0 46px;
-            background: linear-gradient(165deg, var(--dunkelblau) 0%, var(--dunkelblau-mid) 60%, var(--blau-tint) 100%);
-            color: var(--weiss);
-            text-align: center;
-        }
-        .demo-hero h1 {
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 700;
-            font-size: clamp(1.7rem, 3.6vw, 2.6rem);
-            line-height: 1.22;
-            margin: 0 auto 16px;
-            max-width: 760px;
-        }
-        .demo-hero p {
-            max-width: 640px;
-            margin: 0 auto;
-            color: rgba(255, 255, 255, 0.86);
-            font-size: 1.05rem;
-        }
-        .demo-buehne {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            border-radius: 14px;
-            overflow: hidden;
-            background: #1B2A4A;
-            box-shadow: 0 14px 40px rgba(27, 42, 74, 0.18);
-        }
-        .demo-buehne iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-        .demo-punkte {
-            list-style: none;
-            padding: 0;
-            margin: 18px auto 0;
-            max-width: 700px;
-            display: grid;
-            gap: 14px;
-        }
-        .demo-punkte li {
-            display: flex;
-            gap: 12px;
-            align-items: flex-start;
-            color: var(--text-body);
-            line-height: 1.55;
-        }
-        .demo-punkte strong { color: var(--dunkelblau); }
-        .demo-punkte span[aria-hidden] { color: var(--logo-gruen); font-weight: 700; flex-shrink: 0; }
+        /* Hero, Videobuehne und "Was Sie im Video sehen" seit 15.12.2026 in base.css
+           (gemeinsam mit agentic-ai.html, Stefan: beide Demo-Bereiche synchron). */
         .demo-vertrauen {
             display: flex;
             flex-wrap: wrap;
@@ -98,7 +53,6 @@
         .demo-beleg { margin-top: 22px; font-size: 0.93rem; color: rgba(255, 255, 255, 0.7); }
         .demo-beleg a { color: var(--cyan-akzent); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(0, 212, 255, 0.4); }
         @media (max-width: 768px) {
-            .demo-hero { padding: 108px 0 38px; }
             /* Umbrochene Vertrauenszeile steht sonst zerfranst (links/mittig/rechts). */
             .demo-vertrauen { flex-direction: column; align-items: center; gap: 8px; text-align: center; }
         }
@@ -119,7 +73,7 @@
         <ul class="nav-links" id="navLinks">
             <li><a href="leistungen.html">Leistungen</a></li>
             <li><a href="agentic-ai.html">Agentic AI</a></li>
-            <li><a href="demo.html" class="active">Demo</a></li>
+            <li><a href="demo.html" class="active">Machine Learning</a></li>
             <li><a href="ueber-mich.html">Über mich</a></li>
             <li><a href="ethik.html">Ethik &amp; Werte</a></li>
             <li><a href="forschung.html">Forschung</a></li>
@@ -133,18 +87,22 @@
 </nav>
 <!-- END nav -->
 
+<!-- Bereich "Machine Learning" (Stefan, 15.12.2026; vorher Reiter "Demo"). Aufbau synchron
+     zu agentic-ai.html: Ueberschrift -> Video -> "Was Sie im Video sehen" -> Rest. Bausteine
+     in base.css (.demo-hero, .demo-video, .demo-buehne, .demo-punkte). Adresse bleibt
+     demo.html -- auf sie zeigen Mails, LinkedIn und YouTube-Beschreibungen. -->
 <section class="demo-hero">
     <div class="container">
-        <p class="section-label">In knapp fünf Minuten</p>
+        <p class="section-label">Machine Learning</p>
         <h1>So sieht die Auswertung Ihrer Prozessdaten aus</h1>
         <p>Woher die Daten kommen, was daran auffällt und was die Fachkraft damit tut. Aufgenommen an einem anonymisierten Musterdatensatz — der Ablauf ist derselbe wie mit Ihren Daten.</p>
         <!-- 03.11.2026: derselbe Hauptaufruf oben wie am Seitenende -- ein Zweck, ein CTA, zweimal gezeigt. -->
-        <p style="margin-top:22px;"><a class="btn btn-primary" href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-demo-hero">Kostenloses Erstgespräch buchen</a></p>
+        <p class="demo-hero-knopf"><a class="btn btn-primary" href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-demo-hero">Kostenloses Erstgespräch buchen</a></p>
     </div>
 </section>
 
-<section style="padding:44px 0 56px;background:var(--weiss);">
-    <div class="container fade-up" style="max-width:860px;">
+<section class="demo-video" id="video">
+    <div class="container fade-up">
 
         <!-- ===================================================================
              SEITE IST SCHARF seit 02.09.2026 — Video RStpqzz3r5g eingebunden,
@@ -178,8 +136,9 @@
             <iframe src="https://www.youtube-nocookie.com/embed/RStpqzz3r5g?rel=0" title="Prozessdaten auswerten — die Anwendung im Überblick | secure galvano ai" data-video="anwendung"
                     loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
+        <p class="demo-video-info">Video, knapp fünf Minuten: die Anwendung an einem anonymisierten Musterdatensatz.</p>
 
-        <p class="section-label" style="margin-top:34px;text-align:center;color:var(--schild-blau);">Was Sie im Video sehen</p>
+        <p class="section-label demo-punkte-titel">Was Sie im Video sehen</p>
         <ul class="demo-punkte">
             <li><span aria-hidden="true">1.</span><span><strong>Woher die Daten kommen.</strong> Steuerung, Sensorik und Labor — das, was Ihr Betrieb ohnehin aufzeichnet. Keine zusätzliche Verkabelung, kein Eingriff in die Anlage.</span></li>
             <li><span aria-hidden="true">2.</span><span><strong>Was daran auffällt.</strong> Der Strom etwas niedriger, das Bad etwas kühler, die Ware ein wenig länger drin. Einzeln unauffällig, zusammen ein Fehler — genau diese Kombinationen sucht die Auswertung.</span></li>
@@ -261,7 +220,7 @@
                 <li><a href="index.html">Startseite</a></li>
                 <li><a href="leistungen.html">Leistungen</a></li>
                 <li><a href="agentic-ai.html">Agentic AI</a></li>
-                <li><a href="demo.html">Demo</a></li>
+                <li><a href="demo.html">Machine Learning</a></li>
                 <li><a href="ueber-mich.html">Über mich</a></li>
                 <li><a href="ethik.html">Ethik &amp; Werte</a></li>
                 <li><a href="forschung.html">Forschung</a></li>
