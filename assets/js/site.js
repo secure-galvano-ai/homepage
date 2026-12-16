@@ -81,6 +81,26 @@
         }
     }
 
+    // Sprungmarken unter einem Video (Stefan 16.12.2026, OP-59): Chrome zeigt MP4-Kapitel nicht.
+    // <nav class="demo-sprung" data-fuer="<data-video>"> mit <a data-t="<Sekunden>">; Schalter: hidden.
+    document.querySelectorAll(".demo-sprung[data-fuer]").forEach(function (nav) {
+        var video = document.querySelector('video[data-video="' + nav.getAttribute("data-fuer") + '"]');
+        if (!video || nav.hidden) return;
+        nav.addEventListener("click", function (e) {
+            var a = e.target.closest("a[data-t]");
+            if (!a) return;
+            e.preventDefault();
+            var t = parseFloat(a.getAttribute("data-t")) || 0;
+            // preload="none": vor den Metadaten geht der Sprung verloren -> danach setzen
+            if (video.readyState >= 1) video.currentTime = t;
+            else video.addEventListener("loadedmetadata", function () { video.currentTime = t; }, { once: true });
+            var p = video.play();
+            if (p && p.catch) p.catch(function () {});
+            video.scrollIntoView({ behavior: "smooth", block: "center" });
+            if (window.clarity) window.clarity("event", "video-sprung");
+        });
+    });
+
     // fade-up-Scroll-Animation (No-JS-Fallback: <noscript> zeigt Inhalte sofort).
     var faded = document.querySelectorAll(".fade-up");
     if (faded.length && "IntersectionObserver" in window) {
