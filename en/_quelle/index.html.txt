@@ -134,7 +134,7 @@ Werke hinweg" entfallen). "Galvanik- und Eloxalbetriebe" = galvanische +
 anodische Verfahren in Branchensprache. Seit 06.12.2026 (Stefan, nach dem
 Fuehrungskreis 03.12.) branchenoffen; vorher "Fuer Beschichtungsbetriebe, ..." und
 fett "Galvanik- und Eloxalbetriebe mit komplexen Prozessen". -->
-<p style="font-size:0.9rem;color:rgba(255,255,255,0.72);margin-top:16px;line-height:1.5;border-left:2px solid var(--cyan-akzent);padding-left:14px;"><strong style="color:#fff;">Zuhause in der Oberflächentechnik, im Einsatz für die produzierende Industrie</strong> · Schwerpunkt Galvanik und Eloxal · Einstieg ab 1.500 € netto.</p>
+<p class="hero-herkunft"><strong class="hero-herkunft-name">Zuhause in der Oberflächentechnik, im Einsatz für die produzierende Industrie</strong> · Schwerpunkt Galvanik und Eloxal · Einstieg ab 1.500 € netto.</p>
 <div class="hero-buttons">
 <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-hero">Kostenloses Erstgespräch</a>
 <!-- Zweiter Hero-Button fuehrt seit 21.10.2026 zu den Angebotskacheln (seit
@@ -142,7 +142,7 @@ fett "Galvanik- und Eloxalbetriebe mit komplexen Prozessen". -->
 direkt zum Musterbefund der Standortanalyse (Beleg zum Mitnehmen, 10.08.2026). -->
 <a href="#ablauf" class="btn btn-outline" data-funnel="cta-angebote-hero">Angebote und Preise</a>
 </div>
-<p style="font-size:0.82rem;color:rgba(255,255,255,0.6);margin-top:12px;letter-spacing:0.02em;">30 Minuten · unverbindlich · kostenlos</p>
+<p class="hero-klein">30 Minuten · unverbindlich · kostenlos</p>
 </div>
 <div class="hero-portrait">
 <img src="assets/img/portrait.webp" alt="Stefan Maier — Ihr Ansprechpartner">
@@ -233,11 +233,11 @@ Stationen untereinander, verbunden mit Pfeilen. Nur die Startangebote stehen als
 .weg-fuss a { color:var(--schild-blau); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(43,94,167,.35); }
 @media (max-width:760px) { .wege-grid { grid-template-columns:1fr; } }
 </style>
-<section id="ablauf" style="padding:64px 0 72px;background:var(--hellgrau);">
+<section class="s-ablauf" id="ablauf">
 <div class="container">
-<div class="section-header fade-up" style="margin-bottom:30px;">
+<div class="section-header fade-up kopf-30">
 <p class="section-label">Angebote und Preise</p>
-<h2 style="color:var(--dunkelblau);">Zwei Einstiege, zwei klare Wege.</h2>
+<h2 class="t-dunkel">Zwei Einstiege, zwei klare Wege.</h2>
 <!-- 03.11.2026 (Stefan: "in der Lesart der Personen, die die Homepage checken"): eine
 Entscheidungshilfe statt Einleitung; die Karten fuehren mit Daten und Fehlerbildern,
 KI-Anwendungsfaelle (Weg B) nur als Halbsatz der Standortanalyse. -->
@@ -348,10 +348,10 @@ mit der eigenen KI des Betriebs. Die Begleitung der Fehlerbehebung wird nicht me
 </div>
 </div>
 </div>
-<p class="fade-up" style="text-align:center;color:var(--text-light);font-size:0.88rem;margin:18px 0 0;">Alle Preise netto, zuzüglich USt.</p>
-<div class="fade-up" style="text-align:center;margin-top:30px;">
-<p style="color:var(--text-body);font-size:0.95rem;line-height:1.7;margin:0 auto;max-width:700px;">Für die Analysen werten wir Ihre Daten auf unseren eigenen Rechnern aus — bevor eine Datei Ihr Haus verlässt, vereinbaren wir die Vertraulichkeit schriftlich, abgestimmt mit Ihnen. Das fertige Werkzeug läuft bei Ihnen.</p>
-<p style="color:var(--text-light);font-size:0.9rem;margin-top:12px;">Für österreichische Betriebe können Förderungen (aws, KMU.DIGITAL) die Kosten der späteren Schritte deutlich senken.</p>
+<p class="fade-up ablauf-preise">Alle Preise netto, zuzüglich USt.</p>
+<div class="fade-up ablauf-datenort">
+<p class="ablauf-datenort-text">Für die Analysen werten wir Ihre Daten auf unseren eigenen Rechnern aus — bevor eine Datei Ihr Haus verlässt, vereinbaren wir die Vertraulichkeit schriftlich, abgestimmt mit Ihnen. Das fertige Werkzeug läuft bei Ihnen.</p>
+<p class="ablauf-foerderung">Für österreichische Betriebe können Förderungen (aws, KMU.DIGITAL) die Kosten der späteren Schritte deutlich senken.</p>
 </div>
 </div>
 </section>
@@ -406,7 +406,7 @@ KI-Partner der Plattform KI
 <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C6 2 3 5 3 8.5C3 14 10 18 10 18S17 14 17 8.5C17 5 14 2 10 2Z" stroke="#2B5EA7" stroke-width="1.5" fill="none"/><path d="M7.5 9.5L9.5 11.5L13 7.5" stroke="#2B5EA7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
 Über 20 Jahre Galvanotechnik
 </div>
-<a href="sicherheit.html" class="trust-item" style="text-decoration:none;color:inherit;cursor:pointer;border-bottom:1px dotted rgba(0,0,0,0.15);" title="Datensicherheit &amp; Compliance: EU AI Act · NIS2 · IEC 62443 · DSGVO · TÜV Trusted AI">
+<a href="sicherheit.html" class="trust-item beleg-link" title="Datensicherheit &amp; Compliance: EU AI Act · NIS2 · IEC 62443 · DSGVO · TÜV Trusted AI">
 <img src="assets/img/trustifai.png" alt="TRUSTIFAI by TÜV AUSTRIA Group" >
 Geprüft &middot; EU AI Act · NIS2
 </a>
@@ -415,44 +415,44 @@ Geprüft &middot; EU AI Act · NIS2
 </div>
 </section>
 <!-- ===== INTRO-VIDEO (Pitch) ===== -->
-<section style="padding:56px 0;background:var(--hellgrau);border-bottom:1px solid var(--silber);">
-<div class="container fade-up" style="max-width:860px;text-align:center;">
+<section class="s-pitch">
+<div class="container fade-up pitch-inhalt">
 <p class="section-label">In 2 Minuten</p>
-<h2 style="font-size:clamp(1.4rem,2.6vw,2rem);color:var(--dunkelblau);margin-bottom:22px;">Warum Galvaniken auf Daten statt Bauchgefühl setzen</h2>
+<h2 class="pitch-titel">Warum Galvaniken auf Daten statt Bauchgefühl setzen</h2>
 <!-- Predictive Quality Use Case (youtube-nocookie: kein Cookie/Tracking vor Klick, DSGVO-konform). KEINE Kundendaten im Video. -->
-<div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1B2A4A;box-shadow:0 14px 40px rgba(27,42,74,0.18);">
-<iframe src="https://www.youtube-nocookie.com/embed/lLgcKqhHOrU?rel=0" title="Predictive Quality Use Case — secure galvano ai" data-video="pitch"
+<div class="pitch-buehne">
+<iframe class="pitch-iframe" src="https://www.youtube-nocookie.com/embed/lLgcKqhHOrU?rel=0" title="Predictive Quality Use Case — secure galvano ai" data-video="pitch"
 loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+></iframe>
 </div>
-<p style="margin-top:18px;font-size:0.98rem;color:var(--text-body);">
+<p class="pitch-text">
 Lieber in Ruhe durchblättern?
-<a href="docs/unternehmenspraesentation_secure-galvano-ai.pdf" target="_blank" rel="noopener" style="color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);" title="Unternehmenspräsentation (PDF) — secure galvano ai">Unternehmenspräsentation als PDF ansehen</a>
+<a class="link-unterstrichen" href="docs/unternehmenspraesentation_secure-galvano-ai.pdf" target="_blank" rel="noopener" title="Unternehmenspräsentation (PDF) — secure galvano ai">Unternehmenspräsentation als PDF ansehen</a>
 </p>
 <!-- Verweis auf demo.html, kein zweites Video hier:
 zwei Videos uebereinander teilen die Aufmerksamkeit. -->
-<p style="margin-top:8px;font-size:0.98rem;color:var(--text-body);">
+<p class="pitch-text-2">
 Lieber die Anwendung selbst sehen?
-<a href="demo.html" style="color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);" title="Die Anwendung im Überblick — secure galvano ai" data-funnel="link-demo-startseite">So werden Ihre Prozessdaten ausgewertet (5 Min)</a>
+<a class="link-unterstrichen" href="demo.html" title="Die Anwendung im Überblick — secure galvano ai" data-funnel="link-demo-startseite">So werden Ihre Prozessdaten ausgewertet (5 Min)</a>
 </p>
 </div>
 </section>
 <!-- ===== ROTER FADEN — Fehlersuche -> Live -> Frueherkennung ===== -->
-<section id="so-funktionierts" style="padding:72px 0;background:var(--weiss);">
-<div class="container" style="max-width:900px;">
-<div class="section-header fade-up" style="margin-bottom:28px;">
+<section class="s-so-funktionierts" id="so-funktionierts">
+<div class="container inhalt-900">
+<div class="section-header fade-up kopf-28">
 <p class="section-label">Das Ziel</p>
-<h2 style="color:var(--dunkelblau);">Eingreifen, bevor der Ausschuss entsteht.</h2>
+<h2 class="t-dunkel">Eingreifen, bevor der Ausschuss entsteht.</h2>
 <p>Ein Weg, kein Baukasten. Er beginnt damit, die Ursache in Ihren vorhandenen Daten zu finden — und endet dort, wo Sie reagieren, bevor eine Abweichung entsteht. Fachleute nennen das <strong>Predictive Quality</strong>.</p>
 </div>
-<div class="fade-up" style="display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:12px;margin-bottom:26px;">
-<span style="flex:1 1 210px;background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">1 · Ursache finden</strong><br>In den Daten, die Sie ohnehin aufzeichnen. Kein Eingriff in den Betrieb.</span>
-<span style="flex:1 1 210px;background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">2 · Live sehen</strong><br>Auffälligkeiten erkennen, während die Ware noch bei Ihnen im Haus ist.</span>
-<span style="flex:1 1 210px;background:var(--weiss);border:2px solid var(--schild-blau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);box-shadow:0 6px 20px rgba(43,94,167,0.12);"><strong style="color:var(--schild-blau);">3 · Vorher reagieren</strong><br>Der Störung voraus statt hinterher — bevor Ausschuss überhaupt entsteht.</span>
+<div class="fade-up sf-kette">
+<span class="sf-glied"><strong class="t-dunkel">1 · Ursache finden</strong><br>In den Daten, die Sie ohnehin aufzeichnen. Kein Eingriff in den Betrieb.</span>
+<span class="sf-glied"><strong class="t-dunkel">2 · Live sehen</strong><br>Auffälligkeiten erkennen, während die Ware noch bei Ihnen im Haus ist.</span>
+<span class="sf-glied-aktiv"><strong class="t-blau">3 · Vorher reagieren</strong><br>Der Störung voraus statt hinterher — bevor Ausschuss überhaupt entsteht.</span>
 </div>
-<p class="fade-up" style="font-size:1rem;color:var(--text-body);line-height:1.7;margin:0 0 18px;">Ihre Überwachung bewertet jeden Messwert einzeln: Temperatur zu hoch, Alarm. Genau daran scheitert sie bei den teuren Fällen. Denn oft liegt <strong>jeder einzelne Wert im grünen Bereich</strong> — und trotzdem stimmt die Kombination nicht. Der Strom etwas niedriger, das Bad etwas kühler, die Ware ein wenig länger drin. Einzeln unauffällig, zusammen ein Fehler. Genau dieses Zusammenspiel lesen wir.</p>
-<p class="fade-up" style="font-style:italic;font-size:1.02rem;color:var(--schild-blau);line-height:1.6;border-left:3px solid var(--schild-blau);padding-left:18px;margin:0 0 22px;">„Nicht: irgendwo stimmt etwas nicht. Sondern: an dieser Stelle der Anlage, in diesem Zeitfenster — schauen Sie dort zuerst."</p>
-<p class="fade-up" style="font-size:0.95rem;color:var(--text-light);line-height:1.7;background:var(--hellgrau);border-radius:12px;padding:18px 22px;margin:0;"><strong style="color:var(--text-body);">Was das für Sie heißt:</strong> Wie weit es bei Ihnen geht, entscheiden Ihre Daten. Die Standort- oder Erstanalyse zeigt, was Ihre Datenlage trägt.</p>
+<p class="fade-up sf-text">Ihre Überwachung bewertet jeden Messwert einzeln: Temperatur zu hoch, Alarm. Genau daran scheitert sie bei den teuren Fällen. Denn oft liegt <strong>jeder einzelne Wert im grünen Bereich</strong> — und trotzdem stimmt die Kombination nicht. Der Strom etwas niedriger, das Bad etwas kühler, die Ware ein wenig länger drin. Einzeln unauffällig, zusammen ein Fehler. Genau dieses Zusammenspiel lesen wir.</p>
+<p class="fade-up sf-zitat">„Nicht: irgendwo stimmt etwas nicht. Sondern: an dieser Stelle der Anlage, in diesem Zeitfenster — schauen Sie dort zuerst."</p>
+<p class="fade-up sf-hinweis"><strong class="t-body">Was das für Sie heißt:</strong> Wie weit es bei Ihnen geht, entscheiden Ihre Daten. Die Standort- oder Erstanalyse zeigt, was Ihre Datenlage trägt.</p>
 </div>
 </section>
 <!-- ===== AUCH FUER AELTERE ANLAGEN (02.10.2026) =====
@@ -460,40 +460,40 @@ Ausgewertet wird der Bestand, auch bei alten Anlagen und aus verschiedenen Quell
 ohne Eingriff in die Steuerung. NICHT "aus jeder Steuerung" schreiben -- jedes neue
 Format braucht einen Leser. Wortlaut: BD areas/brand/messaging.md §4a.
 Weiss mit Linie oben, weil davor und danach die Hintergruende schon wechseln. -->
-<section id="bestand" style="padding:64px 0;background:var(--weiss);border-top:1px solid var(--silber);">
-<div class="container" style="max-width:900px;">
-<div class="section-header fade-up" style="margin-bottom:24px;">
+<section class="s-bestand" id="bestand">
+<div class="container inhalt-900">
+<div class="section-header fade-up kopf-24">
 <p class="section-label">Auch für ältere Anlagen</p>
-<h2 style="color:var(--dunkelblau);">Ihre Anlage muss nicht neu sein.</h2>
+<h2 class="t-dunkel">Ihre Anlage muss nicht neu sein.</h2>
 <!-- 03.11.2026 (Stefan): Grundvoraussetzung Datenbanksystem, deshalb kein Badbuch von Hand mehr -->
 <p>Ob Ihre Werte aus der Steuerung kommen oder aus dem Gleichrichter — ausgewertet wird, was heute schon aufgezeichnet wird. Auch an einer Linie, die seit zwanzig Jahren läuft und deren Quellen jede ihr eigenes Format schreiben.</p>
 </div>
-<div class="fade-up" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:22px;">
-<span style="background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">Gelesen, wie es vorliegt</strong><br>Archive der Gleichrichter, Alarmmeldungen, Laborwerte — ohne neue Sensorik.</span>
-<span style="background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">Auf eine Zeitachse gebracht</strong><br>Verschiedene Quellen in einem Bild, ohne dass der Hersteller Ihrer Steuerung mitwirken muss.</span>
-<span style="background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">Ohne Umbau</strong><br>Keine Verkabelung, kein Zugriff auf die Steuerung, kein Stillstand.</span>
+<div class="fade-up bestand-raster">
+<span class="bestand-karte"><strong class="t-dunkel">Gelesen, wie es vorliegt</strong><br>Archive der Gleichrichter, Alarmmeldungen, Laborwerte — ohne neue Sensorik.</span>
+<span class="bestand-karte"><strong class="t-dunkel">Auf eine Zeitachse gebracht</strong><br>Verschiedene Quellen in einem Bild, ohne dass der Hersteller Ihrer Steuerung mitwirken muss.</span>
+<span class="bestand-karte"><strong class="t-dunkel">Ohne Umbau</strong><br>Keine Verkabelung, kein Zugriff auf die Steuerung, kein Stillstand.</span>
 </div>
-<p class="fade-up" style="font-size:1rem;color:var(--text-body);line-height:1.7;margin:0 0 14px;">Erst auswerten, was da ist, dann entscheiden, wo investiert wird. So wissen Sie vor einer Modernisierung, an welcher Linie sie sich lohnt — und an welcher nicht. Voraussetzung: Ihre Messwerte werden in einem Datenbanksystem aufgezeichnet. Fehlt das, helfen wir bei der Wahl des passenden Partners und beim Aufbau.</p>
-<a class="fade-up" href="leistungen.html#standortanalyse" data-funnel="link-standortanalyse-bestand" style="font-size:0.95rem;color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);">So liest die Standortanalyse Ihren Bestand</a>
+<p class="fade-up bestand-text">Erst auswerten, was da ist, dann entscheiden, wo investiert wird. So wissen Sie vor einer Modernisierung, an welcher Linie sie sich lohnt — und an welcher nicht. Voraussetzung: Ihre Messwerte werden in einem Datenbanksystem aufgezeichnet. Fehlt das, helfen wir bei der Wahl des passenden Partners und beim Aufbau.</p>
+<a class="fade-up bestand-link" href="leistungen.html#standortanalyse" data-funnel="link-standortanalyse-bestand">So liest die Standortanalyse Ihren Bestand</a>
 </div>
 </section>
 <!-- ===== EINWAND-ABBAU — Datenflut + Datenhoheit (zusammengelegt) =====
 id seit 03.09.2026: als Direktziel zum Verschicken, wenn jemand fragt,
 wo die Daten verarbeitet werden. -->
-<section id="lokale-datenverarbeitung" style="padding:76px 0;background:var(--weiss);">
-<div class="container fade-up" style="max-width:920px;">
-<div class="section-header" style="margin-bottom:30px;">
+<section class="s-datenort" id="lokale-datenverarbeitung">
+<div class="container fade-up inhalt-920">
+<div class="section-header kopf-30">
 <p class="section-label">Ihre Daten bleiben geschützt</p>
-<h2 style="color:var(--dunkelblau);">Wo Ihre Daten verarbeitet werden</h2>
+<h2 class="t-dunkel">Wo Ihre Daten verarbeitet werden</h2>
 <p>Aus <strong>mehreren hundert Messpunkten</strong> und einer <strong>halben Million Signalen</strong> bleibt, was zählt — die wenigen Meldungen mit echter Ursache. Die Entscheidung bleibt bei Ihrem Techniker: Die KI liefert die Spur, entschieden wird bei Ihnen.</p>
 </div>
 <!-- Wie die Daten laufen, in drei Schritten (seit 19.10.2026, ersetzt den Abschnitt zur verkauften Workstation). Inhaltlich gedeckt vom Angebotsabsatz VERTRAULICHKEIT in BD/scripts/angebot_bauen.py; Wortlaut nach BD areas/brand/messaging.md §4b. -->
-<div class="fade-up" style="margin-top:30px;background:var(--hellgrau);border:1px solid var(--silber);border-radius:14px;padding:26px 24px;">
-<h3 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.15rem;color:var(--dunkelblau);margin:0 0 18px;text-align:center;">So arbeiten wir bei den Analysen mit Ihren Daten</h3>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;">
-<div style="background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(43,94,167,0.1);color:var(--schild-blau);flex-shrink:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.2" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/><path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/></svg></span><span style="font-family:'Montserrat',Arial,sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light);">Schritt 1</span></div><h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 6px;">Entwickelt am digitalen Zwilling</h4><p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:0;">Wir bauen Ihre Auswertung am digitalen Zwilling einer Galvanikanlage — ganz ohne Ihre echten Messdaten.</p></div>
-<div style="background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(43,94,167,0.1);color:var(--schild-blau);flex-shrink:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M1.5 20h21"/><rect x="9.4" y="9.2" width="5.2" height="4.2" rx="0.8"/><path d="M10.5 9.2V8a1.5 1.5 0 0 1 3 0v1.2"/></svg></span><span style="font-family:'Montserrat',Arial,sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light);">Schritt 2</span></div><h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 6px;">Ausgewertet bei uns</h4><p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:0;">Ihre Messwerte werden ausschließlich auf unseren eigenen, verschlüsselten Rechnern ausgewertet. Kein KI-Dienst sieht sie.</p></div>
-<div style="background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(43,94,167,0.1);color:var(--schild-blau);flex-shrink:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V11l5 3v-3l5 3V5h3v5h2V5h3v16z"/><path d="M2 21h20"/><path d="M7 17.5h2M12 17.5h2"/></svg></span><span style="font-family:'Montserrat',Arial,sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light);">Schritt 3</span></div><h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 6px;">Betrieben bei Ihnen</h4><p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:0;">Das fertige Werkzeug läuft auf Ihrer Infrastruktur, ohne Internetverbindung.</p></div>
+<div class="fade-up datenort-kasten">
+<h3 class="datenort-titel">So arbeiten wir bei den Analysen mit Ihren Daten</h3>
+<div class="datenort-raster">
+<div class="datenort-karte"><div class="datenort-kartenkopf"><span class="datenort-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.2" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/><path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/></svg></span><span class="datenort-marke">Schritt 1</span></div><h4 class="datenort-h4">Entwickelt am digitalen Zwilling</h4><p class="datenort-p">Wir bauen Ihre Auswertung am digitalen Zwilling einer Galvanikanlage — ganz ohne Ihre echten Messdaten.</p></div>
+<div class="datenort-karte"><div class="datenort-kartenkopf"><span class="datenort-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M1.5 20h21"/><rect x="9.4" y="9.2" width="5.2" height="4.2" rx="0.8"/><path d="M10.5 9.2V8a1.5 1.5 0 0 1 3 0v1.2"/></svg></span><span class="datenort-marke">Schritt 2</span></div><h4 class="datenort-h4">Ausgewertet bei uns</h4><p class="datenort-p">Ihre Messwerte werden ausschließlich auf unseren eigenen, verschlüsselten Rechnern ausgewertet. Kein KI-Dienst sieht sie.</p></div>
+<div class="datenort-karte"><div class="datenort-kartenkopf"><span class="datenort-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V11l5 3v-3l5 3V5h3v5h2V5h3v16z"/><path d="M2 21h20"/><path d="M7 17.5h2M12 17.5h2"/></svg></span><span class="datenort-marke">Schritt 3</span></div><h4 class="datenort-h4">Betrieben bei Ihnen</h4><p class="datenort-p">Das fertige Werkzeug läuft auf Ihrer Infrastruktur, ohne Internetverbindung.</p></div>
 </div>
 <!-- Bild zu Schritt 2 (seit 23.10.2026, Stefan). Bewusst KEINE Aussage ueber
 eine bestimmte Maschine, keinen Standort und keine Hardware-Angaben: Das Geraet
@@ -505,32 +505,32 @@ als Schritt 2 -- also kein "bei Ihnen im Haus" und kein "ohne fremden Zugriff",
 beides waere falsch.
 Wortlaut des Textes daneben: Sprachregel Datenort, BD areas/brand/messaging.md
 §4b (28.10.2026). -->
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;align-items:center;margin-top:20px;background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;">
-<figure style="margin:0;">
-<img src="assets/img/entwicklungsrechner.webp" width="1072" height="880" loading="lazy" decoding="async" alt="Stefan Maier an einem Rechner im eigenen Arbeitsraum" style="width:100%;height:auto;border-radius:10px;display:block;">
-<figcaption style="font-size:0.8rem;color:var(--text-light);margin-top:9px;line-height:1.5;">Ihre Daten werden an einem Rechner wie diesem ausgewertet — nicht in einer öffentlichen Cloud.</figcaption>
+<div class="datenort-foto">
+<figure class="datenort-figur">
+<img class="datenort-bild" src="assets/img/entwicklungsrechner.webp" width="1072" height="880" loading="lazy" decoding="async" alt="Stefan Maier an einem Rechner im eigenen Arbeitsraum">
+<figcaption class="datenort-bildtext">Ihre Daten werden an einem Rechner wie diesem ausgewertet — nicht in einer öffentlichen Cloud.</figcaption>
 </figure>
 <div>
-<h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 8px;">Kein fremdes Rechenzentrum</h4>
-<p style="color:var(--text-body);font-size:0.92rem;line-height:1.65;margin:0;">Ausgewertet wird lokal auf eigenen, verschlüsselten Rechnern — ohne KI-Dienst, ohne fremde Cloud. Messwerte, Namen und Rezepturen bleiben hier und gehen an niemanden weiter. Das fertige Werkzeug läuft bei Ihnen, ohne Internetverbindung.</p>
+<h4 class="datenort-foto-h4">Kein fremdes Rechenzentrum</h4>
+<p class="datenort-foto-p">Ausgewertet wird lokal auf eigenen, verschlüsselten Rechnern — ohne KI-Dienst, ohne fremde Cloud. Messwerte, Namen und Rezepturen bleiben hier und gehen an niemanden weiter. Das fertige Werkzeug läuft bei Ihnen, ohne Internetverbindung.</p>
 </div>
 </div>
-<p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:18px 0 0;text-align:center;">Die Ergebnisse gehören Ihnen, ohne Bindung an uns. Nach Projektende werden Ihre Daten auf Wunsch vollständig gelöscht, mit schriftlicher Bestätigung. <a href="sicherheit.html" data-funnel="link-sicherheit-startseite" style="color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);">Welche Prüfungen und Standards dahinterstehen</a></p>
+<p class="datenort-fuss">Die Ergebnisse gehören Ihnen, ohne Bindung an uns. Nach Projektende werden Ihre Daten auf Wunsch vollständig gelöscht, mit schriftlicher Bestätigung. <a class="link-unterstrichen" href="sicherheit.html" data-funnel="link-sicherheit-startseite">Welche Prüfungen und Standards dahinterstehen</a></p>
 </div>
 <!-- Nur die drei Fragen, die weder die Kacheln oben noch die sechs Schritte
 schon beantworten. Alles andere aus der frueheren FAQ war redundant. -->
-<div class="fade-up" style="max-width:760px;margin:34px auto 0;">
-<details class="faq-item" style="border-top:1px solid var(--silber);padding:16px 0;">
-<summary style="cursor:pointer;font-family:'Montserrat',Arial,sans-serif;font-weight:600;color:var(--dunkelblau);font-size:0.98rem;">Welche Daten brauchen Sie — und was, wenn unsere Datenlage nicht ideal ist?</summary>
-<p style="color:var(--text-body);font-size:0.93rem;line-height:1.65;margin:12px 0 0;">Das, was Sie ohnehin erfassen: Sensor-Logs, SCADA-Historie, Laborprotokolle, Reklamationsberichte. Voraussetzung ist, dass Ihre Messwerte in einem Datenbanksystem aufgezeichnet werden, nicht in Excel-Tabellen. Fehlt das, begleiten wir auf Wunsch die Wahl des passenden Partners und den Aufbau der Aufzeichnung, damit Ihre Daten KI-fähig werden. 3–12 Monate Historie sind ein guter Start. Lückenhafte Daten, verschiedene Formate, Zeitversatz sind die Regel, nicht die Ausnahme — das wird aufgearbeitet. Wo Ihre Datenlage eine Frage nicht beantwortet, erhalten Sie dazu eine klare Aussage.</p>
+<div class="fade-up faq-block">
+<details class="faq-item faq-eintrag">
+<summary class="faq-frage">Welche Daten brauchen Sie — und was, wenn unsere Datenlage nicht ideal ist?</summary>
+<p class="faq-antwort">Das, was Sie ohnehin erfassen: Sensor-Logs, SCADA-Historie, Laborprotokolle, Reklamationsberichte. Voraussetzung ist, dass Ihre Messwerte in einem Datenbanksystem aufgezeichnet werden, nicht in Excel-Tabellen. Fehlt das, begleiten wir auf Wunsch die Wahl des passenden Partners und den Aufbau der Aufzeichnung, damit Ihre Daten KI-fähig werden. 3–12 Monate Historie sind ein guter Start. Lückenhafte Daten, verschiedene Formate, Zeitversatz sind die Regel, nicht die Ausnahme — das wird aufgearbeitet. Wo Ihre Datenlage eine Frage nicht beantwortet, erhalten Sie dazu eine klare Aussage.</p>
 </details>
-<details class="faq-item" style="border-top:1px solid var(--silber);padding:16px 0;">
-<summary style="cursor:pointer;font-family:'Montserrat',Arial,sans-serif;font-weight:600;color:var(--dunkelblau);font-size:0.98rem;">Was, wenn die Ursache nicht eindeutig zu finden ist?</summary>
-<p style="color:var(--text-body);font-size:0.93rem;line-height:1.65;margin:12px 0 0;">Meistens werden die Hauptursachen klar sichtbar. In den schwierigen Fällen erhalten Sie trotzdem ein belastbares Zwischenergebnis: welche Hypothesen die Daten stützen und welche ausgeschlossen sind, plus den Vorschlag, welche gezielte Zusatzmessung die offene Frage klärt. Sie haben in jedem Fall mehr Klarheit als vorher.</p>
+<details class="faq-item faq-eintrag">
+<summary class="faq-frage">Was, wenn die Ursache nicht eindeutig zu finden ist?</summary>
+<p class="faq-antwort">Meistens werden die Hauptursachen klar sichtbar. In den schwierigen Fällen erhalten Sie trotzdem ein belastbares Zwischenergebnis: welche Hypothesen die Daten stützen und welche ausgeschlossen sind, plus den Vorschlag, welche gezielte Zusatzmessung die offene Frage klärt. Sie haben in jedem Fall mehr Klarheit als vorher.</p>
 </details>
-<details class="faq-item" style="border-top:1px solid var(--silber);border-bottom:1px solid var(--silber);padding:16px 0;">
-<summary style="cursor:pointer;font-family:'Montserrat',Arial,sans-serif;font-weight:600;color:var(--dunkelblau);font-size:0.98rem;">Wir haben mehrere Standorte. Wie läuft das?</summary>
-<p style="color:var(--text-body);font-size:0.93rem;line-height:1.65;margin:12px 0 0;">Es beginnt an einem Standort — der trägt die Analyse. An jedem weiteren steht die Methode schon, deshalb geht es dort schneller. Die Analysen rechnen wir je Standort bzw. je Fehlerbild ab, die spätere Betreuung je überwachter Anlage. Sie entscheiden Standort für Standort neu.</p>
+<details class="faq-item faq-eintrag-letzter">
+<summary class="faq-frage">Wir haben mehrere Standorte. Wie läuft das?</summary>
+<p class="faq-antwort">Es beginnt an einem Standort — der trägt die Analyse. An jedem weiteren steht die Methode schon, deshalb geht es dort schneller. Die Analysen rechnen wir je Standort bzw. je Fehlerbild ab, die spätere Betreuung je überwachter Anlage. Sie entscheiden Standort für Standort neu.</p>
 </details>
 </div>
 </div>
@@ -543,30 +543,30 @@ Urheberrecht: NUR Kurzzitate + Quellenangabe + Link. Keine VN-Fotos uebernehmen
 (©Fa/Demako, ©FA), kein VOL.AT-Logo als Bild — Quellen-Nennung als Text genuegt.
 Pflege: Karte veraltet -> ersetzen, nicht stapeln. Max. 2 Karten, sonst wirkt es wie
 ein Blog-Friedhof. Ist kein Termin offen, Karte 2 durch die naechste Neuigkeit ersetzen. -->
-<section id="aktuell" style="padding:72px 0;background:var(--weiss);border-bottom:1px solid var(--silber);">
-<div class="container fade-up" style="max-width:1000px;">
-<p class="section-label" style="text-align:center;">Aktuell</p>
-<h2 style="text-align:center;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--dunkelblau);margin-bottom:34px;">Was gerade passiert</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;">
+<section class="s-aktuell" id="aktuell">
+<div class="container fade-up inhalt-1000">
+<p class="section-label mitte">Aktuell</p>
+<h2 class="aktuell-titel">Was gerade passiert</h2>
+<div class="aktuell-raster">
 <!-- Karte 1: Presse -->
-<article style="display:flex;flex-direction:column;gap:14px;padding:28px 30px;background:var(--hellgrau);border:1px solid var(--silber);border-radius:14px;">
-<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-<span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(43,94,167,0.1);color:var(--schild-blau);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">
+<article class="akt-karte">
+<div class="akt-kopfzeile">
+<span class="akt-marke">
 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 002-2V4a2 2 0 00-2-2H8a2 2 0 00-2 2v16a2 2 0 01-2 2zm0 0a2 2 0 01-2-2v-9h4"/><line x1="10" y1="7" x2="18" y2="7"/><line x1="10" y1="11" x2="18" y2="11"/><line x1="10" y1="15" x2="14" y2="15"/></svg>
 Pressestimme
 </span>
-<span style="font-size:0.82rem;color:var(--text-light);">6. August 2026</span>
+<span class="akt-datum">6. August 2026</span>
 </div>
 <div>
-<div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-light);margin-bottom:8px;">Vorarlberger Nachrichten &middot; VOL.AT</div>
-<h3 style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:var(--dunkelblau);font-size:1.12rem;line-height:1.35;margin:0;">„Alberschwender Ingenieur entwickelt Prüf-Software, die mit KI immer besser wird“</h3>
+<div class="akt-quelle">Vorarlberger Nachrichten &middot; VOL.AT</div>
+<h3 class="akt-h3">„Alberschwender Ingenieur entwickelt Prüf-Software, die mit KI immer besser wird“</h3>
 </div>
-<blockquote style="margin:0;padding-left:16px;border-left:3px solid var(--schild-blau);color:var(--text-body);font-size:1rem;line-height:1.6;font-style:italic;">
+<blockquote class="akt-zitat">
 „Häufig liegen alle Einzelwerte im grünen Bereich — erst ihre Kombination kann zu Qualitätsproblemen führen.“
 </blockquote>
-<p style="margin:0;flex:1;color:var(--text-light);font-size:0.9rem;line-height:1.6;">Der Bericht beschreibt, wie die Auswertung Millionen von Messwerten auf wenige aussagekräftige Hinweise reduziert — und dass der erste Pilotauftrag erfolgreich abgeschlossen ist.</p>
-<div style="padding-top:14px;border-top:1px solid var(--silber);font-size:0.82rem;color:var(--text-light);line-height:1.5;">
-Bericht von Andreas Scalet, <strong style="color:var(--text-body);font-weight:600;">Vorarlberger Nachrichten</strong> — erschienen am 6.&nbsp;August 2026, auch auf VOL.AT.
+<p class="akt-text">Der Bericht beschreibt, wie die Auswertung Millionen von Messwerten auf wenige aussagekräftige Hinweise reduziert — und dass der erste Pilotauftrag erfolgreich abgeschlossen ist.</p>
+<div class="akt-fuss">
+Bericht von Andreas Scalet, <strong class="akt-fuss-name">Vorarlberger Nachrichten</strong> — erschienen am 6.&nbsp;August 2026, auch auf VOL.AT.
 </div>
 <!-- Klickfalle beseitigt (10.08.2026): Die Karte trug eine fett gesetzte Artikel-
 Ueberschrift und daneben stand eine optisch gleiche Karte MIT Button -- Besucher
@@ -578,11 +578,11 @@ gedruckten QR-Code (vol.at/supzNZ) zeigt nur den Anriss, danach Paywall (gepruef
 17.08.2026). Verlinkt wird stattdessen die WISTO-Fassung: frei lesbar, voller
 Text, Wording geprueft („geprueft" statt „zertifiziert", Erstkunde ungenannt).
 Volltext bleibt ungehostet — Nachdruckrechte liegen bei Russmedia/VN. -->
-<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
-<a href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:var(--schild-blau);color:#fff;border-radius:8px;font-weight:600;font-size:0.92rem;text-decoration:none;">
+<div class="akt-knoepfe">
+<a class="akt-knopf" href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto">
 Porträt lesen (wisto.at)
 </a>
-<a href="ueber-mich.html#fachpresse" data-funnel="presse-veroeffentlichungen" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:#fff;color:var(--schild-blau);border:1px solid var(--schild-blau);border-radius:8px;font-weight:600;font-size:0.92rem;text-decoration:none;">
+<a class="akt-knopf-hell" href="ueber-mich.html#fachpresse" data-funnel="presse-veroeffentlichungen">
 Alle Veröffentlichungen
 </a>
 </div>
@@ -591,33 +591,33 @@ Alle Veröffentlichungen
 <!-- Karte 2: Rueckblick KI Days (06.10.2026 — ersetzt die Termin-Karte, Veranstaltung vorbei).
 Foto: Mike Siblik fuer die KI Days Vorarlberg, Original im SharePoint-Ordner der
 Veranstaltung (04_Fotos Veranstalter). Naechste Neuigkeit -> diese Karte ersetzen. -->
-<article style="display:flex;flex-direction:column;gap:14px;padding:0 0 28px;background:var(--dunkelblau);border:1px solid var(--dunkelblau);border-radius:14px;overflow:hidden;">
-<img src="assets/img/ki-days-2026-vortrag.webp" width="1200" height="704" loading="lazy" decoding="async" alt="Stefan Maier beim Vortrag auf den KI Days Vorarlberg 2026 im forum Vorarlberg, Campus V Dornbirn" style="width:100%;height:auto;display:block;">
-<div style="display:flex;flex-direction:column;gap:14px;padding:0 30px;flex:1;">
-<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-<span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(0,212,255,0.14);color:var(--cyan-akzent);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">
+<article class="akt-karte-dunkel">
+<img class="akt-bild" src="assets/img/ki-days-2026-vortrag.webp" width="1200" height="704" loading="lazy" decoding="async" alt="Stefan Maier beim Vortrag auf den KI Days Vorarlberg 2026 im forum Vorarlberg, Campus V Dornbirn">
+<div class="akt-inhalt">
+<div class="akt-kopfzeile">
+<span class="akt-marke-dunkel">
 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
 Rückblick
 </span>
-<span style="font-size:0.82rem;color:rgba(255,255,255,0.66);">29. September 2026</span>
+<span class="akt-datum-dunkel">29. September 2026</span>
 </div>
 <div>
-<div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:8px;">KI Days Vorarlberg &middot; Campus V, Dornbirn</div>
-<h3 style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:#fff;font-size:1.12rem;line-height:1.35;margin:0;">Vom Meister gelernt, durch KI automatisiert</h3>
+<div class="akt-quelle-dunkel">KI Days Vorarlberg &middot; Campus V, Dornbirn</div>
+<h3 class="akt-h3-dunkel">Vom Meister gelernt, durch KI automatisiert</h3>
 </div>
-<p style="margin:0;flex:1;color:rgba(255,255,255,0.82);font-size:0.96rem;line-height:1.6;">Auf der Bühne der KI Days: wie aus vorhandenen Prozessdaten eine Ursachenanalyse wird — und warum sich die Methode aus der Galvanik auf jede Fertigung übertragen lässt.</p>
-<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-aktuell-kidays" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:var(--cyan-akzent);color:var(--dunkelblau);border-radius:8px;font-weight:700;font-size:0.92rem;text-decoration:none;align-self:flex-start;">
+<p class="akt-text-dunkel">Auf der Bühne der KI Days: wie aus vorhandenen Prozessdaten eine Ursachenanalyse wird — und warum sich die Methode aus der Galvanik auf jede Fertigung übertragen lässt.</p>
+<a class="akt-knopf-cyan" href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-aktuell-kidays">
 30 Minuten zu Ihren Daten
 </a>
-<p style="margin:0;font-size:0.75rem;color:rgba(255,255,255,0.5);">Foto: Mike Siblik / KI Days Vorarlberg</p>
+<p class="akt-klein-dunkel">Foto: Mike Siblik / KI Days Vorarlberg</p>
 </div>
 </article>
 </div>
 <!-- Knappheit — bewusst NICHT selbst behauptet, sondern als Presse-Zitat belegt. -->
-<div style="margin-top:26px;padding:24px 28px;background:var(--hellgrau);border-left:4px solid var(--logo-gruen);border-radius:0 12px 12px 0;">
-<p style="margin:0 0 10px;color:var(--dunkelblau);font-size:1.05rem;line-height:1.65;font-style:italic;">„Mittelfristig wolle das Start-up auf diesem Weg einige wenige Betriebe begleiten — bewusst in der Tiefe statt in der Breite.“</p>
-<p style="margin:0 0 14px;font-size:0.82rem;color:var(--text-light);">Vorarlberger Nachrichten &middot; VOL.AT, 6. August 2026</p>
-<p style="margin:0;color:var(--text-body);font-size:0.96rem;line-height:1.65;">Das ist das Arbeitsmodell: Eine Galvanik wächst über Jahrzehnte — wir verankern die Software gemeinsam mit dem Betrieb dort, wo sie den größten Nutzen bringt, und erweitern sie von Anlage zu Anlage. Das geht nur mit wenigen Betrieben gleichzeitig.</p>
+<div class="akt-stimme">
+<p class="akt-stimme-zitat">„Mittelfristig wolle das Start-up auf diesem Weg einige wenige Betriebe begleiten — bewusst in der Tiefe statt in der Breite.“</p>
+<p class="akt-stimme-quelle">Vorarlberger Nachrichten &middot; VOL.AT, 6. August 2026</p>
+<p class="akt-stimme-text">Das ist das Arbeitsmodell: Eine Galvanik wächst über Jahrzehnte — wir verankern die Software gemeinsam mit dem Betrieb dort, wo sie den größten Nutzen bringt, und erweitern sie von Anlage zu Anlage. Das geht nur mit wenigen Betrieben gleichzeitig.</p>
 </div>
 </div>
 </section>
@@ -638,7 +638,7 @@ Pflege: Reihenfolge alphabetisch, ein Satz je Partner, DE und EN gleich. -->
 <p><strong>GalvanoCalc &amp; Learn</strong> — kostenlose Lern- und Arbeitsplattform für die
 Galvanotechnik, eigenständig betrieben. Eine gute Anlaufstelle, wenn Grundlagen sitzen
 sollen oder im Betriebsalltag schnell etwas nachzurechnen ist.
-<a href="https://galvanocalc.app/" target="_blank" rel="noopener" style="color:var(--schild-blau);font-weight:600;">galvanocalc.app →</a></p>
+<a class="link-blau" href="https://galvanocalc.app/" target="_blank" rel="noopener">galvanocalc.app →</a></p>
 </div>
 <div class="partner-item">
 <a href="https://www.galvano-clean.de/" target="_blank" rel="noopener" data-funnel="partner-galvanoclean">
@@ -647,7 +647,7 @@ sollen oder im Betriebsalltag schnell etwas nachzurechnen ist.
 <p><strong>Galvanoclean</strong> — Dienstleister für Galvanikanlagen in Deutschland,
 eigenständig betrieben. Gefragt, wenn an der Anlage selbst etwas zu tun ist:
 Reinigung von Bädern und Absaugungen, Instandhaltung, Auf- und Umbau.
-<a href="https://www.galvano-clean.de/" target="_blank" rel="noopener" style="color:var(--schild-blau);font-weight:600;">galvano-clean.de →</a></p>
+<a class="link-blau" href="https://www.galvano-clean.de/" target="_blank" rel="noopener">galvano-clean.de →</a></p>
 </div>
 </div>
 </section>
@@ -667,7 +667,7 @@ Reinigung von Bädern und Absaugungen, Instandhaltung, Auf- und Umbau.
 <div class="meister-lightbox" id="meisterLightbox" onclick="closeMeister(event)">
 <button class="meister-lightbox-close" onclick="closeMeister(event)" aria-label="Schließen">&times;</button>
 <img src="assets/img/meisterbrief-full.jpg" alt="Meisterbrief Stefan Maier — Oberflächentechnik, WKO Kärnten 2009" loading="lazy" decoding="async" onclick="event.stopPropagation()">
-<div class="meister-lightbox-caption">Meisterbrief · Oberflächentechnik · WKO Kärnten 2009 &middot; <a href="docs/meisterbrief.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:#fff;text-decoration:underline;">als PDF öffnen</a></div>
+<div class="meister-lightbox-caption">Meisterbrief · Oberflächentechnik · WKO Kärnten 2009 &middot; <a class="lightbox-link" href="docs/meisterbrief.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation()">als PDF öffnen</a></div>
 </div>
 <!-- ===== TUEV-PRUEFBERICHT LIGHTBOX (16.11.2026) ===== -->
 <div class="meister-lightbox" id="tuevLightbox" onclick="closeMeister(event)">

@@ -584,6 +584,103 @@
             .partner { padding: 32px 0; }
             .partner-item { flex-direction: column; gap: 14px; text-align: center; }
         }
+
+        /* Ehemals Inline-Stile (seit 17.12.2026 als Klassen, gilt fuer DE und EN; die englische Seite bekommt
+           diesen Block ueber _generate_layout.py). pitch-sprache gibt es nur auf en/index.html. */
+        .hero .hero-herkunft { font-size:0.9rem; color:rgba(255,255,255,0.72); margin-top:16px; line-height:1.5; border-left:2px solid var(--cyan-akzent); padding-left:14px; }
+        .hero-herkunft-name { color:var(--weiss); }
+        .hero .hero-klein { font-size:0.82rem; color:rgba(255,255,255,0.6); margin-top:12px; letter-spacing:0.02em; }
+        .s-ablauf { padding:64px 0 72px; background:var(--hellgrau); }
+        .kopf-30 { margin-bottom:30px; }
+        .t-dunkel { color:var(--dunkelblau); }
+        .ablauf-preise { text-align:center; color:var(--text-light); font-size:0.88rem; margin:18px 0 0; }
+        .ablauf-datenort { text-align:center; margin-top:30px; }
+        .ablauf-datenort-text { color:var(--text-body); font-size:0.95rem; line-height:1.7; margin:0 auto; max-width:700px; }
+        .ablauf-foerderung { color:var(--text-light); font-size:0.9rem; margin-top:12px; }
+        .beleg-link { text-decoration:none; color:inherit; cursor:pointer; border-bottom:1px dotted rgba(0,0,0,0.15); }
+        .s-pitch { padding:56px 0; background:var(--hellgrau); border-bottom:1px solid var(--silber); }
+        .pitch-inhalt { max-width:860px; text-align:center; }
+        .pitch-titel { font-size:clamp(1.4rem,2.6vw,2rem); color:var(--dunkelblau); margin-bottom:22px; }
+        .pitch-buehne { position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:var(--dunkelblau); box-shadow:0 14px 40px rgba(27,42,74,0.18); }
+        .pitch-iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+        .pitch-text { margin-top:18px; font-size:0.98rem; color:var(--text-body); }
+        .link-unterstrichen { color:var(--schild-blau); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(43,94,167,0.35); }
+        .pitch-text-2 { margin-top:8px; font-size:0.98rem; color:var(--text-body); }
+        .s-so-funktionierts { padding:72px 0; background:var(--weiss); }
+        .inhalt-900 { max-width:900px; }
+        .kopf-28 { margin-bottom:28px; }
+        .sf-kette { display:flex; flex-wrap:wrap; align-items:stretch; justify-content:center; gap:12px; margin-bottom:26px; }
+        .sf-glied { flex:1 1 210px; background:var(--hellgrau); border-radius:12px; padding:16px 18px; font-size:0.93rem; line-height:1.5; color:var(--text-body); }
+        .sf-glied-aktiv { flex:1 1 210px; background:var(--weiss); border:2px solid var(--schild-blau); border-radius:12px; padding:16px 18px; font-size:0.93rem; line-height:1.5; color:var(--text-body); box-shadow:0 6px 20px rgba(43,94,167,0.12); }
+        .t-blau { color:var(--schild-blau); }
+        .sf-text { font-size:1rem; color:var(--text-body); line-height:1.7; margin:0 0 18px; }
+        .sf-zitat { font-style:italic; font-size:1.02rem; color:var(--schild-blau); line-height:1.6; border-left:3px solid var(--schild-blau); padding-left:18px; margin:0 0 22px; }
+        .sf-hinweis { font-size:0.95rem; color:var(--text-light); line-height:1.7; background:var(--hellgrau); border-radius:12px; padding:18px 22px; margin:0; }
+        .t-body { color:var(--text-body); }
+        .s-bestand { padding:64px 0; background:var(--weiss); border-top:1px solid var(--silber); }
+        .kopf-24 { margin-bottom:24px; }
+        .bestand-raster { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-bottom:22px; }
+        .bestand-karte { background:var(--hellgrau); border-radius:12px; padding:16px 18px; font-size:0.93rem; line-height:1.5; color:var(--text-body); }
+        .bestand-text { font-size:1rem; color:var(--text-body); line-height:1.7; margin:0 0 14px; }
+        .bestand-link { font-size:0.95rem; color:var(--schild-blau); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(43,94,167,0.35); }
+        .s-datenort { padding:76px 0; background:var(--weiss); }
+        .inhalt-920 { max-width:920px; }
+        .datenort-kasten { margin-top:30px; background:var(--hellgrau); border:1px solid var(--silber); border-radius:14px; padding:26px 24px; }
+        .datenort-titel { font-family:'Montserrat',Arial,sans-serif; font-size:1.15rem; color:var(--dunkelblau); margin:0 0 18px; text-align:center; }
+        .datenort-raster { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+        .datenort-karte { background:var(--weiss); border:1px solid var(--silber); border-radius:14px; padding:22px 20px; }
+        .datenort-kartenkopf { display:flex; align-items:center; gap:12px; margin-bottom:10px; }
+        .datenort-icon { display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:50%; background:rgba(43,94,167,0.1); color:var(--schild-blau); flex-shrink:0; }
+        .datenort-marke { font-family:'Montserrat',Arial,sans-serif; font-size:0.68rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-light); }
+        .datenort-h4 { font-family:'Montserrat',Arial,sans-serif; font-size:1.02rem; color:var(--dunkelblau); margin:0 0 6px; }
+        .datenort-p { color:var(--text-body); font-size:0.92rem; line-height:1.6; margin:0; }
+        .datenort-foto { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:24px; align-items:center; margin-top:20px; background:var(--weiss); border:1px solid var(--silber); border-radius:14px; padding:22px 20px; }
+        .datenort-figur { margin:0; }
+        .datenort-bild { width:100%; height:auto; border-radius:10px; display:block; }
+        .datenort-bildtext { font-size:0.8rem; color:var(--text-light); margin-top:9px; line-height:1.5; }
+        .datenort-foto-h4 { font-family:'Montserrat',Arial,sans-serif; font-size:1.02rem; color:var(--dunkelblau); margin:0 0 8px; }
+        .datenort-foto-p { color:var(--text-body); font-size:0.92rem; line-height:1.65; margin:0; }
+        .datenort-fuss { color:var(--text-body); font-size:0.92rem; line-height:1.6; margin:18px 0 0; text-align:center; }
+        .faq-block { max-width:760px; margin:34px auto 0; }
+        .faq-eintrag { border-top:1px solid var(--silber); padding:16px 0; }
+        .faq-item .faq-frage { cursor:pointer; font-family:'Montserrat',Arial,sans-serif; font-weight:600; color:var(--dunkelblau); font-size:0.98rem; }
+        .faq-antwort { color:var(--text-body); font-size:0.93rem; line-height:1.65; margin:12px 0 0; }
+        .faq-eintrag-letzter { border-top:1px solid var(--silber); border-bottom:1px solid var(--silber); padding:16px 0; }
+        .s-aktuell { padding:72px 0; background:var(--weiss); border-bottom:1px solid var(--silber); }
+        .inhalt-1000 { max-width:1000px; }
+        .mitte { text-align:center; }
+        .aktuell-titel { text-align:center; font-size:clamp(1.4rem,2.6vw,2rem); color:var(--dunkelblau); margin-bottom:34px; }
+        .aktuell-raster { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:22px; }
+        .akt-karte { display:flex; flex-direction:column; gap:14px; padding:28px 30px; background:var(--hellgrau); border:1px solid var(--silber); border-radius:14px; }
+        .akt-kopfzeile { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+        .akt-marke { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; background:rgba(43,94,167,0.1); color:var(--schild-blau); font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
+        .akt-datum { font-size:0.82rem; color:var(--text-light); }
+        .akt-quelle { font-family:'Montserrat',Arial,sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-light); margin-bottom:8px; }
+        .akt-h3 { font-family:'Montserrat',Arial,sans-serif; font-weight:700; color:var(--dunkelblau); font-size:1.12rem; line-height:1.35; margin:0; }
+        .akt-zitat { margin:0; padding-left:16px; border-left:3px solid var(--schild-blau); color:var(--text-body); font-size:1rem; line-height:1.6; font-style:italic; }
+        .akt-text { margin:0; flex:1; color:var(--text-light); font-size:0.9rem; line-height:1.6; }
+        .akt-fuss { padding-top:14px; border-top:1px solid var(--silber); font-size:0.82rem; color:var(--text-light); line-height:1.5; }
+        .akt-fuss-name { color:var(--text-body); font-weight:600; }
+        .akt-knoepfe { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+        .akt-knopf { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; background:var(--schild-blau); color:var(--weiss); border-radius:8px; font-weight:600; font-size:0.92rem; text-decoration:none; }
+        .akt-knopf-hell { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; background:var(--weiss); color:var(--schild-blau); border:1px solid var(--schild-blau); border-radius:8px; font-weight:600; font-size:0.92rem; text-decoration:none; }
+        .akt-karte-dunkel { display:flex; flex-direction:column; gap:14px; padding:0 0 28px; background:var(--dunkelblau); border:1px solid var(--dunkelblau); border-radius:14px; overflow:hidden; }
+        .akt-bild { width:100%; height:auto; display:block; }
+        .akt-inhalt { display:flex; flex-direction:column; gap:14px; padding:0 30px; flex:1; }
+        .akt-marke-dunkel { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; border-radius:999px; background:rgba(0,212,255,0.14); color:var(--cyan-akzent); font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
+        .akt-datum-dunkel { font-size:0.82rem; color:rgba(255,255,255,0.66); }
+        .akt-quelle-dunkel { font-family:'Montserrat',Arial,sans-serif; font-weight:700; font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase; color:rgba(255,255,255,0.6); margin-bottom:8px; }
+        .akt-h3-dunkel { font-family:'Montserrat',Arial,sans-serif; font-weight:700; color:var(--weiss); font-size:1.12rem; line-height:1.35; margin:0; }
+        .akt-text-dunkel { margin:0; flex:1; color:rgba(255,255,255,0.82); font-size:0.96rem; line-height:1.6; }
+        .akt-knopf-cyan { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; background:var(--cyan-akzent); color:var(--dunkelblau); border-radius:8px; font-weight:700; font-size:0.92rem; text-decoration:none; align-self:flex-start; }
+        .akt-klein-dunkel { margin:0; font-size:0.75rem; color:rgba(255,255,255,0.5); }
+        .akt-stimme { margin-top:26px; padding:24px 28px; background:var(--hellgrau); border-left:4px solid var(--logo-gruen); border-radius:0 12px 12px 0; }
+        .akt-stimme-zitat { margin:0 0 10px; color:var(--dunkelblau); font-size:1.05rem; line-height:1.65; font-style:italic; }
+        .akt-stimme-quelle { margin:0 0 14px; font-size:0.82rem; color:var(--text-light); }
+        .akt-stimme-text { margin:0; color:var(--text-body); font-size:0.96rem; line-height:1.65; }
+        .link-blau { color:var(--schild-blau); font-weight:600; }
+        .lightbox-link { color:var(--weiss); text-decoration:underline; }
+        .pitch-sprache { margin-top:10px; font-size:0.82rem; color:var(--text-light); }
     </style>
 <!-- END styles -->
     <noscript><style>.fade-up{opacity:1;transform:none;}</style></noscript>
@@ -633,14 +730,14 @@
                 <p>For manufacturers ready to unlock their AI potential. We show where AI pays off in your operations and build tools that work with your line data.</p>
                 <!-- Target group since 03.11.2026 (Stefan): complex processes instead of number of lines.
                      Open to all of manufacturing since 06.12.2026 (Stefan). -->
-                <p style="font-size:0.9rem;color:rgba(255,255,255,0.72);margin-top:16px;line-height:1.5;border-left:2px solid var(--cyan-akzent);padding-left:14px;"><strong style="color:#fff;">Rooted in surface finishing, working for manufacturing at large</strong> · focus on electroplating and anodizing · starting at €1,500 net (excl. VAT).</p>
+                <p class="hero-herkunft"><strong class="hero-herkunft-name">Rooted in surface finishing, working for manufacturing at large</strong> · focus on electroplating and anodizing · starting at €1,500 net (excl. VAT).</p>
                 <div class="hero-buttons">
                     <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-hero-en">Book a free intro call</a>
                     <!-- Second hero button leads to the four offer cards (since 21.10.2026): sample
                          report, product sheet and sample quote sit there for each offer. -->
                     <a href="#ablauf" class="btn btn-outline" data-funnel="cta-angebote-hero-en">Offers and prices</a>
                 </div>
-                <p style="font-size:0.82rem;color:rgba(255,255,255,0.6);margin-top:12px;letter-spacing:0.02em;">30 minutes · no obligation · free</p>
+                <p class="hero-klein">30 minutes · no obligation · free</p>
             </div>
             <div class="hero-portrait">
                 <img src="../assets/img/portrait.webp" alt="Stefan Maier — your contact">
@@ -721,11 +818,11 @@
   .weg-fuss a { color:var(--schild-blau); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(43,94,167,.35); }
   @media (max-width:760px) { .wege-grid { grid-template-columns:1fr; } }
 </style>
-<section id="ablauf" style="padding:64px 0 72px;background:var(--hellgrau);">
+<section class="s-ablauf" id="ablauf">
     <div class="container">
-        <div class="section-header fade-up" style="margin-bottom:30px;">
+        <div class="section-header fade-up kopf-30">
             <p class="section-label">Offers and prices</p>
-            <h2 style="color:var(--dunkelblau);">Two starting points, two clear paths.</h2>
+            <h2 class="t-dunkel">Two starting points, two clear paths.</h2>
             <!-- 03.11.2026 (Stefan): a decision aid instead of an intro; the cards lead with data and
                  defect patterns, AI use cases (Path B) only as a half-sentence of the Site Assessment. -->
             <p><strong>Which starting point fits?</strong> Data scattered or still unclear → Site Assessment. Readings in a database, a specific defect pattern → Initial Data Check. Before that comes a free 30-minute intro call.</p>
@@ -807,9 +904,9 @@
             </div>
         </div>
 
-        <p class="fade-up" style="text-align:center;color:var(--text-light);font-size:0.88rem;margin:18px 0 0;">All prices net, excluding VAT.</p>
-        <div class="fade-up" style="text-align:center;margin-top:30px;">
-            <p style="color:var(--text-body);font-size:0.95rem;line-height:1.7;margin:0 auto;max-width:700px;">For the analyses, we analyze your data on our own computers — before a single file leaves your building, we agree on confidentiality in writing, tailored with you. The finished tool runs at your site.</p>
+        <p class="fade-up ablauf-preise">All prices net, excluding VAT.</p>
+        <div class="fade-up ablauf-datenort">
+            <p class="ablauf-datenort-text">For the analyses, we analyze your data on our own computers — before a single file leaves your building, we agree on confidentiality in writing, tailored with you. The finished tool runs at your site.</p>
         </div>
     </div>
 </section>
@@ -858,7 +955,7 @@
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C6 2 3 5 3 8.5C3 14 10 18 10 18S17 14 17 8.5C17 5 14 2 10 2Z" stroke="#2B5EA7" stroke-width="1.5" fill="none"/><path d="M7.5 9.5L9.5 11.5L13 7.5" stroke="#2B5EA7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                     Over 20 years in electroplating
                 </div>
-                <a href="security.html" class="trust-item" style="text-decoration:none;color:inherit;cursor:pointer;border-bottom:1px dotted rgba(0,0,0,0.15);" title="Data security &amp; compliance: EU AI Act · NIS2 · IEC 62443 · GDPR · TÜV Trusted AI">
+                <a href="security.html" class="trust-item beleg-link" title="Data security &amp; compliance: EU AI Act · NIS2 · IEC 62443 · GDPR · TÜV Trusted AI">
                     <img src="../assets/img/trustifai.png" alt="TRUSTIFAI by TÜV AUSTRIA Group" >
                     Audited &middot; EU AI Act · NIS2
                 </a>
@@ -869,82 +966,82 @@
 
 
 <!-- ===== INTRO VIDEO (Pitch) ===== -->
-<section style="padding:56px 0;background:var(--hellgrau);border-bottom:1px solid var(--silber);">
-    <div class="container fade-up" style="max-width:860px;text-align:center;">
+<section class="s-pitch">
+    <div class="container fade-up pitch-inhalt">
         <p class="section-label">In 2 minutes</p>
-        <h2 style="font-size:clamp(1.4rem,2.6vw,2rem);color:var(--dunkelblau);margin-bottom:22px;">Why plating shops rely on data instead of gut feeling</h2>
+        <h2 class="pitch-titel">Why plating shops rely on data instead of gut feeling</h2>
         <!-- Predictive Quality use case (youtube-nocookie: no cookie or tracking before the click). -->
-        <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#1B2A4A;box-shadow:0 14px 40px rgba(27,42,74,0.18);">
-            <iframe src="https://www.youtube-nocookie.com/embed/lLgcKqhHOrU?rel=0" title="Predictive Quality use case — secure galvano ai" data-video="pitch-en"
+        <div class="pitch-buehne">
+            <iframe class="pitch-iframe" src="https://www.youtube-nocookie.com/embed/lLgcKqhHOrU?rel=0" title="Predictive Quality use case — secure galvano ai" data-video="pitch-en"
                     loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen
-                    style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe>
+                   ></iframe>
         </div>
-        <p style="margin-top:10px;font-size:0.82rem;color:var(--text-light);">Video in German.</p>
-        <p style="margin-top:18px;font-size:0.98rem;color:var(--text-body);">
+        <p class="pitch-sprache">Video in German.</p>
+        <p class="pitch-text">
             Prefer to browse at your own pace?
-            <a href="../docs/company-presentation_secure-galvano-ai.pdf" target="_blank" rel="noopener" style="color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);" title="Company presentation (PDF) — secure galvano ai">View the company presentation (PDF)</a>
+            <a class="link-unterstrichen" href="../docs/company-presentation_secure-galvano-ai.pdf" target="_blank" rel="noopener" title="Company presentation (PDF) — secure galvano ai">View the company presentation (PDF)</a>
         </p>
-        <p style="margin-top:8px;font-size:0.98rem;color:var(--text-body);">
+        <p class="pitch-text-2">
             Prefer to see the application itself?
-            <a href="../demo.html" style="color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);" title="The application at a glance — secure galvano ai" data-funnel="link-demo-startseite-en">How your process data is analyzed (5 min, in German)</a>
+            <a class="link-unterstrichen" href="../demo.html" title="The application at a glance — secure galvano ai" data-funnel="link-demo-startseite-en">How your process data is analyzed (5 min, in German)</a>
         </p>
     </div>
 </section>
 
 <!-- ===== THE PATH — root cause -> live -> early warning ===== -->
-<section id="so-funktionierts" style="padding:72px 0;background:var(--weiss);">
-    <div class="container" style="max-width:900px;">
-        <div class="section-header fade-up" style="margin-bottom:28px;">
+<section class="s-so-funktionierts" id="so-funktionierts">
+    <div class="container inhalt-900">
+        <div class="section-header fade-up kopf-28">
             <p class="section-label">The goal</p>
-            <h2 style="color:var(--dunkelblau);">Step in before the scrap is made.</h2>
+            <h2 class="t-dunkel">Step in before the scrap is made.</h2>
             <p>One path, not a toolkit. It starts by finding the cause in the data you already have — and ends where you react before a deviation even occurs. The industry calls this <strong>Predictive Quality</strong>.</p>
         </div>
-        <div class="fade-up" style="display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:12px;margin-bottom:26px;">
-            <span style="flex:1 1 210px;background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">1 · Find the cause</strong><br>In the data you already record. No intervention in production.</span>
-            <span style="flex:1 1 210px;background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">2 · See it live</strong><br>Spot anomalies while the parts are still in your shop.</span>
-            <span style="flex:1 1 210px;background:var(--weiss);border:2px solid var(--schild-blau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);box-shadow:0 6px 20px rgba(43,94,167,0.12);"><strong style="color:var(--schild-blau);">3 · React ahead of time</strong><br>Ahead of the disturbance instead of behind it — before any scrap is made.</span>
+        <div class="fade-up sf-kette">
+            <span class="sf-glied"><strong class="t-dunkel">1 · Find the cause</strong><br>In the data you already record. No intervention in production.</span>
+            <span class="sf-glied"><strong class="t-dunkel">2 · See it live</strong><br>Spot anomalies while the parts are still in your shop.</span>
+            <span class="sf-glied-aktiv"><strong class="t-blau">3 · React ahead of time</strong><br>Ahead of the disturbance instead of behind it — before any scrap is made.</span>
         </div>
-        <p class="fade-up" style="font-size:1rem;color:var(--text-body);line-height:1.7;margin:0 0 18px;">Your monitoring checks each reading on its own: temperature too high, alarm. That is exactly where it fails in the expensive cases. Because often <strong>every single value is in the green</strong> — and the combination is still wrong. The current a little lower, the bath a little cooler, the parts in a little longer. Unremarkable on their own, a defect together. That interplay is what we read.</p>
-        <p class="fade-up" style="font-style:italic;font-size:1.02rem;color:var(--schild-blau);line-height:1.6;border-left:3px solid var(--schild-blau);padding-left:18px;margin:0 0 22px;">“Not: something is wrong somewhere. But: at this point on the line, in this time window — look there first.”</p>
-        <p class="fade-up" style="font-size:0.95rem;color:var(--text-light);line-height:1.7;background:var(--hellgrau);border-radius:12px;padding:18px 22px;margin:0;"><strong style="color:var(--text-body);">What this means for you:</strong> How far it goes in your case depends on your data. The Site Assessment or the Initial Data Check shows what your data can support.</p>
+        <p class="fade-up sf-text">Your monitoring checks each reading on its own: temperature too high, alarm. That is exactly where it fails in the expensive cases. Because often <strong>every single value is in the green</strong> — and the combination is still wrong. The current a little lower, the bath a little cooler, the parts in a little longer. Unremarkable on their own, a defect together. That interplay is what we read.</p>
+        <p class="fade-up sf-zitat">“Not: something is wrong somewhere. But: at this point on the line, in this time window — look there first.”</p>
+        <p class="fade-up sf-hinweis"><strong class="t-body">What this means for you:</strong> How far it goes in your case depends on your data. The Site Assessment or the Initial Data Check shows what your data can support.</p>
     </div>
 </section>
 
 <!-- ===== OLDER LINES TOO ===== -->
-<section id="bestand" style="padding:64px 0;background:var(--weiss);border-top:1px solid var(--silber);">
-    <div class="container" style="max-width:900px;">
-        <div class="section-header fade-up" style="margin-bottom:24px;">
+<section class="s-bestand" id="bestand">
+    <div class="container inhalt-900">
+        <div class="section-header fade-up kopf-24">
             <p class="section-label">Older lines too</p>
-            <h2 style="color:var(--dunkelblau);">Your line doesn't have to be new.</h2>
+            <h2 class="t-dunkel">Your line doesn't have to be new.</h2>
             <!-- 03.11.2026 (Stefan): database system is the prerequisite, so no hand-kept bath log any more -->
             <p>Whether your values come from the controls or from the rectifier — we analyze what is already being recorded today. Even on a line that has been running for twenty years, where every source writes its own format.</p>
         </div>
-        <div class="fade-up" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:22px;">
-            <span style="background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">Read as it is</strong><br>Rectifier archives, alarm messages, lab values — no new sensors.</span>
-            <span style="background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">Put on one timeline</strong><br>Different sources in one picture, without needing the maker of your controls to get involved.</span>
-            <span style="background:var(--hellgrau);border-radius:12px;padding:16px 18px;font-size:0.93rem;line-height:1.5;color:var(--text-body);"><strong style="color:var(--dunkelblau);">No retrofit</strong><br>No wiring, no access to the controls, no downtime.</span>
+        <div class="fade-up bestand-raster">
+            <span class="bestand-karte"><strong class="t-dunkel">Read as it is</strong><br>Rectifier archives, alarm messages, lab values — no new sensors.</span>
+            <span class="bestand-karte"><strong class="t-dunkel">Put on one timeline</strong><br>Different sources in one picture, without needing the maker of your controls to get involved.</span>
+            <span class="bestand-karte"><strong class="t-dunkel">No retrofit</strong><br>No wiring, no access to the controls, no downtime.</span>
         </div>
-        <p class="fade-up" style="font-size:1rem;color:var(--text-body);line-height:1.7;margin:0 0 14px;">Analyze what is there first, then decide where to invest. That way, before a modernization, you know which line it pays off on — and which it doesn't. Prerequisite: your readings are recorded in a database system. If that is missing, we help you choose the right partner and set it up.</p>
-        <a class="fade-up" href="services.html#standortanalyse" data-funnel="link-standortanalyse-bestand-en" style="font-size:0.95rem;color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);">How the Site Assessment reads your existing setup</a>
+        <p class="fade-up bestand-text">Analyze what is there first, then decide where to invest. That way, before a modernization, you know which line it pays off on — and which it doesn't. Prerequisite: your readings are recorded in a database system. If that is missing, we help you choose the right partner and set it up.</p>
+        <a class="fade-up bestand-link" href="services.html#standortanalyse" data-funnel="link-standortanalyse-bestand-en">How the Site Assessment reads your existing setup</a>
     </div>
 </section>
 
 <!-- ===== OBJECTIONS — data volume and data ownership.
      id is a direct link target for questions about where the data is processed. -->
-<section id="lokale-datenverarbeitung" style="padding:76px 0;background:var(--weiss);">
-    <div class="container fade-up" style="max-width:920px;">
-        <div class="section-header" style="margin-bottom:30px;">
+<section class="s-datenort" id="lokale-datenverarbeitung">
+    <div class="container fade-up inhalt-920">
+        <div class="section-header kopf-30">
             <p class="section-label">Your data stays protected</p>
-            <h2 style="color:var(--dunkelblau);">Where your data is processed</h2>
+            <h2 class="t-dunkel">Where your data is processed</h2>
             <p>Out of <strong>several hundred measuring points</strong> and <strong>half a million signals</strong>, what remains is what matters — the few alerts with a real cause. The decision stays with your engineer: the AI points to the lead, the call is yours.</p>
         </div>
         <!-- How the data flows, in three steps (since 19.10.2026, replaces the section on the sold workstation). -->
-        <div class="fade-up" style="margin-top:30px;background:var(--hellgrau);border:1px solid var(--silber);border-radius:14px;padding:26px 24px;">
-            <h3 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.15rem;color:var(--dunkelblau);margin:0 0 18px;text-align:center;">How we work with your data during the analyses</h3>
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;">
-                <div style="background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(43,94,167,0.1);color:var(--schild-blau);flex-shrink:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.2" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/><path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/></svg></span><span style="font-family:'Montserrat',Arial,sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light);">Step 1</span></div><h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 6px;">Built on a digital twin</h4><p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:0;">We build your analysis on a digital twin of an electroplating line — entirely without your real measurement data.</p></div>
-                <div style="background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(43,94,167,0.1);color:var(--schild-blau);flex-shrink:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M1.5 20h21"/><rect x="9.4" y="9.2" width="5.2" height="4.2" rx="0.8"/><path d="M10.5 9.2V8a1.5 1.5 0 0 1 3 0v1.2"/></svg></span><span style="font-family:'Montserrat',Arial,sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light);">Step 2</span></div><h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 6px;">Analyzed on our side</h4><p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:0;">Your readings are analyzed exclusively on our own encrypted computers. No AI service sees them.</p></div>
-                <div style="background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;"><span style="display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:rgba(43,94,167,0.1);color:var(--schild-blau);flex-shrink:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V11l5 3v-3l5 3V5h3v5h2V5h3v16z"/><path d="M2 21h20"/><path d="M7 17.5h2M12 17.5h2"/></svg></span><span style="font-family:'Montserrat',Arial,sans-serif;font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-light);">Step 3</span></div><h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 6px;">Run at your site</h4><p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:0;">The finished tool runs on your infrastructure, without an internet connection.</p></div>
+        <div class="fade-up datenort-kasten">
+            <h3 class="datenort-titel">How we work with your data during the analyses</h3>
+            <div class="datenort-raster">
+                <div class="datenort-karte"><div class="datenort-kartenkopf"><span class="datenort-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.2" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/><path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/></svg></span><span class="datenort-marke">Step 1</span></div><h4 class="datenort-h4">Built on a digital twin</h4><p class="datenort-p">We build your analysis on a digital twin of an electroplating line — entirely without your real measurement data.</p></div>
+                <div class="datenort-karte"><div class="datenort-kartenkopf"><span class="datenort-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.6"/><path d="M1.5 20h21"/><rect x="9.4" y="9.2" width="5.2" height="4.2" rx="0.8"/><path d="M10.5 9.2V8a1.5 1.5 0 0 1 3 0v1.2"/></svg></span><span class="datenort-marke">Step 2</span></div><h4 class="datenort-h4">Analyzed on our side</h4><p class="datenort-p">Your readings are analyzed exclusively on our own encrypted computers. No AI service sees them.</p></div>
+                <div class="datenort-karte"><div class="datenort-kartenkopf"><span class="datenort-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V11l5 3v-3l5 3V5h3v5h2V5h3v16z"/><path d="M2 21h20"/><path d="M7 17.5h2M12 17.5h2"/></svg></span><span class="datenort-marke">Step 3</span></div><h4 class="datenort-h4">Run at your site</h4><p class="datenort-p">The finished tool runs on your infrastructure, without an internet connection.</p></div>
             </div>
 
             <!-- Image for step 2 (since 23.10.2026). No claim about a specific machine,
@@ -953,105 +1050,105 @@
                  "Symbol image" until 23.10.2026; it now hints at WHERE the data is analyzed
                  without promising more than step 2 does. Wording of the text next to it: see the
                  German page. -->
-            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;align-items:center;margin-top:20px;background:var(--weiss);border:1px solid var(--silber);border-radius:14px;padding:22px 20px;">
-                <figure style="margin:0;">
-                    <img src="../assets/img/entwicklungsrechner.webp" width="1072" height="880" loading="lazy" decoding="async" alt="Stefan Maier at a computer in his own workroom" style="width:100%;height:auto;border-radius:10px;display:block;">
-                    <figcaption style="font-size:0.8rem;color:var(--text-light);margin-top:9px;line-height:1.5;">Your data is analyzed on a computer like this one — not in a public cloud.</figcaption>
+            <div class="datenort-foto">
+                <figure class="datenort-figur">
+                    <img class="datenort-bild" src="../assets/img/entwicklungsrechner.webp" width="1072" height="880" loading="lazy" decoding="async" alt="Stefan Maier at a computer in his own workroom">
+                    <figcaption class="datenort-bildtext">Your data is analyzed on a computer like this one — not in a public cloud.</figcaption>
                 </figure>
                 <div>
-                    <h4 style="font-family:'Montserrat',Arial,sans-serif;font-size:1.02rem;color:var(--dunkelblau);margin:0 0 8px;">No third-party data center</h4>
-                    <p style="color:var(--text-body);font-size:0.92rem;line-height:1.65;margin:0;">The analysis runs locally on our own encrypted computers — no AI service, no third-party cloud. Readings, names and formulations stay here and are passed on to no one. The finished tool runs at your site, without an internet connection.</p>
+                    <h4 class="datenort-foto-h4">No third-party data center</h4>
+                    <p class="datenort-foto-p">The analysis runs locally on our own encrypted computers — no AI service, no third-party cloud. Readings, names and formulations stay here and are passed on to no one. The finished tool runs at your site, without an internet connection.</p>
                 </div>
             </div>
-            <p style="color:var(--text-body);font-size:0.92rem;line-height:1.6;margin:18px 0 0;text-align:center;">The results belong to you, with no ties to us. After the project ends, your data is fully deleted on request, with written confirmation. <a href="security.html" data-funnel="link-sicherheit-startseite-en" style="color:var(--schild-blau);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(43,94,167,0.35);">The audits and standards behind it</a></p>
+            <p class="datenort-fuss">The results belong to you, with no ties to us. After the project ends, your data is fully deleted on request, with written confirmation. <a class="link-unterstrichen" href="security.html" data-funnel="link-sicherheit-startseite-en">The audits and standards behind it</a></p>
         </div>
 
         <!-- Only the three questions the tiles above don't already answer. -->
-        <div class="fade-up" style="max-width:760px;margin:34px auto 0;">
-            <details class="faq-item" style="border-top:1px solid var(--silber);padding:16px 0;">
-                <summary style="cursor:pointer;font-family:'Montserrat',Arial,sans-serif;font-weight:600;color:var(--dunkelblau);font-size:0.98rem;">What data do you need — and what if our data isn't ideal?</summary>
-                <p style="color:var(--text-body);font-size:0.93rem;line-height:1.65;margin:12px 0 0;">What you already record: sensor logs, SCADA history, lab reports, customer complaint reports. The prerequisite is that your readings are recorded in a database system, not in Excel spreadsheets. If that is missing, we can help you choose the right partner and set up the recording so your data becomes ready for AI. 3–12 months of history is a good start. Gaps, mixed formats and time offsets are the rule, not the exception — that gets cleaned up. Where your data can't answer a question, you get a clear statement saying so.</p>
+        <div class="fade-up faq-block">
+            <details class="faq-item faq-eintrag">
+                <summary class="faq-frage">What data do you need — and what if our data isn't ideal?</summary>
+                <p class="faq-antwort">What you already record: sensor logs, SCADA history, lab reports, customer complaint reports. The prerequisite is that your readings are recorded in a database system, not in Excel spreadsheets. If that is missing, we can help you choose the right partner and set up the recording so your data becomes ready for AI. 3–12 months of history is a good start. Gaps, mixed formats and time offsets are the rule, not the exception — that gets cleaned up. Where your data can't answer a question, you get a clear statement saying so.</p>
             </details>
-            <details class="faq-item" style="border-top:1px solid var(--silber);padding:16px 0;">
-                <summary style="cursor:pointer;font-family:'Montserrat',Arial,sans-serif;font-weight:600;color:var(--dunkelblau);font-size:0.98rem;">What if the cause can't be pinned down clearly?</summary>
-                <p style="color:var(--text-body);font-size:0.93rem;line-height:1.65;margin:12px 0 0;">Usually the main causes become clearly visible. In the difficult cases you still get a solid interim result: which hypotheses the data supports and which are ruled out, plus a proposal for the targeted additional measurement that settles the open question. Either way, you have more clarity than before.</p>
+            <details class="faq-item faq-eintrag">
+                <summary class="faq-frage">What if the cause can't be pinned down clearly?</summary>
+                <p class="faq-antwort">Usually the main causes become clearly visible. In the difficult cases you still get a solid interim result: which hypotheses the data supports and which are ruled out, plus a proposal for the targeted additional measurement that settles the open question. Either way, you have more clarity than before.</p>
             </details>
-            <details class="faq-item" style="border-top:1px solid var(--silber);border-bottom:1px solid var(--silber);padding:16px 0;">
-                <summary style="cursor:pointer;font-family:'Montserrat',Arial,sans-serif;font-weight:600;color:var(--dunkelblau);font-size:0.98rem;">We have several sites. How does that work?</summary>
-                <p style="color:var(--text-body);font-size:0.93rem;line-height:1.65;margin:12px 0 0;">It starts at one site — that one carries the analysis. At every additional site the method is already in place, so things move faster there. The analyses are billed per site or per defect pattern, ongoing support later per monitored line. You decide site by site.</p>
+            <details class="faq-item faq-eintrag-letzter">
+                <summary class="faq-frage">We have several sites. How does that work?</summary>
+                <p class="faq-antwort">It starts at one site — that one carries the analysis. At every additional site the method is already in place, so things move faster there. The analyses are billed per site or per defect pattern, ongoing support later per monitored line. You decide site by site.</p>
             </details>
         </div>
     </div>
 </section>
 
 <!-- ===== NEWS — press and event (moved below the data section on 21.10.2026; the offers now sit at the top) ===== -->
-<section id="aktuell" style="padding:72px 0;background:var(--weiss);border-bottom:1px solid var(--silber);">
-    <div class="container fade-up" style="max-width:1000px;">
-        <p class="section-label" style="text-align:center;">News</p>
-        <h2 style="text-align:center;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--dunkelblau);margin-bottom:34px;">What's happening now</h2>
+<section class="s-aktuell" id="aktuell">
+    <div class="container fade-up inhalt-1000">
+        <p class="section-label mitte">News</p>
+        <h2 class="aktuell-titel">What's happening now</h2>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;">
+        <div class="aktuell-raster">
 
             <!-- Card 1: press -->
-            <article style="display:flex;flex-direction:column;gap:14px;padding:28px 30px;background:var(--hellgrau);border:1px solid var(--silber);border-radius:14px;">
-                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-                    <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(43,94,167,0.1);color:var(--schild-blau);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">
+            <article class="akt-karte">
+                <div class="akt-kopfzeile">
+                    <span class="akt-marke">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 002-2V4a2 2 0 00-2-2H8a2 2 0 00-2 2v16a2 2 0 01-2 2zm0 0a2 2 0 01-2-2v-9h4"/><line x1="10" y1="7" x2="18" y2="7"/><line x1="10" y1="11" x2="18" y2="11"/><line x1="10" y1="15" x2="14" y2="15"/></svg>
                         In the press
                     </span>
-                    <span style="font-size:0.82rem;color:var(--text-light);">August 6, 2026</span>
+                    <span class="akt-datum">August 6, 2026</span>
                 </div>
                 <div>
-                    <div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-light);margin-bottom:8px;">Vorarlberger Nachrichten &middot; VOL.AT</div>
-                    <h3 style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:var(--dunkelblau);font-size:1.12rem;line-height:1.35;margin:0;">“Alberschwende engineer develops inspection software that keeps getting better with AI”</h3>
+                    <div class="akt-quelle">Vorarlberger Nachrichten &middot; VOL.AT</div>
+                    <h3 class="akt-h3">“Alberschwende engineer develops inspection software that keeps getting better with AI”</h3>
                 </div>
-                <blockquote style="margin:0;padding-left:16px;border-left:3px solid var(--schild-blau);color:var(--text-body);font-size:1rem;line-height:1.6;font-style:italic;">
+                <blockquote class="akt-zitat">
                     “Often every single value is in the green — only their combination can lead to quality problems.”
                 </blockquote>
-                <p style="margin:0;flex:1;color:var(--text-light);font-size:0.9rem;line-height:1.6;">The article describes how the analysis boils millions of readings down to a few meaningful leads — and that the first pilot project has been successfully completed.</p>
-                <div style="padding-top:14px;border-top:1px solid var(--silber);font-size:0.82rem;color:var(--text-light);line-height:1.5;">
-                    Article by Andreas Scalet, <strong style="color:var(--text-body);font-weight:600;">Vorarlberger Nachrichten</strong> — published August 6, 2026, also on VOL.AT.
+                <p class="akt-text">The article describes how the analysis boils millions of readings down to a few meaningful leads — and that the first pilot project has been successfully completed.</p>
+                <div class="akt-fuss">
+                    Article by Andreas Scalet, <strong class="akt-fuss-name">Vorarlberger Nachrichten</strong> — published August 6, 2026, also on VOL.AT.
                 </div>
-                <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
-                    <a href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto-en" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:var(--schild-blau);color:#fff;border-radius:8px;font-weight:600;font-size:0.92rem;text-decoration:none;">
+                <div class="akt-knoepfe">
+                    <a class="akt-knopf" href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto-en">
                         Read the profile (wisto.at, in German)
                     </a>
-                    <a href="about.html#fachpresse" data-funnel="presse-veroeffentlichungen-en" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:#fff;color:var(--schild-blau);border:1px solid var(--schild-blau);border-radius:8px;font-weight:600;font-size:0.92rem;text-decoration:none;">
+                    <a class="akt-knopf-hell" href="about.html#fachpresse" data-funnel="presse-veroeffentlichungen-en">
                         All publications
                     </a>
                 </div>
             </article>
 
             <!-- Card 2: looking back at KI Days -->
-            <article style="display:flex;flex-direction:column;gap:14px;padding:0 0 28px;background:var(--dunkelblau);border:1px solid var(--dunkelblau);border-radius:14px;overflow:hidden;">
-                <img src="../assets/img/ki-days-2026-vortrag.webp" width="1200" height="704" loading="lazy" decoding="async" alt="Stefan Maier giving a talk at KI Days Vorarlberg 2026 at forum Vorarlberg, Campus V Dornbirn" style="width:100%;height:auto;display:block;">
-                <div style="display:flex;flex-direction:column;gap:14px;padding:0 30px;flex:1;">
-                    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-                        <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(0,212,255,0.14);color:var(--cyan-akzent);font-size:0.7rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;">
+            <article class="akt-karte-dunkel">
+                <img class="akt-bild" src="../assets/img/ki-days-2026-vortrag.webp" width="1200" height="704" loading="lazy" decoding="async" alt="Stefan Maier giving a talk at KI Days Vorarlberg 2026 at forum Vorarlberg, Campus V Dornbirn">
+                <div class="akt-inhalt">
+                    <div class="akt-kopfzeile">
+                        <span class="akt-marke-dunkel">
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
                             Looking back
                         </span>
-                        <span style="font-size:0.82rem;color:rgba(255,255,255,0.66);">September 29, 2026</span>
+                        <span class="akt-datum-dunkel">September 29, 2026</span>
                     </div>
                     <div>
-                        <div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:8px;">KI Days Vorarlberg &middot; Campus V, Dornbirn</div>
-                        <h3 style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:#fff;font-size:1.12rem;line-height:1.35;margin:0;">Learned from the master, automated by AI</h3>
+                        <div class="akt-quelle-dunkel">KI Days Vorarlberg &middot; Campus V, Dornbirn</div>
+                        <h3 class="akt-h3-dunkel">Learned from the master, automated by AI</h3>
                     </div>
-                    <p style="margin:0;flex:1;color:rgba(255,255,255,0.82);font-size:0.96rem;line-height:1.6;">On stage at KI Days: how existing process data turns into a root cause analysis — and why the method from electroplating carries over to any kind of manufacturing.</p>
-                    <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" data-funnel="cta-aktuell-kidays-en" style="display:inline-flex;align-items:center;gap:8px;padding:11px 20px;background:var(--cyan-akzent);color:var(--dunkelblau);border-radius:8px;font-weight:700;font-size:0.92rem;text-decoration:none;align-self:flex-start;">
+                    <p class="akt-text-dunkel">On stage at KI Days: how existing process data turns into a root cause analysis — and why the method from electroplating carries over to any kind of manufacturing.</p>
+                    <a class="akt-knopf-cyan" href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" data-funnel="cta-aktuell-kidays-en">
                         30 minutes on your data
                     </a>
-                    <p style="margin:0;font-size:0.75rem;color:rgba(255,255,255,0.5);">Photo: Mike Siblik / KI Days Vorarlberg</p>
+                    <p class="akt-klein-dunkel">Photo: Mike Siblik / KI Days Vorarlberg</p>
                 </div>
             </article>
 
         </div>
 
         <!-- Limited capacity, backed by a press quote rather than claimed. -->
-        <div style="margin-top:26px;padding:24px 28px;background:var(--hellgrau);border-left:4px solid var(--logo-gruen);border-radius:0 12px 12px 0;">
-            <p style="margin:0 0 10px;color:var(--dunkelblau);font-size:1.05rem;line-height:1.65;font-style:italic;">“In the medium term, the start-up wants to work with just a few companies this way — deliberately in depth rather than in breadth.”</p>
-            <p style="margin:0 0 14px;font-size:0.82rem;color:var(--text-light);">Vorarlberger Nachrichten &middot; VOL.AT, August 6, 2026</p>
-            <p style="margin:0;color:var(--text-body);font-size:0.96rem;line-height:1.65;">That is the working model: a plating shop grows over decades. Together with the shop, we anchor the software where it brings the most value and extend it line by line. That only works with a few shops at a time.</p>
+        <div class="akt-stimme">
+            <p class="akt-stimme-zitat">“In the medium term, the start-up wants to work with just a few companies this way — deliberately in depth rather than in breadth.”</p>
+            <p class="akt-stimme-quelle">Vorarlberger Nachrichten &middot; VOL.AT, August 6, 2026</p>
+            <p class="akt-stimme-text">That is the working model: a plating shop grows over decades. Together with the shop, we anchor the software where it brings the most value and extend it line by line. That only works with a few shops at a time.</p>
         </div>
     </div>
 </section>
@@ -1070,7 +1167,7 @@
             <p><strong>GalvanoCalc &amp; Learn</strong> — a free learning and calculation platform for
                 electroplating, run independently. A good place to go when the basics need to stick or
                 something needs a quick calculation during the working day.
-                <a href="https://galvanocalc.app/" target="_blank" rel="noopener" style="color:var(--schild-blau);font-weight:600;">galvanocalc.app →</a></p>
+                <a class="link-blau" href="https://galvanocalc.app/" target="_blank" rel="noopener">galvanocalc.app →</a></p>
         </div>
         <div class="partner-item">
             <a href="https://www.galvano-clean.de/" target="_blank" rel="noopener" data-funnel="partner-galvanoclean-en">
@@ -1079,7 +1176,7 @@
             <p><strong>Galvanoclean</strong> — a service provider for plating lines in Germany, run
                 independently. Worth a call when the line itself needs work: cleaning of tanks and
                 extraction systems, maintenance, installation and conversion.
-                <a href="https://www.galvano-clean.de/" target="_blank" rel="noopener" style="color:var(--schild-blau);font-weight:600;">galvano-clean.de →</a></p>
+                <a class="link-blau" href="https://www.galvano-clean.de/" target="_blank" rel="noopener">galvano-clean.de →</a></p>
         </div>
     </div>
 </section>
@@ -1101,7 +1198,7 @@
 <div class="meister-lightbox" id="meisterLightbox" onclick="closeMeister(event)">
     <button class="meister-lightbox-close" onclick="closeMeister(event)" aria-label="Close">&times;</button>
     <img src="../assets/img/meisterbrief-full.jpg" alt="Master craftsman diploma of Stefan Maier — surface finishing, WKO Carinthia 2009" loading="lazy" decoding="async" onclick="event.stopPropagation()">
-    <div class="meister-lightbox-caption">Master craftsman diploma · Surface finishing · WKO Carinthia 2009 &middot; <a href="../docs/meisterbrief.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:#fff;text-decoration:underline;">open as PDF (German)</a></div>
+    <div class="meister-lightbox-caption">Master craftsman diploma · Surface finishing · WKO Carinthia 2009 &middot; <a class="lightbox-link" href="../docs/meisterbrief.pdf" target="_blank" rel="noopener" onclick="event.stopPropagation()">open as PDF (German)</a></div>
 </div>
 
 <!-- ===== TUEV INSPECTION REPORT LIGHTBOX (16.11.2026) ===== -->

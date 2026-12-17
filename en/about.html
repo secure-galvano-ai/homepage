@@ -426,6 +426,28 @@
             .story { padding: 60px 0; }
             .credentials { padding: 60px 0 80px; }
         }
+
+        /* Ehemals Inline-Stile (seit 17.12.2026 als Klassen, gilt fuer DE und EN; Farben als Tokens) */
+        .hero-absatz { margin:0 0 18px; }
+        .story-figur { margin:24px auto 28px; max-width:360px; text-align:center; }
+        .story-bild { width:100%; height:auto; border-radius:12px; box-shadow:0 12px 28px rgba(27,42,74,0.18); }
+        .story-bildtext { margin-top:10px; font-size:0.84rem; color:var(--text-light); line-height:1.5; }
+        .s-fachpresse { padding:64px 0; background:var(--weiss); border-top:1px solid var(--silber); }
+        .inhalt-920 { max-width:920px; }
+        .fp-label { text-align:center; font-family:'Montserrat',Arial,sans-serif; font-weight:700; letter-spacing:0.12em; font-size:0.78rem; color:var(--schild-blau); text-transform:uppercase; margin-bottom:20px; }
+        .fp-raster { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
+        .fp-karte { display:flex; flex-direction:column; gap:14px; padding:24px 26px; background:var(--hellgrau); border:1px solid var(--silber); border-radius:12px; grid-column:1/-1; }
+        .fp-kopf { display:flex; align-items:center; gap:16px; }
+        .fp-icon { width:52px; height:52px; border-radius:10px; background:linear-gradient(135deg,var(--schild-blau) 0%,var(--dunkelblau) 100%); display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 12px rgba(27,42,74,0.18); }
+        .fp-marke { display:inline-block; font-size:0.66rem; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; color:var(--logo-gruen); }
+        .fp-titel { font-family:'Montserrat',Arial,sans-serif; font-weight:700; color:var(--dunkelblau); font-size:1rem; line-height:1.3; }
+        .fp-text { color:var(--text-light); font-size:0.9rem; line-height:1.55; margin:0; flex:1; }
+        .fp-fuss { padding-top:14px; border-top:1px solid var(--silber); font-size:0.82rem; color:var(--text-light); line-height:1.5; }
+        .fp-fuss-name { color:var(--text-body); font-weight:600; }
+        .fp-knopf { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; background:var(--schild-blau); color:var(--weiss); border-radius:8px; font-weight:600; font-size:0.9rem; text-decoration:none; align-self:flex-start; }
+        .fp-icon-hoch { width:52px; height:66px; border-radius:6px; background:linear-gradient(135deg,var(--schild-blau) 0%,var(--dunkelblau) 100%); display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 12px rgba(27,42,74,0.18); }
+        .fp-knopf-2 { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; background:var(--schild-blau); color:var(--weiss); border-radius:8px; font-weight:600; font-size:0.9rem; text-decoration:none; align-self:flex-start; transition:background 0.2s; }
+        .fp-knopf:hover, .fp-knopf-2:hover { background: var(--dunkelblau); }
     </style>
 <!-- END styles -->
 
@@ -465,7 +487,7 @@
                 <p class="label">About me</p>
                 <h1>Stefan Maier</h1>
                 <p class="role">Master electroplater with a background in materials physics — now AI &amp; data systems for manufacturing</p>
-                <p style="margin:0 0 18px;"><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-uebermich-hero-en">Book a free intro call</a></p>
+                <p class="hero-absatz"><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-uebermich-hero-en">Book a free intro call</a></p>
                 <p class="lead">More than 20 years of hands-on work at the plating tank, a degree in materials physics on top of that, and experience building AI systems that actually get used in production. Here you will find my background and the documented milestones of my career.</p>
                 <div class="page-hero-links">
                     <!-- 16.11.2026 (Stefan): seal at the top, opens the inspection report like the card under credentials -->
@@ -520,9 +542,9 @@
 
         <p>My career started where it smells of acid and gloves are mandatory: in the stripping department of a plating shop. I completed an apprenticeship as a surface finishing technician, later passed the master craftsman exam in surface finishing (Meisterprüfung), and spent 15 years working directly on plating lines — from running the line to process engineering. In total, that adds up to more than 20 years in the industry.</p>
 
-        <figure style="margin:24px auto 28px;max-width:360px;text-align:center;">
-            <img src="../assets/img/stefan-entmetallisierung.jpg" alt="Stefan Maier in the early 2000s in the stripping department of a plating shop, wearing a chemical protective suit at the plating tank" width="760" height="1145" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px rgba(27,42,74,0.18);">
-            <figcaption style="margin-top:10px;font-size:0.84rem;color:#64748b;line-height:1.5;">Early 2000s, in the stripping department. Even back then I wanted the same thing: all process data in one place — instead of pulling records together from several sources to get to the bottom of a quality problem.</figcaption>
+        <figure class="story-figur">
+            <img class="story-bild" src="../assets/img/stefan-entmetallisierung.jpg" alt="Stefan Maier in the early 2000s in the stripping department of a plating shop, wearing a chemical protective suit at the plating tank" width="760" height="1145" loading="lazy" decoding="async">
+            <figcaption class="story-bildtext">Early 2000s, in the stripping department. Even back then I wanted the same thing: all process data in one place — instead of pulling records together from several sources to get to the bottom of a quality problem.</figcaption>
         </figure>
         <p>I know what it feels like when a bath goes off or a customer complaint comes in, and during root cause analysis you lose track of hundreds of individual readings. That experience went into the analysis logic: a prioritized list of recommended actions for each analysis run, which helps your team plan its work and spot deviations before they turn into scrap.</p>
         <p>Alongside that, I studied physics at the University of Vienna (Universität Wien) — MSc in Environmental Physics with a focus on materials physics, grade average 1.1 (on the Austrian scale, where 1 is the best grade), graduated with distinction. My master's thesis on high-pressure torsion of high-entropy alloys taught me how to derive reproducible results from measurement data — a discipline that is rarely formalized in day-to-day production.</p>
@@ -614,47 +636,47 @@
 </main>
 
 <!-- ===== PRESS / PUBLICATIONS ===== -->
-<section id="fachpresse" style="padding:64px 0;background:#FFFFFF;border-top:1px solid #E0E5EC;">
-    <div class="container" style="max-width:920px;">
-        <p style="text-align:center;font-family:'Montserrat',Arial,sans-serif;font-weight:700;letter-spacing:0.12em;font-size:0.78rem;color:#2B5EA7;text-transform:uppercase;margin-bottom:20px;">Press &amp; Publications</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;">
+<section class="s-fachpresse" id="fachpresse">
+    <div class="container inhalt-920">
+        <p class="fp-label">Press &amp; Publications</p>
+        <div class="fp-raster">
 
             <!-- Media report: copyright -- short quote + source + link only, no newspaper photos or logos -->
-            <div style="display:flex;flex-direction:column;gap:14px;padding:24px 26px;background:#F4F6F9;border:1px solid #E0E5EC;border-radius:12px;grid-column:1/-1;">
-                <div style="display:flex;align-items:center;gap:16px;">
-                    <div style="width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#2B5EA7 0%,#1B2A4A 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(27,42,74,0.18);">
+            <div class="fp-karte">
+                <div class="fp-kopf">
+                    <div class="fp-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 002-2V4a2 2 0 00-2-2H8a2 2 0 00-2 2v16a2 2 0 01-2 2zm0 0a2 2 0 01-2-2v-9h4"/><line x1="10" y1="7" x2="18" y2="7"/><line x1="10" y1="11" x2="18" y2="11"/><line x1="10" y1="15" x2="14" y2="15"/></svg>
                     </div>
                     <div>
-                        <span style="display:inline-block;font-size:0.66rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#3D8C3E;">Press coverage · August 6, 2026</span>
-                        <div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:#1B2A4A;font-size:1rem;line-height:1.3;">“Engineer from Alberschwende develops inspection software that keeps getting better with AI”</div>
+                        <span class="fp-marke">Press coverage · August 6, 2026</span>
+                        <div class="fp-titel">“Engineer from Alberschwende develops inspection software that keeps getting better with AI”</div>
                     </div>
                 </div>
-                <p style="color:#64748b;font-size:0.9rem;line-height:1.55;margin:0;flex:1;"><em>Vorarlberger Nachrichten · VOL.AT</em> — a profile of the AI-based inspection software for electroplating, the completed first pilot project, and the question of why individual readings in the green range can still lead to quality problems.</p>
-                <div style="padding-top:14px;border-top:1px solid #E0E5EC;font-size:0.82rem;color:#64748b;line-height:1.5;">
-                    Article by Andreas Scalet, <strong style="color:#334155;font-weight:600;">Vorarlberger Nachrichten</strong> — published on August&nbsp;6, 2026, also on VOL.AT. WISTO also published the profile on wisto.at.
+                <p class="fp-text"><em>Vorarlberger Nachrichten · VOL.AT</em> — a profile of the AI-based inspection software for electroplating, the completed first pilot project, and the question of why individual readings in the green range can still lead to quality problems.</p>
+                <div class="fp-fuss">
+                    Article by Andreas Scalet, <strong class="fp-fuss-name">Vorarlberger Nachrichten</strong> — published on August&nbsp;6, 2026, also on VOL.AT. WISTO also published the profile on wisto.at.
                 </div>
                 <!-- Links to the WISTO version only (VOL.AT is behind a paywall). Do not host the
                      full text here (reprint rights stay with the publisher) -- link only. -->
-                <a href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto-en" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:#2B5EA7;color:#fff;border-radius:8px;font-weight:600;font-size:0.9rem;text-decoration:none;align-self:flex-start;">
+                <a class="fp-knopf" href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto-en">
                     Read the profile (wisto.at, in German)
                 </a>
                 <!-- /Button slot -->
             </div>
 
             <!-- Article 1: published (full width since the "in preparation" card was removed on 16.11.2026) -->
-            <div style="display:flex;flex-direction:column;gap:14px;padding:24px 26px;background:#F4F6F9;border:1px solid #E0E5EC;border-radius:12px;grid-column:1/-1;">
-                <div style="display:flex;align-items:center;gap:16px;">
-                    <div style="width:52px;height:66px;border-radius:6px;background:linear-gradient(135deg,#2B5EA7 0%,#1B2A4A 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(27,42,74,0.18);">
+            <div class="fp-karte">
+                <div class="fp-kopf">
+                    <div class="fp-icon-hoch">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12v16H4z"/><path d="M16 8h4v12h-4"/><line x1="7" y1="8" x2="13" y2="8"/><line x1="7" y1="12" x2="13" y2="12"/></svg>
                     </div>
                     <div>
-                        <span style="display:inline-block;font-size:0.66rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#3D8C3E;">Published</span>
-                        <div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:#1B2A4A;font-size:1rem;line-height:1.3;">Trustworthy AI in Electroplating</div>
+                        <span class="fp-marke">Published</span>
+                        <div class="fp-titel">Trustworthy AI in Electroplating</div>
                     </div>
                 </div>
-                <p style="color:#64748b;font-size:0.9rem;line-height:1.55;margin:0;flex:1;">Trade journal <em>Galvanotechnik</em> — AI-based anomaly detection that is traceable and verifiable.</p>
-                <a href="../docs/fachartikel_leuze_vertrauenswuerdige_ki.pdf" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:#2B5EA7;color:#fff;border-radius:8px;font-weight:600;font-size:0.9rem;text-decoration:none;align-self:flex-start;transition:background 0.2s;" onmouseover="this.style.background='#1B2A4A';" onmouseout="this.style.background='#2B5EA7';">
+                <p class="fp-text">Trade journal <em>Galvanotechnik</em> — AI-based anomaly detection that is traceable and verifiable.</p>
+                <a class="fp-knopf-2" href="../docs/fachartikel_leuze_vertrauenswuerdige_ki.pdf" target="_blank" rel="noopener">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     Trade article (PDF, German)
                 </a>

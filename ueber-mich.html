@@ -429,6 +429,28 @@
             .story { padding: 60px 0; }
             .credentials { padding: 60px 0 80px; }
         }
+
+        /* Ehemals Inline-Stile (seit 17.12.2026 als Klassen, gilt fuer DE und EN; Farben als Tokens) */
+        .hero-absatz { margin:0 0 18px; }
+        .story-figur { margin:24px auto 28px; max-width:360px; text-align:center; }
+        .story-bild { width:100%; height:auto; border-radius:12px; box-shadow:0 12px 28px rgba(27,42,74,0.18); }
+        .story-bildtext { margin-top:10px; font-size:0.84rem; color:var(--text-light); line-height:1.5; }
+        .s-fachpresse { padding:64px 0; background:var(--weiss); border-top:1px solid var(--silber); }
+        .inhalt-920 { max-width:920px; }
+        .fp-label { text-align:center; font-family:'Montserrat',Arial,sans-serif; font-weight:700; letter-spacing:0.12em; font-size:0.78rem; color:var(--schild-blau); text-transform:uppercase; margin-bottom:20px; }
+        .fp-raster { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; }
+        .fp-karte { display:flex; flex-direction:column; gap:14px; padding:24px 26px; background:var(--hellgrau); border:1px solid var(--silber); border-radius:12px; grid-column:1/-1; }
+        .fp-kopf { display:flex; align-items:center; gap:16px; }
+        .fp-icon { width:52px; height:52px; border-radius:10px; background:linear-gradient(135deg,var(--schild-blau) 0%,var(--dunkelblau) 100%); display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 12px rgba(27,42,74,0.18); }
+        .fp-marke { display:inline-block; font-size:0.66rem; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; color:var(--logo-gruen); }
+        .fp-titel { font-family:'Montserrat',Arial,sans-serif; font-weight:700; color:var(--dunkelblau); font-size:1rem; line-height:1.3; }
+        .fp-text { color:var(--text-light); font-size:0.9rem; line-height:1.55; margin:0; flex:1; }
+        .fp-fuss { padding-top:14px; border-top:1px solid var(--silber); font-size:0.82rem; color:var(--text-light); line-height:1.5; }
+        .fp-fuss-name { color:var(--text-body); font-weight:600; }
+        .fp-knopf { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; background:var(--schild-blau); color:var(--weiss); border-radius:8px; font-weight:600; font-size:0.9rem; text-decoration:none; align-self:flex-start; }
+        .fp-icon-hoch { width:52px; height:66px; border-radius:6px; background:linear-gradient(135deg,var(--schild-blau) 0%,var(--dunkelblau) 100%); display:flex; align-items:center; justify-content:center; flex-shrink:0; box-shadow:0 4px 12px rgba(27,42,74,0.18); }
+        .fp-knopf-2 { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; background:var(--schild-blau); color:var(--weiss); border-radius:8px; font-weight:600; font-size:0.9rem; text-decoration:none; align-self:flex-start; transition:background 0.2s; }
+        .fp-knopf:hover, .fp-knopf-2:hover { background: var(--dunkelblau); }
     </style>
 
     <script src="assets/js/consent.js" defer></script>
@@ -471,7 +493,7 @@
                 <h1>Stefan Maier</h1>
                 <p class="role">Galvanikmeister mit Materialphysik-Hintergrund — heute KI &amp; Datensysteme für die Fertigung</p>
                 <!-- 03.11.2026: Hauptaufruf auch oben (13 Einstiege in 28 Tagen, vorher nur am Seitenende); vor dem Vorspann, damit er mobil ueber dem Einwilligungsbanner liegt -->
-                <p style="margin:0 0 18px;"><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-uebermich-hero">Kostenloses Erstgespräch buchen</a></p>
+                <p class="hero-absatz"><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-uebermich-hero">Kostenloses Erstgespräch buchen</a></p>
                 <p class="lead">Über 20 Jahre Praxis am Galvanikbecken, ein Materialphysik-Studium dazu und die Erfahrung, KI-Systeme so zu bauen, dass sie in der Produktion tatsächlich genutzt werden. Hier finden Sie meinen Werdegang und die belegten Stationen meiner Laufbahn.</p>
                 <div class="page-hero-links">
                     <!-- 16.11.2026 (Stefan): Siegel oben, oeffnet den Pruefbericht wie die Karte unter Nachweise -->
@@ -534,9 +556,9 @@
 
         <p>Meine Karriere begann dort, wo es nach Säure riecht und Handschuhe Pflicht sind: in der Entmetallisierung einer Galvanik. Ich habe die Lehre zum Oberflächentechniker abgeschlossen, später die Meisterprüfung abgelegt und 15 Jahre direkt an Galvanikanlagen verbracht — von der Linie bis zur Verfahrenstechnik. Insgesamt sind es über 20 Jahre Branchenerfahrung.</p>
 
-        <figure style="margin:24px auto 28px;max-width:360px;text-align:center;">
-            <img src="assets/img/stefan-entmetallisierung.jpg" alt="Stefan Maier Anfang der 2000er in der Entmetallisierung einer Galvanik, im Chemikalienschutzanzug an der Galvanikwanne" width="760" height="1145" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;box-shadow:0 12px 28px rgba(27,42,74,0.18);">
-            <figcaption style="margin-top:10px;font-size:0.84rem;color:#64748b;line-height:1.5;">Anfang der 2000er, in der Entmetallisierung. Schon damals derselbe Wunsch: alle Prozessdaten an einem Ort — statt Aufzeichnungen aus mehreren Quellen zusammenzusuchen, um einem Qualitätsproblem auf den Grund zu gehen.</figcaption>
+        <figure class="story-figur">
+            <img class="story-bild" src="assets/img/stefan-entmetallisierung.jpg" alt="Stefan Maier Anfang der 2000er in der Entmetallisierung einer Galvanik, im Chemikalienschutzanzug an der Galvanikwanne" width="760" height="1145" loading="lazy" decoding="async">
+            <figcaption class="story-bildtext">Anfang der 2000er, in der Entmetallisierung. Schon damals derselbe Wunsch: alle Prozessdaten an einem Ort — statt Aufzeichnungen aus mehreren Quellen zusammenzusuchen, um einem Qualitätsproblem auf den Grund zu gehen.</figcaption>
         </figure>
         <p>Ich weiß, wie es sich anfühlt, wenn ein Bad kippt oder eine Reklamation eintrifft und man in der Ursachenanalyse den Überblick über hunderte Einzelwerte verliert. Dieses Wissen ist in die Auswertungslogik eingeflossen: eine priorisierte Liste mit Handlungsempfehlungen je Auswertungslauf, die Ihrem Team hilft, Aufgaben zu planen und Abweichungen zu erkennen, bevor daraus Ausschuss wird.</p>
         <p>Parallel habe ich an der Universität Wien Physik studiert — MSc Umweltphysik mit Schwerpunkt Materialphysik, Notenschnitt 1,1, mit Auszeichnung. Die Masterarbeit über High Pressure Torsion auf High-Entropy-Alloys hat mich gelehrt, wie man aus Messdaten reproduzierbare Ergebnisse ableitet — eine Disziplin, die im Produktionsalltag selten formalisiert ist.</p>
@@ -628,48 +650,48 @@
 </main>
 
 <!-- ===== VERÖFFENTLICHUNGEN / FACHPRESSE ===== -->
-<section id="fachpresse" style="padding:64px 0;background:#FFFFFF;border-top:1px solid #E0E5EC;">
-    <div class="container" style="max-width:920px;">
-        <p style="text-align:center;font-family:'Montserrat',Arial,sans-serif;font-weight:700;letter-spacing:0.12em;font-size:0.78rem;color:#2B5EA7;text-transform:uppercase;margin-bottom:20px;">Presse &amp; Veröffentlichungen</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;">
+<section class="s-fachpresse" id="fachpresse">
+    <div class="container inhalt-920">
+        <p class="fp-label">Presse &amp; Veröffentlichungen</p>
+        <div class="fp-raster">
 
             <!-- Medienbericht: Urheberrecht — nur Kurzzitat + Quelle + Link, keine VN-Fotos, kein VOL.AT-Logo -->
-            <div style="display:flex;flex-direction:column;gap:14px;padding:24px 26px;background:#F4F6F9;border:1px solid #E0E5EC;border-radius:12px;grid-column:1/-1;">
-                <div style="display:flex;align-items:center;gap:16px;">
-                    <div style="width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#2B5EA7 0%,#1B2A4A 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(27,42,74,0.18);">
+            <div class="fp-karte">
+                <div class="fp-kopf">
+                    <div class="fp-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 002-2V4a2 2 0 00-2-2H8a2 2 0 00-2 2v16a2 2 0 01-2 2zm0 0a2 2 0 01-2-2v-9h4"/><line x1="10" y1="7" x2="18" y2="7"/><line x1="10" y1="11" x2="18" y2="11"/><line x1="10" y1="15" x2="14" y2="15"/></svg>
                     </div>
                     <div>
-                        <span style="display:inline-block;font-size:0.66rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#3D8C3E;">Pressestimme · 6. August 2026</span>
-                        <div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:#1B2A4A;font-size:1rem;line-height:1.3;">„Alberschwender Ingenieur entwickelt Prüf-Software, die mit KI immer besser wird“</div>
+                        <span class="fp-marke">Pressestimme · 6. August 2026</span>
+                        <div class="fp-titel">„Alberschwender Ingenieur entwickelt Prüf-Software, die mit KI immer besser wird“</div>
                     </div>
                 </div>
-                <p style="color:#64748b;font-size:0.9rem;line-height:1.55;margin:0;flex:1;"><em>Vorarlberger Nachrichten · VOL.AT</em> — Porträt über die KI-gestützte Prüfsoftware für die Galvanik, den abgeschlossenen ersten Pilotauftrag und die Frage, warum Einzelwerte im grünen Bereich trotzdem zu Qualitätsproblemen führen können.</p>
-                <div style="padding-top:14px;border-top:1px solid #E0E5EC;font-size:0.82rem;color:#64748b;line-height:1.5;">
-                    Bericht von Andreas Scalet, <strong style="color:#334155;font-weight:600;">Vorarlberger Nachrichten</strong> — erschienen am 6.&nbsp;August 2026, auch auf VOL.AT. Die WISTO hat das Porträt zusätzlich auf wisto.at veröffentlicht.
+                <p class="fp-text"><em>Vorarlberger Nachrichten · VOL.AT</em> — Porträt über die KI-gestützte Prüfsoftware für die Galvanik, den abgeschlossenen ersten Pilotauftrag und die Frage, warum Einzelwerte im grünen Bereich trotzdem zu Qualitätsproblemen führen können.</p>
+                <div class="fp-fuss">
+                    Bericht von Andreas Scalet, <strong class="fp-fuss-name">Vorarlberger Nachrichten</strong> — erschienen am 6.&nbsp;August 2026, auch auf VOL.AT. Die WISTO hat das Porträt zusätzlich auf wisto.at veröffentlicht.
                 </div>
                 <!-- Button-Slot gefuellt (17.08.2026) mit der WISTO-Fassung — VOL.AT bleibt aussen
                      vor (Paywall nach dem Anriss, geprueft 17.08.2026). Volltext NICHT selbst hosten
                      (Nachdruckrechte beim Verlag) — nur verlinken. -->
-                <a href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:#2B5EA7;color:#fff;border-radius:8px;font-weight:600;font-size:0.9rem;text-decoration:none;align-self:flex-start;">
+                <a class="fp-knopf" href="https://www.wisto.at/aktuell/secure-galvani-ai/" target="_blank" rel="noopener" data-funnel="presse-wisto">
                     Porträt lesen (wisto.at)
                 </a>
                 <!-- /Button-Slot -->
             </div>
 
             <!-- Artikel 1: erschienen (volle Breite, seit die Karte "in Vorbereitung" am 16.11.2026 entfiel) -->
-            <div style="display:flex;flex-direction:column;gap:14px;padding:24px 26px;background:#F4F6F9;border:1px solid #E0E5EC;border-radius:12px;grid-column:1/-1;">
-                <div style="display:flex;align-items:center;gap:16px;">
-                    <div style="width:52px;height:66px;border-radius:6px;background:linear-gradient(135deg,#2B5EA7 0%,#1B2A4A 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(27,42,74,0.18);">
+            <div class="fp-karte">
+                <div class="fp-kopf">
+                    <div class="fp-icon-hoch">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12v16H4z"/><path d="M16 8h4v12h-4"/><line x1="7" y1="8" x2="13" y2="8"/><line x1="7" y1="12" x2="13" y2="12"/></svg>
                     </div>
                     <div>
-                        <span style="display:inline-block;font-size:0.66rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#3D8C3E;">Erschienen</span>
-                        <div style="font-family:'Montserrat',Arial,sans-serif;font-weight:700;color:#1B2A4A;font-size:1rem;line-height:1.3;">Vertrauenswürdige KI in der Galvanotechnik</div>
+                        <span class="fp-marke">Erschienen</span>
+                        <div class="fp-titel">Vertrauenswürdige KI in der Galvanotechnik</div>
                     </div>
                 </div>
-                <p style="color:#64748b;font-size:0.9rem;line-height:1.55;margin:0;flex:1;">Fachzeitschrift <em>Galvanotechnik</em> — KI-gestützte Anomalieerkennung, nachvollziehbar und prüfbar.</p>
-                <a href="docs/fachartikel_leuze_vertrauenswuerdige_ki.pdf" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:10px 18px;background:#2B5EA7;color:#fff;border-radius:8px;font-weight:600;font-size:0.9rem;text-decoration:none;align-self:flex-start;transition:background 0.2s;" onmouseover="this.style.background='#1B2A4A';" onmouseout="this.style.background='#2B5EA7';">
+                <p class="fp-text">Fachzeitschrift <em>Galvanotechnik</em> — KI-gestützte Anomalieerkennung, nachvollziehbar und prüfbar.</p>
+                <a class="fp-knopf-2" href="docs/fachartikel_leuze_vertrauenswuerdige_ki.pdf" target="_blank" rel="noopener">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                     Fachartikel (PDF)
                 </a>
