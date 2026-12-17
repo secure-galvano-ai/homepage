@@ -168,7 +168,7 @@ Unsichtbare Anker: #datenanalyse, #danach, #einfuehrung, #ki-setup-check, #betre
 <p class="ablauf">Ergebnisoffen: Lässt sich die Ursache nicht eingrenzen, sagt der Befund, welche Messung fehlt. Danach auf Wunsch die Einführung in den Betrieb auf Ihrer Hardware, ohne Cloud, nach Aufwand.</p>
 <p class="preis">5.000 € netto je Fehlerbild.</p>
 <div class="links">
-<a class="btn btn-outline" href="docs/fehlerbild-beispielbefund.pdf" target="_blank" rel="noopener" data-funnel="pdf-fehlerbild-befund-leistungen">Beispiel-Befund (PDF)</a>
+<a class="btn btn-hell" href="docs/fehlerbild-beispielbefund.pdf" target="_blank" rel="noopener" data-funnel="pdf-fehlerbild-befund-leistungen">Beispiel-Befund (PDF)</a>
 </div>
 </div>
 <div class="fcard" id="ki-fahrplan">

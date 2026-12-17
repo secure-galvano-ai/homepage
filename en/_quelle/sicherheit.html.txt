@@ -86,12 +86,5 @@ BD/areas/compliance/working/datenschutz-aussagen-und-praxis.md §4. -->
 </div>
 </section>
 <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
-<script>
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-nav.classList.toggle('scrolled', window.scrollY > 20);
-});
-(function(){var t=document.getElementById('navToggle');if(!t)return;t.addEventListener('click',function(){var l=document.getElementById('navLinks');var open=l.classList.toggle('open');t.setAttribute('aria-expanded',open?'true':'false');});})();
-</script>
 </body>
 </html>

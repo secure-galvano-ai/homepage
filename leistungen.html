@@ -89,21 +89,8 @@
     <link href="assets/css/base.css" rel="stylesheet">
     <style>
         /* Gemeinsames (Tokens, Reset, Nav, Fuss, Sticky-CTA, Erklaervideo .ev, Abschluss) kommt seit
-           17.12.2026 aus assets/css/base.css; hier nur, was diese Seite anders oder allein hat. */
-        body {
-            font-family: 'Open Sans', Arial, sans-serif;
-            font-size: 16px;
-            line-height: 1.6;
-            color: var(--dunkelblau);
-            background: var(--weiss);
-            -webkit-font-smoothing: antialiased;
-        }
-        h1, h2, h3, h4 {
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 700;
-            line-height: 1.25;
-        }
-        .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+           17.12.2026 aus assets/css/base.css; hier nur, was diese Seite allein hat (seit 17.12.2026 auch keine eigene
+           Inhaltsbreite und keine eigenen Knoepfe mehr). */
 
         /* Page Hero */
         .page-hero {
@@ -142,28 +129,6 @@
             line-height: 1.75;
         }
 
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 13px 26px;
-            border-radius: 8px;
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: all 0.2s;
-        }
-        .btn-primary {
-            background: var(--schild-blau);
-            color: var(--weiss);
-        }
-        .btn-primary:hover { background: var(--schild-blau-hover); transform: translateY(-1px); }
-        .btn-outline {
-            background: var(--weiss);
-            color: var(--dunkelblau);
-            border: 1px solid var(--silber);
-        }
-        .btn-outline:hover { border-color: var(--schild-blau); color: var(--schild-blau); }
 
         /* Fragen */
         .fragen { padding: 76px 0; background: var(--hellgrau); }
@@ -361,7 +326,7 @@
                 <p class="ablauf">Ergebnisoffen: Lässt sich die Ursache nicht eingrenzen, sagt der Befund, welche Messung fehlt. Danach auf Wunsch die Einführung in den Betrieb auf Ihrer Hardware, ohne Cloud, nach Aufwand.</p>
                 <p class="preis">5.000 € netto je Fehlerbild.</p>
                 <div class="links">
-                    <a class="btn btn-outline" href="docs/fehlerbild-beispielbefund.pdf" target="_blank" rel="noopener" data-funnel="pdf-fehlerbild-befund-leistungen">Beispiel-Befund (PDF)</a>
+                    <a class="btn btn-hell" href="docs/fehlerbild-beispielbefund.pdf" target="_blank" rel="noopener" data-funnel="pdf-fehlerbild-befund-leistungen">Beispiel-Befund (PDF)</a>
                 </div>
             </div>
             <div class="fcard" id="ki-fahrplan">

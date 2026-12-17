@@ -40,21 +40,8 @@
     <link href="assets/css/base.css" rel="stylesheet">
     <style>
         /* Gemeinsames (Tokens, Reset, Nav, Fuss, Abschluss) kommt seit 17.12.2026 aus
-           assets/css/base.css; hier nur, was diese Seite anders oder allein hat. */
-        body {
-            font-family: 'Open Sans', Arial, sans-serif;
-            font-size: 16px;
-            line-height: 1.6;
-            color: var(--dunkelblau);
-            background: var(--weiss);
-            -webkit-font-smoothing: antialiased;
-        }
-        h1, h2, h3, h4 {
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 700;
-            line-height: 1.25;
-        }
-        .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+           assets/css/base.css; hier nur, was diese Seite allein hat (seit 17.12.2026 auch keine eigene
+           Inhaltsbreite und keine eigenen Knoepfe mehr). */
 
         /* Page Hero */
         .page-hero {
@@ -161,22 +148,6 @@
             margin-bottom: 16px;
         }
 
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 13px 26px;
-            border-radius: 8px;
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: all 0.2s;
-        }
-        .btn-primary {
-            background: var(--schild-blau);
-            color: var(--weiss);
-        }
-        .btn-primary:hover { background: var(--schild-blau-hover); transform: translateY(-1px); }
 
         @media (max-width: 900px) {
             .framework-head { flex-direction: column; gap: 6px; }
@@ -184,6 +155,7 @@
     </style>
 
     <script src="assets/js/consent.js" defer></script>
+    <script src="assets/js/site.js" defer></script>
 </head>
 <body>
 
@@ -339,13 +311,6 @@
 </footer>
 <!-- END footer -->
 
-<script>
-    const nav = document.getElementById('nav');
-    window.addEventListener('scroll', () => {
-        nav.classList.toggle('scrolled', window.scrollY > 20);
-    });
-    (function(){var t=document.getElementById('navToggle');if(!t)return;t.addEventListener('click',function(){var l=document.getElementById('navLinks');var open=l.classList.toggle('open');t.setAttribute('aria-expanded',open?'true':'false');});})();
-</script>
 
 </body>
 </html>
