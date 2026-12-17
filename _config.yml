@@ -1,6 +1,9 @@
 # GitHub Pages baut diese Seite mit Jekyll. Ohne diese Datei lieferte es auch die
 # Repo-Dokumentation im Root aus: README.md roh und OPTIMIERUNG.md als HTML (belegt 01.10.2026),
 # mit internen Betriebsdetails darin. Hier nur, was nicht live gehoert.
+# Seit 17.12.2026 liegt die interne Doku (OPTIMIERUNG.md, frueheres _doku/) gar nicht mehr in
+# diesem Repo: "nicht ausgeliefert" heisst nicht "nicht oeffentlich" (README § Interne Doku).
+# Der Eintrag OPTIMIERUNG.md bleibt als Netz, falls die Datei versehentlich zurueckkommt.
 #
 # NICHT docs/ eintragen: dort liegen die PDFs, auf die die Seiten verlinken. docs/_src/ und alle
 # _generate_*.py blendet Jekyll wegen des Unterstrichs ohnehin aus.

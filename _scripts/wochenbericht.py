@@ -5,7 +5,8 @@ sie nur aus. Es geht deshalb **nicht ins Netz** und verbraucht nichts vom Tagesk
 der Export-API -- ein Wochenbericht laesst sich beliebig oft neu rechnen.
 
 Warum ein Wochenbericht trotz Rauschens: Bei rund 20 Sitzungen je Woche ist eine
-Differenz zur Vorwoche **keine Aussage** (OPTIMIERUNG.md §5 sagt das schon fuer
+Differenz zur Vorwoche **keine Aussage** (OPTIMIERUNG.md §5 -- seit 17.12.2026 in der
+internen Doku, README § Interne Doku -- sagt das schon fuer
 Monatswerte). Der Bericht ist deshalb als **Ueberwachung** gebaut, nicht als
 Entscheidungsgrundlage: Laeuft der Sammler lueckenlos? Gibt es einen Ausreisser, der
 eine Erklaerung hat? Kommt ein neuer Verweis dazu? Die Trendgroesse ist der rollierende

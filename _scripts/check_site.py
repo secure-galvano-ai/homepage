@@ -205,6 +205,25 @@ def marker_content(html: str, name: str):
     return None if m is None else m.group(1)
 
 
+# ---- oeffentliches Repo: nichts Internes ---------------------------------------
+# Seit 17.12.2026 liegt die interne Doku im privaten Repo (README § Interne Doku). Diese Pruefung
+# haelt sie draussen: Anlass war eine Infrastruktur-Doku, die monatelang oeffentlich lesbar war,
+# weil "wird nicht ausgeliefert" mit "ist nicht oeffentlich" verwechselt wurde. Sie sieht nur
+# Pfade und wenige Muster in den Markdown-Dateien im Root, nicht den Verlauf.
+INTERN_PFADE = ("OPTIMIERUNG.md", "_doku", "werkzeug/aufgaben")
+INTERN_MUSTER = re.compile(
+    r"admin\.microsoft\.com|my\.ionos\.|Kundennummer|Vertragsnummer|Tenant \*\*", re.I)
+
+
+def check_oeffentlich() -> None:
+    for pfad in INTERN_PFADE:
+        if (ROOT / pfad).exists():
+            err(pfad, "interne Doku im oeffentlichen Repo -> privates Repo (README § Interne Doku)")
+    for md in sorted(ROOT.glob("*.md")):
+        for m in INTERN_MUSTER.finditer(md.read_text(encoding="utf-8")):
+            err(md.name, f"interne Angabe '{m.group(0)}' -> gehoert in die interne Doku")
+
+
 # ---- main --------------------------------------------------------------------
 def main() -> int:
     base_css = (ROOT / "assets/css/base.css").read_text(encoding="utf-8")
@@ -301,6 +320,7 @@ def main() -> int:
     # Befund gilt fuer die Site als Ganzes, nicht fuer eine einzelne Seite.
     if not args:
         check_indexierung(gen)
+        check_oeffentlich()
 
     # Englische Fassung gegen die deutsche (seit 12.10.2026). Hier eingebunden, damit
     # Gate 1 sie nicht vergessen kann -- Einzelheiten in check_englisch.py.

@@ -15,7 +15,7 @@ Flyer, Beispiel-Befund und die Nachführung im Business-Development-Repo.*
 > Seiten hinweg, SEO, Konsistenz zu Dokumenten außerhalb des Repos, und ein Deploy, den
 > man bestätigen muss.
 
-**Abgrenzung zu [`OPTIMIERUNG.md`](OPTIMIERUNG.md):** Dort steht der **monatliche
+**Abgrenzung zu `OPTIMIERUNG.md` (interne Doku, README § *Interne Doku*):** Dort steht der **monatliche
 Messlauf** — was gemessen wird, woher die Zahlen kommen, welche Entscheidungsregeln
 gelten. Hier steht, **wie eine Änderung abläuft**, wenn sie beschlossen ist. Der Messlauf
 liefert die Befunde, dieser Prozess setzt sie um. Merksatz: `OPTIMIERUNG.md` = was ist,
@@ -35,7 +35,7 @@ liefert die Befunde, dieser Prozess setzt sie um. Merksatz: `OPTIMIERUNG.md` = w
  LinkedIn
 ```
 
-**Eine Runde je Monat**, ausgelöst vom Monatslauf am zweiten Werktag ([`OPTIMIERUNG.md`](OPTIMIERUNG.md) §7). Dazwischen laufen
+**Eine Runde je Monat**, ausgelöst vom Monatslauf am zweiten Werktag (`OPTIMIERUNG.md` (interne Doku, README § *Interne Doku*) §7). Dazwischen laufen
 nur Änderungen, die aus einem belegten Befund kommen oder die ein Produkt nachziehen
 (dann gilt §*Konsistenz nach außen* unten).
 
@@ -80,7 +80,7 @@ Wie in `AGENTS.md` §5, übersetzt auf die Website:
 
 ## Schritt 3 — Umsetzen, aber höchstens drei Änderungen im Monat
 
-Die Regel steht in [`OPTIMIERUNG.md`](OPTIMIERUNG.md) §5 und ist keine Bequemlichkeit: bei
+Die Regel steht in `OPTIMIERUNG.md` (interne Doku, README § *Interne Doku*) §5 und ist keine Bequemlichkeit: bei
 rund hundert Sitzungen im Monat lässt sich die Wirkung von mehr als drei Änderungen im
 Folgemonat nicht mehr zuordnen. **Ausgenommen ist das Nachziehen eines geänderten
 Produkts** — wenn sich das Angebot ändert, muss die Kommunikation folgen, sonst
@@ -232,7 +232,7 @@ scheiterte der Deploy — zwei Stunden Suche, weil lokal alles grün war.
 
 Jede Änderung, deren Wirkung man sehen will, braucht **einen eigenen Funnel-Marker**.
 Ohne ihn ist sie im nächsten Monatslauf unsichtbar. Neue Marker in
-[`OPTIMIERUNG.md`](OPTIMIERUNG.md) §4 nachtragen, damit sie beim nächsten Lauf abgefragt
+`OPTIMIERUNG.md` (interne Doku, README § *Interne Doku*) §4 nachtragen, damit sie beim nächsten Lauf abgefragt
 werden.
 
 Im Bericht des Folgemonats steht dann unter *Wirkung der Änderungen* mit Datum, was die

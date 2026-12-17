@@ -84,7 +84,7 @@ NAV_LINKS = [
     ("demo.html", "Machine Learning"),
     # "Datenwerkstatt" (ausbildung.html) seit 03.11.2026 nicht mehr in Nav und Fuss (Stefan:
     # Fokus auf die Werkzeuge zur Fehlerursachenanalyse), seit 17.12.2026 Weiterleitung auf
-    # Leistungen (_generate_redirects.py); Herleitung in _doku/README-herleitung.md.
+    # Leistungen (_generate_redirects.py); Herleitung in der internen Doku (README-herleitung.md).
     ("ueber-mich.html", "Über mich"),
     # Seit 27.10.2026 (Stefan): eigener Reiter fuer die Haltung zu KI und Beschaeftigung --
     # nach "Ueber mich", weil es die Werte der Person hinter dem Angebot sind. Fuenf
