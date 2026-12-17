@@ -174,7 +174,6 @@ def pruefe(nur_seo: bool = False) -> tuple[list[str], list[str]]:
     in_sm = set(re.findall(r"<loc>https://secure-galvano-ai\.com/(.*?)</loc>", sm))
     for name, inhalt in echt.items():
         # noindex-Seiten gehoeren bewusst NICHT in die Sitemap (check_site.py Gate 8);
-        # seit 03.11.2026 ausbildung.html (Datenwerkstatt von der Website genommen).
         if name == "404.html" or re.search(r'<meta name="robots"[^>]*noindex', inhalt):
             continue
         ordner_url = name[: -len("index.html")] if name.endswith("index.html") else None

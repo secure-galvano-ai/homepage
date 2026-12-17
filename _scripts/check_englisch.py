@@ -44,7 +44,7 @@ KOPF_MUSTER = (
     r'<meta property="og:(?:title|description)"[^>]*>',
     r'<script type="application/ld\+json">.*?</script>',
 )
-# Woerter, die auf keiner oeffentlichen Seite stehen duerfen (README § Datenwerkstatt-Seite).
+# Woerter, die auf keiner oeffentlichen Seite stehen duerfen (README § Regeln, die dauerhaft gelten).
 GESPERRT = re.compile(r"Regelkarte|control chart", re.I)
 
 
@@ -71,9 +71,9 @@ def quelltext(de_html: str) -> str:
 
 
 # Links auf rein deutschsprachiges Material zaehlen nicht mit: Die englische Fassung laesst
-# Produktblaetter, Beispiel-Befunde, Musterangebote, Demo und Datenwerkstatt bewusst weg
+# Produktblaetter, Beispiel-Befunde, Musterangebote und die Demo bewusst weg
 # (Stefan, 21.10.2026: deutsche Unterlagen auf der englischen Seite wirken unprofessionell).
-NUR_DEUTSCH = re.compile(r'href="[^"]*(?:\.pdf|demo\.html|ausbildung\.html)(?:#[^"]*)?"')
+NUR_DEUTSCH = re.compile(r'href="[^"]*(?:\.pdf|demo\.html)(?:#[^"]*)?"')
 
 
 def _funnel_marker(rumpf: str) -> int:

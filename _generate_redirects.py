@@ -37,6 +37,10 @@ REDIRECTS = {
     "kontakt": ("/#kontakt", "Kontakt"),
     "trusted-ai": ("/forschung.html", "Forschung & TÜV-Modellprüfung"),
     "data-analytics": ("/leistungen.html", "Leistungen"),
+    # Datenwerkstatt-Seite, seit 03.11.2026 ohne Verweis, seit 17.12.2026 Weiterleitung
+    # (Aufgabe 492): Sondierungsmails vom September verlinken die Adresse noch.
+    # Schluessel mit .html wird als Datei geschrieben, nicht als Ordner.
+    "ausbildung.html": ("/leistungen.html", "Leistungen"),
 }
 
 SITE = "https://secure-galvano-ai.com"
@@ -104,14 +108,14 @@ def main() -> None:
         canonical = target.split("#")[0]
         if canonical.endswith("/index.html"):
             canonical = canonical.removesuffix("index.html")
-        out = ROOT / path / "index.html"
+        out = ROOT / path if path.endswith(".html") else ROOT / path / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(
             TEMPLATE.format(target=target, canonical=canonical, label=label, site=SITE),
             encoding="utf-8",
             newline="\n",
         )
-        print(f"  /{path}/ -> {target}")
+        print(f"  /{out.relative_to(ROOT).as_posix().removesuffix('index.html')} -> {target}")
     for path, (target, label) in SHORTLINKS.items():
         out = ROOT / path / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)

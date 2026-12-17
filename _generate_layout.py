@@ -83,8 +83,8 @@ NAV_LINKS = [
     # "Agentic AI", beide Demo-Bereiche gleich aufgebaut. Adresse bleibt demo.html.
     ("demo.html", "Machine Learning"),
     # "Datenwerkstatt" (ausbildung.html) seit 03.11.2026 nicht mehr in Nav und Fuss (Stefan:
-    # Fokus auf die Werkzeuge zur Fehlerursachenanalyse). Die Seite bleibt erreichbar, aber
-    # noindex und ohne Verweis. Wieder aufnehmen: README § Architektur.
+    # Fokus auf die Werkzeuge zur Fehlerursachenanalyse), seit 17.12.2026 Weiterleitung auf
+    # Leistungen (_generate_redirects.py); Herleitung in _doku/README-herleitung.md.
     ("ueber-mich.html", "Über mich"),
     # Seit 27.10.2026 (Stefan): eigener Reiter fuer die Haltung zu KI und Beschaeftigung --
     # nach "Ueber mich", weil es die Werte der Person hinter dem Angebot sind. Fuenf
@@ -136,9 +136,6 @@ PAGES = {
     # Seit 31.08.2026 hier statt handgepflegt: die Seite hatte den Demo-Eintrag
     # nicht mitbekommen, weil ihre Navigation als einzige nicht generiert wurde.
     "sicherheit.html": None,
-    # Neu aufgebaut am 02.09.2026 -- vorher ein Redirect-Stub auf die Startseite.
-    # Seit 03.11.2026 ohne Nav-Eintrag (noindex, nur noch fuer alte direkte Links).
-    "ausbildung.html": None,
     "ueber-mich.html": "ueber-mich.html",
     "forschung.html": "forschung.html",
     "ethik.html": "ethik.html",
