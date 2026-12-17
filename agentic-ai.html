@@ -27,7 +27,7 @@
     <link href="assets/css/base.css" rel="stylesheet">
     <style>
         /* Seite "Agentic AI" (Stefan, 04.12.2026). Bildsprache wie ethik.html
-           (ew-*-Bausteine), Kopf und Video wie demo.html (base.css, .demo-*), kuerzer und mit mehr Abbildungen. Alle Abbildungen
+           (ew-*-Bausteine), Kopf, Video und Abschluss aus base.css (.demo-*, .abschluss). Alle Abbildungen
            sind Inline-SVG bzw. HTML in den Markenfarben -- keine Screenshots, keine Fotos. */
 
         .ew-section { padding: 80px 0; }
@@ -113,19 +113,15 @@
         .ag-titel.w { fill: var(--weiss); }
         .ag-unter.w { fill: rgba(255, 255, 255, 0.82); }
         .ag-unter.c { fill: var(--cyan-akzent); }
-        .ag-zitat { fill: var(--dunkelblau); font-family: 'Open Sans', Arial, sans-serif; font-style: italic; font-size: 14px; }
         .ag-nummer { fill: var(--schild-blau); font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; font-size: 26px; }
         .ag-nummer.w { fill: var(--cyan-akzent); }
         .ag-linie { fill: none; stroke: var(--schild-blau); stroke-width: 2; stroke-dasharray: 5 5; }
-        .ag-linie.grau { stroke: var(--silber); }
         .ag-strich { fill: var(--silber); }
         .ag-balken { fill: var(--schild-blau); }
-        .ag-kurve { fill: none; stroke: var(--schild-blau); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
         .ag-agent { fill: var(--dunkelblau); }
         .ag-agent-ring { fill: none; stroke: var(--cyan-akzent); stroke-width: 2; stroke-dasharray: 4 4; }
         .ag-agent-kern { fill: var(--cyan-akzent); }
         .ag-pfeil { fill: var(--schild-blau); }
-        .ag-strich-icon { fill: none; stroke: var(--schild-blau); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
         /* Know-how: Bild und Text nebeneinander */
         .ew-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
@@ -137,16 +133,6 @@
         .ag-regel h3 { font-size: 1rem; color: var(--dunkelblau); margin-bottom: 6px; line-height: 1.35; }
         .ag-regel p { font-size: 0.92rem; color: var(--text-body); line-height: 1.65; }
         .ag-regel a { color: var(--schild-blau); text-decoration: underline; }
-
-        /* Abschluss */
-        .ew-abschluss { padding: 72px 0; background: var(--hellgrau); border-top: 1px solid var(--silber); text-align: center; }
-        .ew-abschluss h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); color: var(--dunkelblau); margin-bottom: 16px; }
-        .ew-abschluss p { color: var(--text-body); font-size: 1.02rem; line-height: 1.75; max-width: 680px; margin: 0 auto 28px; }
-        .ew-abschluss p a { color: var(--schild-blau); text-decoration: underline; }
-        .ew-abschluss .ew-klein { margin: 14px auto 0; font-size: 0.82rem; color: var(--text-light); }
-        .ag-knoepfe { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
-        .btn-hell { background: var(--weiss); color: var(--dunkelblau); border: 1.5px solid var(--schild-blau); }
-        .btn-hell:hover { background: var(--schild-blau); color: var(--weiss); }
 
         @media (max-width: 1000px) {
             .ag-kette { grid-template-columns: 1fr; gap: 30px; max-width: 420px; margin: 0 auto; }
@@ -164,7 +150,8 @@
             .ew-figur { padding: 16px 14px 14px; }
             /* Hauptknopf frei vom Cookie-Banner (06.12.2026, neu gemessen 15.12.2026 mit
                .demo-hero): der lange Kopfabsatz schob ihn sonst unter das Banner (mobil ab
-               y 714). Nur Zeilenhoehe, kein Text gekuerzt. Nachmessen: AENDERUNGSPROZESS.md Gate 3. */
+               y 714). Seit 17.12.2026 ist der Kopfabsatz kuerzer: Knopf bei 534-587, Banner ab 731
+               (390x844). Nachmessen: AENDERUNGSPROZESS.md Gate 3. */
             .demo-hero { padding-top: 100px; }
             .demo-hero p { font-size: 1rem; line-height: 1.6; }
         }
@@ -210,7 +197,7 @@
     <div class="container">
         <p class="section-label">Agentic AI</p>
         <h1>KI-Agenten übernehmen die Routine — Ihre Leute behalten das letzte Wort</h1>
-        <p>Ein KI-Agent beantwortet nicht nur Fragen, er erledigt Aufgaben: Er holt Daten aus Ihren Systemen, erstellt ein Ergebnis und legt es zur Prüfung vor. secure galvano ai begleitet Unternehmen der produzierenden Industrie auf dem Weg in die agentische KI — mit einem eigenen, täglich produktiv genutzten System, das vorwegnimmt, was Hersteller gerade erst in ihre Werkzeuge einführen.</p>
+        <p>Ein KI-Agent beantwortet nicht nur Fragen, er erledigt Aufgaben: Er holt Daten aus Ihren Systemen, erstellt ein Ergebnis und legt es zur Prüfung vor. secure galvano ai begleitet Unternehmen der produzierenden Industrie auf dem Weg in die agentische KI — mit einem eigenen, täglich produktiv genutzten System.</p>
         <p class="demo-hero-knopf"><a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic-hero">Kostenloses Erstgespräch buchen</a></p>
     </div>
 </section>
@@ -218,7 +205,8 @@
 <!-- Video der Live-Demo (15.12.2026; Neubau 16.12.2026 abends, Homepage-Fassung mit gerafftem
      Live-Aufbau, Untertiteln und Sprungmarken): Serie "Verzinkung Musterfirma", Stimme Christoph (Azure),
      nur Beispieldaten. Selbst gehostet, kein YouTube; Tausch und Regeln: README § Demo-Seite.
-     Seit 15.12.2026 abends ganz oben statt in Beispiel 3 (Stefan). -->
+     Seit 15.12.2026 abends ganz oben; das fruehere Beispiel 3 (Live-Demo) entfiel am 17.12.2026,
+     weil es dasselbe zeigte wie das Video. -->
 <section class="demo-video" id="video">
     <div class="container fade-up">
         <div class="demo-buehne">
@@ -286,7 +274,7 @@
         <div class="section-header">
             <p class="section-label">Beispiele</p>
             <h2>So sieht das im Betrieb aus</h2>
-            <p>Drei Muster, die branchenübergreifend funktionieren — in der Oberflächentechnik wie in jedem anderen produzierenden Betrieb.</p>
+            <p>Zwei Muster, die branchenübergreifend funktionieren — in der Oberflächentechnik wie in jedem anderen produzierenden Betrieb.</p>
         </div>
 
         <div class="ag-beispiel" id="angebot">
@@ -382,51 +370,6 @@
                     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Kennzahlen ohne Abtippen</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Schichtübergabe auf einen Blick</li>
                     <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Ausfälle früh sichtbar statt am Morgen</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="ag-beispiel" id="live-demo">
-            <figure class="ew-figur">
-                <svg viewBox="0 0 420 256" role="img" aria-labelledby="fig-zwilling">
-                    <title id="fig-zwilling">Eine Anlage wird per Sprache beschrieben, der KI-Agent baut daraus einen digitalen Zwilling und Auswertungen</title>
-                    <path class="ag-linie" d="M150 128 H176"/>
-                    <path class="ag-linie" d="M240 128 C256 128 256 84 270 84"/>
-                    <path class="ag-linie" d="M240 128 C256 128 256 214 270 214"/>
-                    <path class="ag-box hell" d="M11 46 H141 Q149 46 149 54 V196 Q149 204 141 204 H48 L30 222 L32 204 H11 Q3 204 3 196 V54 Q3 46 11 46 Z"/>
-                    <rect class="ag-box blau" x="18" y="58" width="16" height="24" rx="8"/>
-                    <path class="ag-strich-icon" d="M12 76 a14 14 0 0 0 28 0 M26 90 v6"/>
-                    <text class="ag-zitat" x="18" y="122">„Entfetten,</text>
-                    <text class="ag-zitat" x="18" y="142">zwei Spülen,</text>
-                    <text class="ag-zitat" x="18" y="162">Beschichten,</text>
-                    <text class="ag-zitat" x="18" y="182">Trockner …“</text>
-                    <circle class="ag-agent" cx="208" cy="128" r="32"/>
-                    <circle class="ag-agent-ring" cx="208" cy="128" r="22"/>
-                    <circle class="ag-agent-kern" cx="208" cy="128" r="7"/>
-                    <text class="ag-titel" x="208" y="182" text-anchor="middle">KI-Agent</text>
-                    <rect class="ag-box" x="270" y="10" width="149" height="148" rx="10"/>
-                    <line class="ag-linie grau" x1="282" y1="36" x2="408" y2="36"/>
-                    <rect class="ag-box blau" x="318" y="29" width="22" height="14" rx="3"/>
-                    <line class="ag-strich-icon" x1="329" y1="43" x2="329" y2="58"/>
-                    <rect class="ag-box tint" x="284" y="62" width="26" height="50" rx="3"/>
-                    <rect class="ag-box tint" x="314" y="62" width="26" height="50" rx="3"/>
-                    <rect class="ag-box tint" x="344" y="62" width="26" height="50" rx="3"/>
-                    <rect class="ag-box tint" x="374" y="62" width="26" height="50" rx="3"/>
-                    <text class="ag-titel" x="344" y="137" text-anchor="middle">Digitaler Zwilling</text>
-                    <rect class="ag-box" x="270" y="176" width="149" height="76" rx="10"/>
-                    <text class="ag-unter" x="282" y="196">Auswertung</text>
-                    <polyline class="ag-kurve" points="284,236 304,226 322,230 342,214 362,218 382,204 404,208"/>
-                </svg>
-                <figcaption>Live im Raum, mit künstlich erzeugten Daten — ohne echte Betriebsdaten.</figcaption>
-            </figure>
-            <div class="ag-text">
-                <p class="ag-kopf">Beispiel 3 · Live-Demo</p>
-                <h3>Anlage beschreiben, Zwilling entsteht</h3>
-                <p>Im Vortrag oder Workshop beschreibt jemand aus dem Publikum eine Anlage in eigenen Worten. Der Agent baut daraus einen digitalen Zwilling mit künstlich erzeugten Daten und erste Auswertungen — live, vor den Augen Ihres Führungskreises.</p>
-                <ul class="ag-liste">
-                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Agentische KI zum Anfassen statt Folien</li>
-                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Ideen für eigene Anwendungsfälle im Raum</li>
-                    <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Keine echten Daten nötig</li>
                 </ul>
             </div>
         </div>
@@ -540,15 +483,15 @@
     </div>
 </section>
 
-<section class="ew-abschluss" id="anfragen">
+<section class="abschluss" id="anfragen">
     <div class="container">
         <h2>Welcher Ablauf in Ihrem Haus ist der erste?</h2>
-        <p>Im kostenlosen Erstgespräch klären Sie, wo ein Agent den ersten Schritt übernehmen kann. Danach folgt der <a href="leistungen.html#ki-fahrplan" data-funnel="link-agentic-kifahrplan">KI-Fahrplan</a> für bis zu drei Anwendungsfälle. Für Ihren Führungskreis gibt es den Vortrag mit Live-Demo oder einen Workshop.</p>
-        <div class="ag-knoepfe">
-            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic">Kostenloses Erstgespräch</a>
+        <p>Im kostenlosen Erstgespräch klären Sie, wo ein Agent den ersten Schritt übernehmen kann. Auf eine Standortanalyse folgt der <a href="leistungen.html#ki-fahrplan" data-funnel="link-agentic-kifahrplan">KI-Fahrplan</a> für bis zu drei Anwendungsfälle. Für Ihren Führungskreis gibt es den Vortrag mit Live-Demo oder einen Workshop.</p>
+        <div class="abschluss-knoepfe">
+            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-agentic">Kostenloses Erstgespräch buchen</a>
             <a href="mailto:smaier@rvh.at?subject=Vortrag%20oder%20Workshop%20Agentic%20AI&amp;body=Hallo%20Stefan%2C%0A%0Awir%20interessieren%20uns%20f%C3%BCr%20einen%20Vortrag%20oder%20Workshop%20zu%20Agentic%20AI.%0A%0AUnternehmen%3A%20%0ATeilnehmende%20(ca.)%3A%20%0AWunschtermin%3A%20%0A%0AVielen%20Dank%21" class="btn btn-hell" data-funnel="mail-agentic-vortrag">Vortrag oder Workshop anfragen</a>
         </div>
-        <p class="ew-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
+        <p class="abschluss-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
     </div>
 </section>
 

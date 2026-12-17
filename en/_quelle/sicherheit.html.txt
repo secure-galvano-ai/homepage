@@ -74,19 +74,15 @@ BD/areas/compliance/working/datenschutz-aussagen-und-praxis.md §4. -->
 <p>Die Vertraulichkeit vereinbaren wir vor dem ersten Datenaustausch schriftlich, abgestimmt mit Ihnen. Ihre Daten bleiben während des gesamten Projekts in einer geschützten Umgebung und werden auf Wunsch nach Projektende vollständig gelöscht, mit schriftlicher Bestätigung.</p>
 </div>
 </section>
-<section class="cta-bottom">
+<section class="abschluss">
 <div class="container">
 <h2>Fragen oder konkreter Bedarf?</h2>
 <p>Wer einen detaillierten Konformitäts-Bericht braucht — etwa für die Compliance-Abteilung des Hauptkunden oder als Anhang zu einer Förderung — bekommt das Dokument auf Anfrage zugesendet. Im Erstgespräch lässt sich auch der konkrete Audit-Kontext durchsprechen.</p>
-<div class="cta-buttons">
-<a href="mailto:smaier@rvh.at?subject=Anfrage%3A%20Konformit%C3%A4ts-Bericht&amp;body=Hallo%20Stefan%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20den%20detaillierten%20Konformit%C3%A4ts-Bericht.%0A%0AUnternehmen%3A%20%0AAnsprechpartner%3A%20%0AAnlass%2FAudit-Kontext%3A%20%0A%0AVielen%20Dank%21" class="btn btn-primary" data-funnel="mail-konformitaetsbericht">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-Konformitäts-Bericht anfordern
-</a>
-<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-outline" data-funnel="cta-sicherheit">
-Erstgespräch buchen
-</a>
+<div class="abschluss-knoepfe">
+<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-sicherheit">Kostenloses Erstgespräch buchen</a>
+<a href="mailto:smaier@rvh.at?subject=Anfrage%3A%20Konformit%C3%A4ts-Bericht&amp;body=Hallo%20Stefan%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20den%20detaillierten%20Konformit%C3%A4ts-Bericht.%0A%0AUnternehmen%3A%20%0AAnsprechpartner%3A%20%0AAnlass%2FAudit-Kontext%3A%20%0A%0AVielen%20Dank%21" class="btn btn-hell" data-funnel="mail-konformitaetsbericht"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Konformitäts-Bericht anfordern</a>
 </div>
+<p class="abschluss-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
 </div>
 </section>
 <!-- ===== WHATSAPP FLOATING BUTTON ===== -->

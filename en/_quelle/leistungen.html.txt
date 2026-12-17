@@ -1,5 +1,5 @@
 <title>Leistungen und Preise für Galvanikbetriebe · secure galvano ai</title>
-<meta name="description" content="Ob Ihre Galvanikdaten tragen und woran Fehler liegen: Einstieg und Fehlerursachenanalyse zum Festpreis, danach das Werkzeug in Ihrem Betrieb.">
+<meta name="description" content="Ob Ihre Anlagendaten tragen und woran Fehler liegen: Einstieg und Fehlerursachenanalyse zum Festpreis, danach das Werkzeug in Ihrem Betrieb.">
 <meta name="keywords" content="Galvanik Software, Software für Galvanikanlagen, Digitalisierung Galvanotechnik, Standortanalyse Galvanik, Datenauswertung Oberflächentechnik, KI Galvanik, Potenzialanalyse Galvanotechnik">
 <meta property="og:title" content="Leistungen und Preise — secure galvano ai">
 <meta property="og:description" content="Standortanalyse oder Erstanalyse zum Festpreis, danach zwei Wege: Fehlerursachenanalyse mit Demo-Werkzeug für ein Fehlerbild oder KI-Fahrplan für Anwendungsfälle mit Ihrer eigenen KI.">
@@ -175,7 +175,7 @@ Unsichtbare Anker: #datenanalyse, #danach, #einfuehrung, #ki-setup-check, #betre
 <span class="num">WEG B · KI-ANWENDUNGSFALL</span>
 <h3>KI-Fahrplan</h3>
 <p>Die Standortanalyse findet oft Aufgaben, die die KI Ihres Hauses übernehmen kann — Aufträge einlesen, Berichte vorbereiten, Unterlagen durchsuchen. Für bis zu drei solcher Fälle klären wir Machbarkeit, Kosten und Nutzen und legen mit Ihrer IT einen Fahrplan fest. Solche Abläufe gibt es in jedem produzierenden Betrieb — etwa Schichtbericht, Kennzahlen oder Dokumentenverarbeitung —, deshalb steht dieser Weg auch über die Oberflächentechnik hinaus offen.</p>
-<p class="ablauf">Danach auf Wunsch Arbeitsabläufe aufbauen und Mitarbeitende schulen, nach Aufwand. Voraussetzung ist eine <a class="txt" href="#standortanalyse" data-funnel="link-standortanalyse-kifahrplan">Standortanalyse</a>.</p>
+<p class="ablauf">Danach auf Wunsch Arbeitsabläufe aufbauen und Mitarbeitende schulen, nach Aufwand. Voraussetzung ist eine <a class="txt" href="#standortanalyse" data-funnel="link-standortanalyse-kifahrplan">Standortanalyse</a>. <a class="txt" href="agentic-ai.html" data-funnel="link-agentic-leistungen">So sieht es aus</a></p>
 <p class="preis">5.000 € netto für bis zu drei Anwendungsfälle.</p>
 </div>
 </div>
@@ -224,25 +224,14 @@ sind wortgleich; beim Aendern beide nachziehen. ===== -->
 </div>
 </div>
 </section>
-<section class="cta-bottom">
+<section class="abschluss">
 <div class="container">
 <h2>Ob sich das für Sie lohnt, klärt sich in einer halben Stunde</h2>
 <p>Im Erstgespräch bekommen Sie eine ehrliche Einschätzung — auch wenn sie lautet, dass es sich für Ihren Betrieb noch nicht rechnet. Ihr Ansprechpartner ist Galvanikmeister und Materialphysiker; Hardware wird Ihnen keine verkauft. Für österreichische Betriebe können Förderungen die späteren Schritte deutlich günstiger machen.</p>
-<div class="cta-buttons">
-<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-leistungen">
-Kostenloses Erstgespräch buchen
-</a>
+<div class="abschluss-knoepfe">
+<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-leistungen">Kostenloses Erstgespräch buchen</a>
 </div>
-<!-- Einseiter zum Weiterreichen: die haeufigste Bitte nach einem Erstgespraech ist
-etwas, das im Haus herumgeht. Seit 03.11.2026 der einzige Nebenweg am Seitenende
-(der zweite Knopf "Beispiel-Befund ansehen" wiederholte den Befund aus #standortanalyse). -->
-<p style="margin-top:18px;font-size:0.93rem;color:var(--text-light);">
-Zum Weiterreichen im Haus:
-<a href="docs/leistungen-ueberblick.pdf" target="_blank" rel="noopener"
-data-funnel="pdf-leistungen-ueberblick"
-style="color:var(--schild-blau);font-weight:600;border-bottom:1px solid rgba(43,94,167,0.35);">alle
-Angebote auf einer Seite (PDF)</a>, mit Aufwand und Preis.
-</p>
+<p class="abschluss-klein">Zum Weiterreichen im Haus: <a href="docs/leistungen-ueberblick.pdf" target="_blank" rel="noopener" data-funnel="pdf-leistungen-ueberblick">alle Angebote auf einer Seite (PDF)</a>, mit Aufwand und Preis.</p>
 </div>
 </section>
 <!-- ===== WHATSAPP FLOATING BUTTON ===== -->

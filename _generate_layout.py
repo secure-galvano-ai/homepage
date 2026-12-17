@@ -76,9 +76,9 @@ NAV_LINKS = [
     # nach "Leistungen" -- das Thema ist das zweite Standbein neben der Datenauswertung.
     # Sechs Eintraege plus Knopf; Hamburger-Grenze in base.css mitpruefen.
     ("agentic-ai.html", "Agentic AI"),
-    # "Demo" steht bewusst an zweiter Stelle: Reihenfolge nach der Kaufentscheidung --
-    # was macht ihr, wie sieht das aus, wer seid ihr. Vier Eintraege plus CTA liegen im
-    # empfohlenen Rahmen von vier bis sechs (31.08.2026).
+    # Reihenfolge nach der Kaufentscheidung (31.08.2026): was macht ihr, wie sieht das aus,
+    # wer seid ihr. Die beiden Demo-Bereiche (Agentic AI, Machine Learning) direkt nach
+    # "Leistungen".
     # Seit 15.12.2026 (Stefan) heisst der Reiter "Machine Learning" -- Gegenstueck zu
     # "Agentic AI", beide Demo-Bereiche gleich aufgebaut. Adresse bleibt demo.html.
     ("demo.html", "Machine Learning"),

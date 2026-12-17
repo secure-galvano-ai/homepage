@@ -52,8 +52,9 @@
         var gesehen = false;
         try { gesehen = sessionStorage.getItem("lang-hint") === "1"; } catch (e) {}
         if (!deutsch && !gesehen) {
-            // Stil hier statt in base.css: leistungen.html und sicherheit.html laden
-            // base.css nicht (eigenes CSS), der Hinweis stand dort ungestylt am Seitenende.
+            // Stil hier statt in base.css: stammt aus der Zeit, als leistungen.html und
+            // sicherheit.html base.css nicht luden (bis 17.12.2026); bleibt, weil er nur bei
+            // Besuchern ohne Deutsch im Browser gebraucht wird und sonst niemanden belastet.
             var stil = document.createElement("style");
             stil.textContent =
                 ".lang-hint{position:fixed;top:84px;right:24px;z-index:90;display:flex;align-items:center;gap:10px;" +

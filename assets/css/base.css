@@ -189,6 +189,47 @@ img { max-width: 100%; height: auto; }
     background: rgba(255, 255, 255, 0.05);
 }
 
+/* Zweitknopf auf hellem Grund (17.12.2026; vorher je Seite eigen: .btn-hell auf agentic-ai,
+   Inline-Stil auf forschung, .btn-outline mit Seiten-Override auf sicherheit). */
+.btn-hell {
+    background: var(--weiss);
+    color: var(--dunkelblau);
+    border: 1.5px solid var(--schild-blau);
+}
+
+.btn-hell:hover {
+    background: var(--schild-blau);
+    color: var(--weiss);
+}
+
+/* ===== SEITENABSCHLUSS (17.12.2026, Stefan: einheitlicher Look) =====
+   EIN Baustein fuer den letzten Handlungsaufruf jeder Inhaltsseite: heller Grund mit Linie
+   oben (hebt sich vom dunklen Fuss ab), Frage als H2, ein Satz, Hauptknopf "Kostenloses
+   Erstgespraech buchen", hoechstens ein Zweitknopf (.btn-hell), darunter die Kleinzeile.
+   Vorher sechs Bauarten (.cta, .cta-bottom hell/dunkel, .ew-abschluss, .demo-cta, Inline). */
+.abschluss {
+    padding: 72px 0;
+    background: var(--hellgrau);
+    border-top: 1px solid var(--silber);
+    text-align: center;
+}
+.abschluss h2 {
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    color: var(--dunkelblau);
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+.abschluss p {
+    color: var(--text-body);
+    font-size: 1.02rem;
+    line-height: 1.75;
+    max-width: 680px;
+    margin: 0 auto 28px;
+}
+.abschluss p a { color: var(--schild-blau); font-weight: 600; text-decoration: underline; }
+.abschluss-knoepfe { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.abschluss .abschluss-klein { margin: 16px auto 0; font-size: 0.84rem; color: var(--text-light); line-height: 1.6; }
+
 /* ===== SECTION-HEADER (geteiltes Abschnitts-Kopf-Muster) ===== */
 .section-header {
     text-align: center;

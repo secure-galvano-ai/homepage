@@ -37,22 +37,10 @@
     <link rel="preload" href="fonts/OpenSans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/OpenSans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link href="fonts/fonts.css" rel="stylesheet">
+    <link href="assets/css/base.css" rel="stylesheet">
     <style>
-        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-        :root {
-            --schild-blau: #2B5EA7;
-            --dunkelblau: #1B2A4A;
-            --logo-gruen: #3D8C3E;
-            --silber: #D4D8DC;
-            --hellgrau: #F5F7FA;
-            --weiss: #FFFFFF;
-            --cyan-akzent: #00D4FF;
-            --schild-blau-hover: #234d8c;
-            --text-body: #334155;
-            --text-light: #64748b;
-            --whatsapp-gruen: #25D366;
-        }
-        html { scroll-behavior: smooth; }
+        /* Gemeinsames (Tokens, Reset, Nav, Fuss, Abschluss) kommt seit 17.12.2026 aus
+           assets/css/base.css; hier nur, was diese Seite anders oder allein hat. */
         body {
             font-family: 'Open Sans', Arial, sans-serif;
             font-size: 16px;
@@ -66,43 +54,7 @@
             font-weight: 700;
             line-height: 1.25;
         }
-        a { text-decoration: none; color: inherit; }
-        img { max-width: 100%; height: auto; }
         .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
-
-        /* Nav */
-        .nav {
-            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-            background: rgba(255,255,255,0.97);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--silber);
-            transition: box-shadow 0.3s;
-        }
-        .nav.scrolled { box-shadow: 0 2px 20px rgba(27, 42, 74, 0.08); }
-        .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-        .nav-logo { display: flex; align-items: center; gap: 12px; }
-        .nav-logo img { height: 40px; width: auto; }
-        .nav-logo span { font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--dunkelblau); }
-        .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
-        .nav-links a {
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 600;
-            font-size: 0.9rem;
-            color: var(--text-body);
-            transition: color 0.2s;
-            letter-spacing: 0.02em;
-        }
-        .nav-links a:hover, .nav-links a.active { color: var(--schild-blau); }
-        .nav-cta {
-            background: var(--schild-blau);
-            color: var(--weiss) !important;
-            padding: 10px 24px;
-            border-radius: 6px;
-            transition: background 0.2s, transform 0.2s;
-        }
-        .nav-cta:hover { background: var(--schild-blau-hover); transform: translateY(-1px); }
-        .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
-        .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--dunkelblau); margin: 6px 0; transition: 0.3s; }
 
         /* Page Hero */
         .page-hero {
@@ -209,29 +161,6 @@
             margin-bottom: 16px;
         }
 
-        /* CTA */
-        .cta-bottom {
-            padding: 70px 0;
-            background: var(--weiss);
-            text-align: center;
-        }
-        .cta-bottom h2 {
-            font-size: 1.6rem;
-            color: var(--dunkelblau);
-            margin-bottom: 14px;
-        }
-        .cta-bottom p {
-            color: var(--text-body);
-            line-height: 1.7;
-            max-width: 600px;
-            margin: 0 auto 28px;
-        }
-        .cta-buttons {
-            display: flex;
-            gap: 14px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
         .btn {
             display: inline-flex;
             align-items: center;
@@ -248,82 +177,9 @@
             color: var(--weiss);
         }
         .btn-primary:hover { background: var(--schild-blau-hover); transform: translateY(-1px); }
-        .btn-outline {
-            background: var(--weiss);
-            color: var(--dunkelblau);
-            border: 1px solid var(--silber);
-        }
-        .btn-outline:hover { border-color: var(--schild-blau); color: var(--schild-blau); }
-
-        /* Footer */
-        .footer { background: var(--dunkelblau); color: rgba(255,255,255,0.7); padding: 40px 0; }
-        .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
-        .footer-logo { display: flex; align-items: center; gap: 12px; }
-        .footer-logo img { height: 32px; }
-        .footer-logo span { font-family: 'Montserrat', Arial, sans-serif; font-weight: 700; color: var(--weiss); }
-        .footer-links { display: flex; gap: 24px; list-style: none; flex-wrap: wrap; justify-content: center; }
-        .footer-links a { font-size: 0.88rem; transition: color 0.2s; }
-        .footer-links a:hover { color: var(--weiss); }
-        .footer-copy { font-size: 0.8rem; }
 
         @media (max-width: 900px) {
-            .nav-links { display: none; }
-            .nav-toggle { display: block; }
-            .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: var(--weiss); padding: 24px; border-bottom: 1px solid var(--silber); box-shadow: 0 8px 30px rgba(0,0,0,0.1); z-index: 50; }
-            .footer-inner { flex-direction: column; text-align: center; }
             .framework-head { flex-direction: column; gap: 6px; }
-        }
-        /* ===== WHATSAPP FLOATING BUTTON ===== */
-        .wa-fab {
-            position: fixed;
-            right: 24px;
-            bottom: 24px;
-            z-index: 90;
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--whatsapp-gruen);
-            color: var(--weiss);
-            padding: 14px 22px 14px 18px;
-            border-radius: 50px;
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 600;
-            font-size: 0.92rem;
-            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
-            transition: transform 0.25s, box-shadow 0.25s;
-        }
-        .wa-fab:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 12px 32px rgba(37, 211, 102, 0.5);
-        }
-        .wa-fab svg { flex-shrink: 0; }
-        @media (max-width: 680px) {
-            .wa-fab { padding: 14px; right: 16px; bottom: 16px; }
-            .wa-fab .wa-label { display: none; }
-        }
-        /* Navigation einheitlich (12.10.2026, gleiche Werte wie base.css). Steht am Ende,
-           damit es die Nav-Regeln dieser Seite weiter oben sicher uebersteuert. Anlass: Mit
-           dem EN-Link stiess die Nav zwischen 900 und 1366 px an das Logo. */
-        .nav-links { gap: 24px; }
-        .nav-links a.nav-lang { font-size: 0.78rem; letter-spacing: 0.06em; border: 1px solid var(--silber); border-radius: 4px; padding: 3px 7px; }
-        @media (max-width: 1100px) {
-            .nav-links { display: none; }
-            .nav-toggle { display: block; }
-            .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0;
-                              background: var(--weiss); padding: 24px; border-bottom: 1px solid var(--silber);
-                              box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); z-index: 50; }
-        }
-        /* Sechs Nav-Eintraege (27.10.2026): derselbe Block wie am Ende von base.css, das diese
-           Seite nicht laedt -- Begruendung und Messung dort. */
-        .nav .nav-inner { max-width: 1200px; }
-        .nav .nav-links { gap: 18px; }
-        .nav .nav-links a { white-space: nowrap; }
-        @media (max-width: 1247px) {
-            .nav .nav-links { display: none; }
-            .nav .nav-toggle { display: block; }
-            .nav .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0;
-                                   gap: 24px; background: var(--weiss); padding: 24px; border-bottom: 1px solid var(--silber);
-                                   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); z-index: 50; }
         }
     </style>
 
@@ -437,19 +293,15 @@
     </div>
 </section>
 
-<section class="cta-bottom">
+<section class="abschluss">
     <div class="container">
         <h2>Fragen oder konkreter Bedarf?</h2>
         <p>Wer einen detaillierten Konformitäts-Bericht braucht — etwa für die Compliance-Abteilung des Hauptkunden oder als Anhang zu einer Förderung — bekommt das Dokument auf Anfrage zugesendet. Im Erstgespräch lässt sich auch der konkrete Audit-Kontext durchsprechen.</p>
-        <div class="cta-buttons">
-            <a href="mailto:smaier@rvh.at?subject=Anfrage%3A%20Konformit%C3%A4ts-Bericht&amp;body=Hallo%20Stefan%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20den%20detaillierten%20Konformit%C3%A4ts-Bericht.%0A%0AUnternehmen%3A%20%0AAnsprechpartner%3A%20%0AAnlass%2FAudit-Kontext%3A%20%0A%0AVielen%20Dank%21" class="btn btn-primary" data-funnel="mail-konformitaetsbericht">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                Konformitäts-Bericht anfordern
-            </a>
-            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-outline" data-funnel="cta-sicherheit">
-                Erstgespräch buchen
-            </a>
+        <div class="abschluss-knoepfe">
+            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-sicherheit">Kostenloses Erstgespräch buchen</a>
+            <a href="mailto:smaier@rvh.at?subject=Anfrage%3A%20Konformit%C3%A4ts-Bericht&amp;body=Hallo%20Stefan%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20den%20detaillierten%20Konformit%C3%A4ts-Bericht.%0A%0AUnternehmen%3A%20%0AAnsprechpartner%3A%20%0AAnlass%2FAudit-Kontext%3A%20%0A%0AVielen%20Dank%21" class="btn btn-hell" data-funnel="mail-konformitaetsbericht"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Konformitäts-Bericht anfordern</a>
         </div>
+        <p class="abschluss-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
     </div>
 </section>
 

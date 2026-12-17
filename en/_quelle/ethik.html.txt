@@ -220,12 +220,14 @@ Ausbildungsbestand (nicht Neuabschluesse) -- Bestand ist nicht Zugang. -->
 </div>
 </div>
 </section>
-<section class="ew-abschluss">
+<section class="abschluss">
 <div class="container">
 <h2>Ein KI-Projekt, das Ihre Belegschaft mitträgt?</h2>
 <p>Im Erstgespräch klären Sie, wo Daten Ihren Fachleuten Zeit zurückgeben — und wie Geschäftsleitung und Personalwesen von Anfang an dabei sind.</p>
-<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-ethik">Kostenloses Erstgespräch</a>
-<p class="ew-klein">30 Minuten · unverbindlich · kostenlos</p>
+<div class="abschluss-knoepfe">
+<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" class="btn btn-primary" data-funnel="cta-ethik">Kostenloses Erstgespräch buchen</a>
+</div>
+<p class="abschluss-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
 </div>
 </section>
 <section class="ew-referenzen" id="referenzen">

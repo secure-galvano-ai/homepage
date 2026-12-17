@@ -19,39 +19,26 @@
     <!-- Schriften vorladen — Begruendung steht in forschung.html im gleichen Block. -->
     <link rel="preload" href="fonts/Montserrat-700-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/Montserrat-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/Montserrat-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/OpenSans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/OpenSans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link href="fonts/fonts.css" rel="stylesheet">
     <link href="assets/css/base.css" rel="stylesheet">
     <style>
-        /* Bewusst wenig eigenes CSS: Die Seite ist eine Landingpage mit EINEM Zweck.
-           Alles Gemeinsame (Tokens, Nav, Buttons, Footer) kommt aus base.css. */
-        /* Hero, Videobuehne und "Was Sie im Video sehen" seit 15.12.2026 in base.css
-           (gemeinsam mit agentic-ai.html, Stefan: beide Demo-Bereiche synchron). */
+        /* Kopf, Video, "Was Sie im Video sehen" und Abschluss kommen aus base.css (.demo-*,
+           .abschluss) -- gemeinsam mit agentic-ai.html (Stefan 15.12.2026: beide Demo-Bereiche
+           synchron). Hier steht nur, was es nur auf dieser Seite gibt. */
+        .demo-weiter { margin-top: 26px; text-align: center; font-size: 0.93rem; line-height: 2; color: var(--text-light); }
+        .demo-weiter a { color: var(--schild-blau); font-weight: 600; border-bottom: 1px solid rgba(43, 94, 167, 0.35); }
         .demo-vertrauen {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             gap: 12px 28px;
-            margin-top: 34px;
+            margin-top: 30px;
             font-size: 0.92rem;
             color: var(--text-light);
         }
-        .demo-cta {
-            padding: 60px 0 70px;
-            background: linear-gradient(165deg, var(--dunkelblau) 0%, var(--dunkelblau-mid) 100%);
-            color: var(--weiss);
-            text-align: center;
-        }
-        .demo-cta h2 {
-            font-family: 'Montserrat', Arial, sans-serif;
-            font-weight: 700;
-            font-size: clamp(1.4rem, 2.8vw, 2rem);
-            margin-bottom: 14px;
-        }
-        .demo-cta p { color: rgba(255, 255, 255, 0.84); max-width: 560px; margin: 0 auto 26px; }
-        .demo-beleg { margin-top: 22px; font-size: 0.93rem; color: rgba(255, 255, 255, 0.7); }
-        .demo-beleg a { color: var(--cyan-akzent); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(0, 212, 255, 0.4); }
         @media (max-width: 768px) {
             /* Umbrochene Vertrauenszeile steht sonst zerfranst (links/mittig/rechts). */
             .demo-vertrauen { flex-direction: column; align-items: center; gap: 8px; text-align: center; }
@@ -104,34 +91,9 @@
 <section class="demo-video" id="video">
     <div class="container fade-up">
 
-        <!-- ===================================================================
-             SEITE IST SCHARF seit 02.09.2026 — Video RStpqzz3r5g eingebunden,
-             "nicht gelistet", ueber youtube-nocookie.com (kein Cookie vor Klick,
-             sonst ist die Datenschutzerklaerung nicht mehr korrekt).
-             Historie und Auflagen, die weiter gelten:
-               1. Ein anderes Video hier einsetzen heisst: nur die ID im iframe
-                  tauschen. Nie youtube.com statt youtube-nocookie.com.
-               2. Ein zweites Video kommt NICHT auf diese Seite — eine Landingpage,
-                  ein Zweck, ein CTA.
-               3. ERLEDIGT: noindex ist raus, demo.html steht in der sitemap.xml
-                  (31.08.2026). Ueberschrift, Vorspann und die drei Punkte erzaehlen
-                  seit 02.09.2026 wieder DIE ANWENDUNG (woher die Daten kommen /
-                  was auffaellt / was die Fachkraft tut) — die Fassung vom 01.09.,
-                  die den Vor-Ort-Tag erzaehlte, ist ueberholt: das aufgenommene
-                  Video ist "Die Anwendung im Ueberblick", nicht der Standortanalyse-Tag.
-                  YouTube-Titel: "Prozessdaten auswerten — die Anwendung im Ueberblick
-                  | secure galvano ai". Seite und Video muessen dasselbe versprechen.
-               4. ERLEDIGT 02.09.2026: die zwei Verweise stehen — Startseite unter
-                  dem Pitch-Video, leistungen.html bei "Fehlerursachenanalyse mit Demo-Werkzeug" (#analyse-je-fehlerbild) (der
-                  Link dort ist aelter als diese Seite scharf ist). NICHT in die
-                  Belegspalte bei #standortanalyse: die sammelt Belege zur
-                  Standortanalyse, das Video zeigt die Anwendung.
-                  Beide OHNE UTM: UTM ist fuer eingehende Links aus Mail und
-                  LinkedIn, intern zerlegt es die Sitzung.
-                  Details in README.md § Demo-Seite.
-             KEINE Kundendaten im Video (App-Privacy-Modus, verfremdete Daten),
-             KEINE Algorithmennamen im Bild, im Ton und auf dieser Seite.
-             =================================================================== -->
+        <!-- YouTube RStpqzz3r5g, nicht gelistet, nur ueber youtube-nocookie.com (kein Cookie vor
+             dem Klick). Tausch = nur die ID; Seite und Video versprechen dasselbe; kein zweites
+             Video hier; keine Kundendaten, keine Algorithmennamen. Regeln: README § Demo-Seite. -->
         <div class="demo-buehne">
             <iframe src="https://www.youtube-nocookie.com/embed/RStpqzz3r5g?rel=0" title="Prozessdaten auswerten — die Anwendung im Überblick | secure galvano ai" data-video="anwendung"
                     loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -145,11 +107,11 @@
             <li><span aria-hidden="true">3.</span><span><strong>Was die Fachkraft damit tut.</strong> Sie bekommt die Auffälligkeit vorgelegt, zusammen mit den Messgrößen, die dazu beigetragen haben. Entschieden wird von Menschen, nicht von der Software.</span></li>
         </ul>
 
-        <!-- Einseiter hier statt unter dem CTA: er konkurriert nicht mit dem Buchungs-Button. -->
-        <p style="text-align:center;margin-top:26px;font-size:0.93rem;color:var(--text-light);">
-            Zum Weiterleiten im Haus:
-            <a href="docs/anwendung-ueberblick.pdf" target="_blank" rel="noopener" data-funnel="pdf-anwendung-demo"
-               style="color:var(--schild-blau);font-weight:600;border-bottom:1px solid rgba(43,94,167,0.35);">das Ganze auf einer Seite (PDF)</a>
+        <!-- Einseiter und weitere Aufnahme hier statt am Seitenende: sie konkurrieren nicht mit dem
+             Buchungsknopf. Seit 17.12.2026 eine Zeile statt eigener Sektion "Weitere Aufnahme". -->
+        <p class="demo-weiter">
+            Zum Weiterleiten im Haus: <a href="docs/anwendung-ueberblick.pdf" target="_blank" rel="noopener" data-funnel="pdf-anwendung-demo">das Ganze auf einer Seite (PDF)</a><br>
+            Weitere Aufnahme: <a href="https://www.youtube.com/watch?v=ANMXEK3wz9A" target="_blank" rel="noopener" data-funnel="video-software">Auswertungen und Berichte (YouTube)</a>
         </p>
 
         <div class="demo-vertrauen">
@@ -163,39 +125,16 @@
     </div>
 </section>
 
-<!-- Die aelteren Aufnahmen, gebuendelt von leistungen.html hierher (31.08.2026).
-     Sie bleiben ausgehende Links, sind hier aber am richtigen Ort: wer auf dieser Seite
-     ist, sucht Bewegtbild. Dort zogen sie vom Angebot weg und holten in 28 Tagen
-     zusammen zwei Klicks.
-     03.09.2026: von drei auf zwei gekuerzt. "Auffaelligkeiten an Prozessdaten erkennen"
-     versprach dasselbe wie das Hauptvideo darueber und konkurrierte damit mit dem Zweck
-     der Seite (offener Punkt aus README.md, mit den Klickzahlen entschieden).
-     09.09.2026: von zwei auf eine gekuerzt (Stefan). "Ueberwachung im laufenden Betrieb"
-     (lWJQq0x2_1c) ergab zusammen mit dem Hauptvideo darueber das vollstaendige Bild des
-     Funktionsumfangs — mehr, als ein offen stehender Link tragen muss. Das Video bleibt
-     bestehen und wird weiter gezielt im Gespraech verschickt, es steht nur nicht mehr hier.
-     Verbleibt: "Auswertungen und Berichte", bewusst behalten. -->
-<section style="padding:0 0 52px;background:var(--weiss);">
-    <div class="container fade-up" style="max-width:860px;">
-        <p class="section-label" style="text-align:center;color:var(--schild-blau);">Weitere Aufnahme</p>
-        <p style="text-align:center;font-size:0.95rem;line-height:2.1;margin-top:10px;">
-            <a href="https://www.youtube.com/watch?v=ANMXEK3wz9A" target="_blank" rel="noopener" data-funnel="video-software" style="color:var(--schild-blau);font-weight:600;">▶ Auswertungen und Berichte</a>
-        </p>
-    </div>
-</section>
-
-<section class="demo-cta">
+<!-- Abschluss (base.css .abschluss, 17.12.2026): Frage, ein Satz mit dem EINEN Nebenweg, der zum
+     Video passt, ein Knopf -- wie auf agentic-ai.html. -->
+<section class="abschluss" id="anfragen">
     <div class="container">
-        <h2>Reden wir über Ihre Möglichkeiten.</h2>
-        <p>30 Minuten, kostenlos und ohne Vorbereitung Ihrerseits. Im Gespräch klärt sich, welche Ihrer Anlagen in Frage kommen und welcher Schritt bei Ihnen der erste wäre.</p>
-        <a class="btn btn-primary" href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-demo-seite">Kostenloses Erstgespräch buchen</a>
-        <!-- Seit 03.11.2026 EIN Nebenweg unter dem CTA (vorher drei: Standortanalyse, Musterbefund,
-             Fehlerursachenanalyse) -- weniger konkurrierende Links neben dem Buchungsknopf. Es bleibt
-             der Weg, der zum Video passt: ein solches Werkzeug fuer das eigene Fehlerbild. -->
-        <p class="demo-beleg">
-            Soll so ein Werkzeug für Ihr Fehlerbild entstehen?
-            <a href="leistungen.html#analyse-je-fehlerbild" data-funnel="link-fehlerbild-demo">Fehlerursachenanalyse mit Demo-Werkzeug</a>
-        </p>
+        <h2>Soll so ein Werkzeug für Ihr Fehlerbild entstehen?</h2>
+        <p>Im kostenlosen Erstgespräch klärt sich, welche Ihrer Anlagen in Frage kommen. Nach einer Standort- oder Erstanalyse entsteht das Werkzeug in der <a href="leistungen.html#analyse-je-fehlerbild" data-funnel="link-fehlerbild-demo">Fehlerursachenanalyse mit Demo-Werkzeug</a>.</p>
+        <div class="abschluss-knoepfe">
+            <a class="btn btn-primary" href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-demo-seite">Kostenloses Erstgespräch buchen</a>
+        </div>
+        <p class="abschluss-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos</p>
     </div>
 </section>
 

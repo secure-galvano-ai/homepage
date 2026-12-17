@@ -344,7 +344,7 @@ mit der eigenen KI des Betriebs. Die Begleitung der Fehlerbehebung wird nicht me
 <li><strong>KI-Fahrplan</strong>5.000 € für bis zu drei Anwendungsfälle: Machbarkeit, Kosten-Nutzen-Einschätzung und ein klarer Fahrplan mit den nächsten Schritten</li>
 <li><strong>Arbeitsabläufe aufbauen und Mitarbeitende schulen</strong>nach Aufwand, auf der KI Ihres Betriebs</li>
 </ol>
-<p class="weg-fuss"><a href="leistungen.html#ki-fahrplan" data-funnel="link-weg-b">Weg B im Detail</a></p>
+<p class="weg-fuss"><a href="agentic-ai.html" data-funnel="link-agentic-startseite">Beispiele: Agentic AI</a> · <a href="leistungen.html#ki-fahrplan" data-funnel="link-weg-b">Weg B im Detail</a></p>
 </div>
 </div>
 </div>
@@ -651,19 +651,16 @@ Reinigung von Bädern und Absaugungen, Instandhaltung, Auf- und Umbau.
 </div>
 </div>
 </section>
-<!-- ===== ABSCHLUSS — zwei Wege, kein Termindruck. #kontakt wird von /kontakt/ angesteuert. -->
-<section class="cta" id="kontakt">
-<div class="container fade-up">
-<!-- Positiver Ausgang: der Hero oeffnet mit dem verborgenen Fehler, der
-Abschluss schliesst den Bogen auf der Chancen-Seite. "Moeglichkeiten"
-bewusst vermieden -- steht schon auf dem WhatsApp-Button. -->
+<!-- ===== ABSCHLUSS (base.css .abschluss, seit 17.12.2026 wie auf allen Seiten). #kontakt wird von /kontakt/ angesteuert.  -->
+<section class="abschluss" id="kontakt">
+<div class="container">
 <h2>Reden wir darüber, was in Ihren Daten steckt.</h2>
-<p>30 Minuten, kostenlos und ohne Vorbereitung Ihrerseits. Lieber erst schreiben? Schildern Sie Ihr Anliegen per Mail — Sie bekommen eine belastbare Einschätzung, ob sich der erste Schritt bei Ihnen überhaupt lohnt.</p>
-<div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
-<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-abschluss" class="btn btn-primary">Erstgespräch vereinbaren</a>
-<a href="mailto:smaier@rvh.at?subject=Anfrage%20an%20secure%20galvano%20ai&amp;body=Hallo%20Stefan%2C%0A%0Aich%20m%C3%B6chte%20mein%20Anliegen%20schildern.%0A%0AUnternehmen%3A%20%0AStandort%20(PLZ%2FOrt)%3A%20%0AWorum%20es%20geht%3A%20%0A%0AVielen%20Dank%21" data-funnel="mail-abschluss" class="btn" style="background:#fff;color:var(--dunkelblau);">✉ Anliegen per Mail schildern</a>
+<p>Lieber erst schreiben? Schildern Sie Ihr Anliegen per Mail — Sie bekommen eine belastbare Einschätzung, ob sich der erste Schritt bei Ihnen überhaupt lohnt.</p>
+<div class="abschluss-knoepfe">
+<a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/DdIPgTj7-0ymr6eHc38SQg2" target="_blank" rel="noopener" data-funnel="cta-abschluss" class="btn btn-primary">Kostenloses Erstgespräch buchen</a>
+<a href="mailto:smaier@rvh.at?subject=Anfrage%20an%20secure%20galvano%20ai&amp;body=Hallo%20Stefan%2C%0A%0Aich%20m%C3%B6chte%20mein%20Anliegen%20schildern.%0A%0AUnternehmen%3A%20%0AStandort%20(PLZ%2FOrt)%3A%20%0AWorum%20es%20geht%3A%20%0A%0AVielen%20Dank%21" data-funnel="mail-abschluss" class="btn btn-hell">✉ Anliegen per Mail schildern</a>
 </div>
-<p style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:18px;">Die Mail öffnet vorausgefüllt — Sie ergänzen nur Ihre Angaben. Antwort in der Regel innerhalb eines Werktags.</p>
+<p class="abschluss-klein">Erstgespräch: 30 Minuten · unverbindlich · kostenlos. Die Mail öffnet vorausgefüllt, Antwort in der Regel innerhalb eines Werktags.</p>
 </div>
 </section>
 <!-- ===== MEISTERBRIEF LIGHTBOX ===== -->

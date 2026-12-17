@@ -530,32 +530,9 @@
             background: var(--hellgrau);
         }
 
-        /* ===== CTA ===== */
-        .cta {
-            padding: 100px 0;
-            background: linear-gradient(165deg, var(--dunkelblau), var(--dunkelblau-mid));
-            color: var(--weiss);
-            text-align: center;
-        }
 
-        .cta h2 {
-            font-size: clamp(1.6rem, 3vw, 2.4rem);
-            margin-bottom: 16px;
-        }
 
-        .cta p {
-            color: rgba(255, 255, 255, 0.7);
-            font-size: 1.1rem;
-            margin-bottom: 40px;
-            max-width: 500px;
-            margin-left: auto;
-            margin-right: auto;
-        }
 
-        .cta .btn-primary {
-            font-size: 1.05rem;
-            padding: 16px 40px;
-        }
 
         /* ===== RESPONSIVE ===== */
 
@@ -825,7 +802,7 @@
                         <li><strong>AI Roadmap</strong>€5,000 for up to three use cases: feasibility, a cost-benefit assessment and a clear roadmap with the next steps</li>
                         <li><strong>Build workflows and train your team</strong>billed by effort, on your company's own AI</li>
                     </ol>
-                    <p class="weg-fuss"><a href="services.html#ki-fahrplan" data-funnel="link-weg-b-en">Path B in detail</a></p>
+                    <p class="weg-fuss"><a href="../agentic-ai.html" hreflang="de" data-funnel="link-agentic-startseite-en">Examples: Agentic AI (German)</a> · <a href="services.html#ki-fahrplan" data-funnel="link-weg-b-en">Path B in detail</a></p>
                 </div>
             </div>
         </div>
@@ -1107,16 +1084,16 @@
     </div>
 </section>
 
-<!-- ===== CLOSING — two ways, no pressure to book. #kontakt is targeted by /kontakt/. -->
-<section class="cta" id="kontakt">
-    <div class="container fade-up">
+<!-- ===== CLOSING (base.css .abschluss). #kontakt is targeted by /kontakt/.  -->
+<section class="abschluss" id="kontakt">
+    <div class="container">
         <h2>Let's talk about what's in your data.</h2>
-        <p>30 minutes, free, and no preparation needed on your side. Prefer to write first? Describe your situation by email — you get a solid assessment of whether the first step is worth it for you.</p>
-        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
-            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" data-funnel="cta-abschluss-en" class="btn btn-primary">Schedule an intro call</a>
-            <a href="mailto:smaier@rvh.at?subject=Inquiry%20to%20secure%20galvano%20ai&amp;body=Hello%20Stefan%2C%0A%0AI%20would%20like%20to%20describe%20my%20situation.%0A%0ACompany%3A%20%0ALocation%20(ZIP%20code%2Fcity)%3A%20%0AWhat%20it%20is%20about%3A%20%0A%0AThank%20you%21" data-funnel="mail-abschluss-en" class="btn" style="background:#fff;color:var(--dunkelblau);">✉ Describe your situation by email</a>
+        <p>Prefer to write first? Describe your situation by email — you get a solid assessment of whether the first step is worth it for you.</p>
+        <div class="abschluss-knoepfe">
+            <a href="https://outlook.office.com/book/DatenintegrationKIEntwicklung@rvh.at/s/ZivH8iyBokGAiByKXkWuqA2" target="_blank" rel="noopener" data-funnel="cta-abschluss-en" class="btn btn-primary">Book a free intro call</a>
+            <a href="mailto:smaier@rvh.at?subject=Inquiry%20to%20secure%20galvano%20ai&amp;body=Hello%20Stefan%2C%0A%0AI%20would%20like%20to%20describe%20my%20situation.%0A%0ACompany%3A%20%0ALocation%20(ZIP%20code%2Fcity)%3A%20%0AWhat%20it%20is%20about%3A%20%0A%0AThank%20you%21" data-funnel="mail-abschluss-en" class="btn btn-hell">✉ Describe your situation by email</a>
         </div>
-        <p style="font-size:0.85rem;color:rgba(255,255,255,0.6);margin-top:18px;">The email opens pre-filled — you only add your details. You usually get a reply within one business day.</p>
+        <p class="abschluss-klein">Intro call: 30 minutes · no obligation · free of charge. The email opens pre-filled; you usually get a reply within one business day.</p>
     </div>
 </section>
 

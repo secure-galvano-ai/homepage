@@ -88,6 +88,7 @@
         wireZiele();
         wirePdfDownloads();
         wireVideoInteraktion();
+        wireEigeneVideos();
         wireScrollDepth();
         // Erklaervideos in den Angebotskarten melden sich selbst (assets/js/erklaervideo.js):
         // Klick-Start 'video-<data-video>', stumme Vorschau 'video-vorschau'. Ein play-Listener
@@ -160,6 +161,30 @@
                 gemeldet = true;
                 if (window.clarity) window.clarity('event', ereignis);
             }
+        });
+    }
+
+    // Selbst gehostete Videos mit nativen Controls (seit 17.12.2026; Live-Demo auf
+    // agentic-ai.html): 'video-<data-video>' beim ersten Abspielen und
+    // 'video-<data-video>-ende' beim Ende, je einmal je Seitenaufruf. Bis dahin war der
+    // Start der Live-Demo ungemessen -- das iframe-Verfahren oben greift nur bei YouTube.
+    // Die Erklaervideos (.ev) melden sich selbst (erklaervideo.js), sonst zaehlte die
+    // stumme Vorschau als Start.
+    function wireEigeneVideos() {
+        document.querySelectorAll('video[data-video]').forEach(function (video) {
+            if (video.closest('.ev')) return;
+            var name = 'video-' + video.getAttribute('data-video');
+            var gestartet = false, beendet = false;
+            video.addEventListener('play', function () {
+                if (gestartet) return;
+                gestartet = true;
+                if (window.clarity) window.clarity('event', name);
+            });
+            video.addEventListener('ended', function () {
+                if (beendet) return;
+                beendet = true;
+                if (window.clarity) window.clarity('event', name + '-ende');
+            });
         });
     }
 
