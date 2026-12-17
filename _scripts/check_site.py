@@ -248,6 +248,14 @@ def main() -> int:
         for u in sorted(used - page_tokens):
             err(page, f"undefiniertes Token {u}")
 
+        # base.css Pflicht fuer jede Seite mit generiertem Layout (17.12.2026: leistungen.html
+        # und sicherheit.html luden sie nicht und trugen veraltete Kopien; aufgefallen erst,
+        # als ein neuer gemeinsamer Baustein dort ungestylt blieb).
+        # Ausnahme ausbildung.html: noindex, ohne Verweis, bewusst nicht migriert (README § Architektur).
+        if gen and (page in gen.PAGES or page in gen.PAGES_EN) and page != "ausbildung.html":
+            if not re.search(r'<link href="(?:\.\./)?assets/css/base\.css" rel="stylesheet">', html):
+                err(page, "laedt assets/css/base.css nicht -> <link> vor den <style>-Block setzen")
+
         # layout markers + generator sync
         if gen and (page in gen.PAGES or page in gen.PAGES_EN):
             for name, want in gen.expected_blocks(page).items():
