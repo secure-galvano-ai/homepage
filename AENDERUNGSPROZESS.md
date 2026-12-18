@@ -105,6 +105,12 @@ py _scripts/check_inhalt.py     # Metadaten, Überschriften, Marker, Dubletten, 
 englische im selben Commit nach — sonst Exit 1 mit den geänderten Zeilen als Diff. Der
 pre-commit des Repos tut dasselbe. Ablauf und Glossar: `README.md` § *Englische Fassung*.
 
+Seit 18.12.2026 bricht `check_site.py` auch ab bei **fremden Namen in Metadaten** (EXIF, XMP,
+IPTC, PDF-Info jeder ausgelieferten Bild- und PDF-Datei) und bei **internen Pfaden** (Rechner,
+SharePoint-Sync, private Bereiche des Instanz-Repos) in jeder Textdatei des Repos. Fremd
+erzeugte Bilder und PDFs vor dem Einchecken verlustfrei bereinigen:
+`py _scripts/metadaten.py bereinigen <datei>`; Tests: `py -m pytest _scripts/test_metadaten.py`.
+
 `check_inhalt.py` bricht ab bei: doppelten Titeln oder Descriptions, fehlendem canonical,
 mehr als einer H1, doppelt vergebenen Funnel-Markern, einem CTA ohne Marker, toten
 Ankern, Seiten außerhalb der Sitemap. Als Hinweis meldet es Längen außerhalb der

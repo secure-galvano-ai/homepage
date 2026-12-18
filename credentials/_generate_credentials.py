@@ -1,19 +1,21 @@
 """Render certificate pages from CV PDF into thumbnails + full-size JPGs.
 
-Source: Business Development/resources/credentials/20260512_Lebenslauf & Nachweise_Stefan Maier.pdf
+Source: the collected CV/certificates PDF. Its location is kept in the internal
+documentation, never in this public repo (self-audit 17.12.2026).
 Output: homepage/credentials/thumbs/<slug>.jpg (~600w) + homepage/credentials/full/<slug>.jpg (~1800w)
 
-Run: py homepage/credentials/_generate_credentials.py
+Run: py homepage/credentials/_generate_credentials.py <path-to-source.pdf>
+     (or set NACHWEISE_PDF instead of passing the path)
 """
 from __future__ import annotations
 
+import os
+import sys
 from pathlib import Path
 
 import fitz
 from PIL import Image, ImageStat
 
-ROOT = Path(__file__).resolve().parents[2]
-PDF_PATH = ROOT / "Business Development" / "resources" / "credentials" / "20260512_Lebenslauf & Nachweise_Stefan Maier.pdf"
 OUT_DIR = Path(__file__).resolve().parent
 THUMB_DIR = OUT_DIR / "thumbs"
 FULL_DIR = OUT_DIR / "full"
@@ -194,14 +196,18 @@ def render_page(page: fitz.Page, target_width: int) -> Image.Image:
 
 
 def main() -> None:
+    quelle = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("NACHWEISE_PDF", "")
+    if not quelle:
+        raise SystemExit("Source PDF missing: pass its path or set NACHWEISE_PDF")
+    pdf_path = Path(quelle)
+    if not pdf_path.exists():
+        raise FileNotFoundError(f"PDF not found: {pdf_path}")
+
     THUMB_DIR.mkdir(parents=True, exist_ok=True)
     FULL_DIR.mkdir(parents=True, exist_ok=True)
 
-    if not PDF_PATH.exists():
-        raise FileNotFoundError(f"PDF not found: {PDF_PATH}")
-
-    doc = fitz.open(str(PDF_PATH))
-    print(f"Source PDF: {PDF_PATH.name} ({len(doc)} pages)")
+    doc = fitz.open(str(pdf_path))
+    print(f"Source PDF: {len(doc)} pages")
 
     for page_num, slug, title, _subtitle, _year, category in CERTIFICATES:
         page = doc[page_num - 1]

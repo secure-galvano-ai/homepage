@@ -13,6 +13,8 @@ Checks (E = Error -> Exit 1, W = Warnung -> Exit 0):
   6. Interne Links / Assets  (href/src auf lokale Datei existiert)         E
   7. Transliterations-Reste  (ae/oe/ue in Sichttext, kuratierte Ausnahmen) W
   8. Sitemap <-> noindex     (Widerspruch in beide Richtungen, lastmod)    E/W
+  9. Oeffentliches Repo      (interne Doku, Angaben, Pfade in Textdateien) E
+ 10. Metadaten               (Personennamen in EXIF/XMP/IPTC/PDF-Info)     E
 
 Aufruf:
     py scripts/check_site.py            # alle Root-*.html
@@ -213,6 +215,30 @@ def marker_content(html: str, name: str):
 INTERN_PFADE = ("OPTIMIERUNG.md", "_doku", "werkzeug/aufgaben")
 INTERN_MUSTER = re.compile(
     r"admin\.microsoft\.com|my\.ionos\.|Kundennummer|Vertragsnummer|Tenant \*\*", re.I)
+# Seit 18.12.2026 (Selbstaudit 17.12.): Pfade in den Rechner und in die privaten Bereiche des
+# Instanz-Repos, in JEDER Textdatei (auch Skripte, Kommentare, _-Ordner - das Repo ist ganz
+# oeffentlich). Anlass: credentials/_generate_credentials.py nannte den Pfad zum Lebenslauf-PDF.
+# Erlaubt bleiben Verweise auf areas/brand, areas/homepage und areas/stammdaten.yaml.
+# Trenner: "/" oder "\" im Pfadtext, aber auch zusammengesetzt (ROOT / "a" / "b", join("a", "b")).
+_SEP = r"""(?:[\\/]|["']\s*[/,]\s*["'])"""
+INTERN_PFAD = re.compile(
+    rf"[A-Za-z]:{_SEP}Users{_SEP}|Desktop{_SEP}Coding{_SEP}|\S - Dokumente{_SEP}"
+    rf"|(?:Business Development|\bBD){_SEP}(?:resources|instanz|areas{_SEP}(?:compliance|buchhaltung|vertrieb))\b")
+TEXT_ENDUNGEN = {".py", ".md", ".html", ".txt", ".yml", ".yaml", ".js", ".css", ".json", ".xml"}
+
+
+def textdateien(root: Path) -> list[Path]:
+    """Was oeffentlich ist oder wird: getrackt plus neu, ohne .gitignore (dort lokal, z. B. _analytics)."""
+    import subprocess
+
+    try:
+        namen = subprocess.run(
+            ["git", "-C", str(root), "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+            capture_output=True, check=True).stdout.decode("utf-8").split("\0")
+        kandidaten = [root / n for n in namen if n]
+    except (OSError, subprocess.CalledProcessError):  # kein Git (z. B. Test-Ordner): alles
+        kandidaten = [p for p in root.rglob("*") if ".git" not in p.relative_to(root).parts]
+    return sorted(p for p in kandidaten if p.suffix.lower() in TEXT_ENDUNGEN and p.is_file())
 
 
 def check_oeffentlich() -> None:
@@ -222,6 +248,22 @@ def check_oeffentlich() -> None:
     for md in sorted(ROOT.glob("*.md")):
         for m in INTERN_MUSTER.finditer(md.read_text(encoding="utf-8")):
             err(md.name, f"interne Angabe '{m.group(0)}' -> gehoert in die interne Doku")
+    for datei in textdateien(ROOT):
+        text = datei.read_text(encoding="utf-8", errors="replace")
+        for m in INTERN_PFAD.finditer(text):
+            zeile = text.count("\n", 0, m.start()) + 1
+            err(datei.relative_to(ROOT).as_posix(),
+                f"interner Pfad '{m.group(0)}' (Zeile {zeile}) -> neutralisieren, Pfad in die interne Doku")
+
+
+# ---- Metadaten: keine fremden Namen in Bildern und PDFs ----------------------------------------
+# Seit 18.12.2026 (KERN §1 Vor dem Veroeffentlichen schwaerzen); Bereinigen: _scripts/metadaten.py.
+def check_metadaten() -> None:
+    sys.path.insert(0, str(ROOT / "_scripts"))
+    import metadaten
+
+    for rel, befund in metadaten.pruefen(ROOT):
+        err(rel, f"Metadaten {befund} -> py _scripts/metadaten.py bereinigen {rel}")
 
 
 # ---- main --------------------------------------------------------------------
@@ -321,6 +363,7 @@ def main() -> int:
     if not args:
         check_indexierung(gen)
         check_oeffentlich()
+        check_metadaten()
 
     # Englische Fassung gegen die deutsche (seit 12.10.2026). Hier eingebunden, damit
     # Gate 1 sie nicht vergessen kann -- Einzelheiten in check_englisch.py.
