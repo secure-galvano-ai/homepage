@@ -33,128 +33,137 @@ die Auswertungen.
 00:00:44.380 --> 00:00:47.520
 Sehen wir uns an, was gebaut wurde.
 
-00:00:53.110 --> 00:00:57.790
+00:00:49.140 --> 00:00:52.120
+Reiter 1: Anlagenübersicht.
+
+00:00:54.250 --> 00:00:58.930
 Die Linie Station für Station – genau so, wie
 sie beschrieben wurde.
 
-00:01:00.530 --> 00:01:04.025
+00:01:01.570 --> 00:01:05.065
 Je Prozessschritt: was dort typischerweise
 schiefgeht
 
-00:01:04.025 --> 00:01:06.530
+00:01:05.065 --> 00:01:07.570
 und woran man es in den Daten erkennt.
 
-00:01:14.110 --> 00:01:18.020
+00:01:11.000 --> 00:01:14.120
+Reiter 2: Chargen und Schichten.
+
+00:01:16.280 --> 00:01:20.190
 Wie viele Chargen je Tag und Schicht durch die
 Linie laufen.
 
-00:01:20.730 --> 00:01:26.490
+00:01:22.840 --> 00:01:28.600
 Die Schichten im direkten Vergleich: Chargen,
 Gutteile und das häufigste Fehlerbild.
 
-00:01:29.150 --> 00:01:32.286
+00:01:31.250 --> 00:01:34.386
 Welche Fehlerbilder in welcher Schicht auftreten
 
-00:01:32.286 --> 00:01:35.030
+00:01:34.386 --> 00:01:37.130
 – hier zeigt sich, wo man ansetzen sollte.
 
-00:01:36.980 --> 00:01:40.041
+00:01:38.540 --> 00:01:41.601
 Neuer Wunsch: Sie möchten alle Ursachen für zu
 
-00:01:40.041 --> 00:01:42.703
+00:01:41.601 --> 00:01:44.263
 dünne Zinkschicht auf einen Blick sehen.
 
-00:01:42.703 --> 00:01:48.160
+00:01:44.263 --> 00:01:49.720
 Lea baut dafür ein Ishikawa-Diagramm mit
 Risikobewertung und Datenspur je Ursache.
 
-00:01:52.700 --> 00:01:55.680
+00:01:52.060 --> 00:01:55.040
 Und so hat Lea den Wunsch umgesetzt.
 
-00:02:01.220 --> 00:02:04.934
+00:01:56.626 --> 00:01:59.246
+Reiter 3: Ishikawa.
+
+00:02:01.391 --> 00:02:05.105
 Alle möglichen Ursachen für zu dünne Zinkschicht
 auf einen
 
-00:02:04.934 --> 00:02:08.520
+00:02:05.105 --> 00:02:08.691
 Blick – geordnet nach Mensch, Maschine, Material
 und Co.
 
-00:02:11.170 --> 00:02:14.445
+00:02:11.329 --> 00:02:14.604
 Je Ursache: wie wahrscheinlich, wie folgenreich
 
-00:02:14.445 --> 00:02:17.650
+00:02:14.604 --> 00:02:17.809
 – und woran man sie in den Daten früh erkennt.
 
-00:02:19.080 --> 00:02:20.418
+00:02:19.280 --> 00:02:20.618
 Was bringt Ihnen das?
 
-00:02:20.418 --> 00:02:24.622
+00:02:20.618 --> 00:02:24.822
 Zuerst ein klares Zielbild für Ihren KI-Einsatz:
 Die Möglichkeiten
 
-00:02:24.622 --> 00:02:28.316
+00:02:24.822 --> 00:02:28.516
 erarbeiten wir gemeinsam in Workshops,
 datenschutzkonform.
 
-00:02:28.316 --> 00:02:32.138
+00:02:28.516 --> 00:02:32.338
 Dann erkennen Sie Abweichungen und Verschleiß
 früh – weniger
 
-00:02:32.138 --> 00:02:34.941
+00:02:32.338 --> 00:02:35.141
 fehlerhafte Teile, und Wartung wird planbar.
 
-00:02:34.941 --> 00:02:38.954
+00:02:35.141 --> 00:02:39.154
 Und Ihr Wissen bleibt im Haus: Ihre Daten
 verlassen den Betrieb
 
-00:02:38.954 --> 00:02:42.649
+00:02:39.154 --> 00:02:42.849
 nicht, und Routinearbeit übernimmt ein System
 wie Lea – so
 
-00:02:42.649 --> 00:02:45.770
+00:02:42.849 --> 00:02:45.970
 gewinnen Ihre Fachleute Zeit für das
 Wesentliche.
 
-00:02:47.160 --> 00:02:49.417
+00:02:47.360 --> 00:02:49.617
 Und wie geht es nach der Demo weiter?
 
-00:02:49.417 --> 00:02:53.686
+00:02:49.617 --> 00:02:53.886
 Im Workshop bilden wir am digitalen Zwilling
 Ihre Anlage ab, mit ihrer
 
-00:02:53.686 --> 00:02:57.956
+00:02:53.886 --> 00:02:58.156
 Anordnung und ihren Möglichkeiten, und
 erarbeiten gemeinsam ein klares
 
-00:02:57.956 --> 00:03:01.249
+00:02:58.156 --> 00:03:01.449
 Anforderungs- und Zielbild, das Sie am Ende
 freigeben.
 
-00:03:01.249 --> 00:03:05.762
+00:03:01.449 --> 00:03:05.962
 Danach lernt dasselbe System mit maschinellem
 Lernen aus den Prozessdaten,
 
-00:03:05.762 --> 00:03:10.032
+00:03:05.962 --> 00:03:10.232
 die Ihre Anlage ohnehin aufzeichnet, etwa für
 vorausschauende Qualität
 
-00:03:10.032 --> 00:03:14.362
+00:03:10.232 --> 00:03:14.562
 und vorausschauende Wartung – ohne Eingriff in
 die Steuerung und lokal,
 
-00:03:14.362 --> 00:03:17.717
+00:03:14.562 --> 00:03:17.917
 ohne dass Ihre Daten in eine öffentliche Cloud
 fließen.
 
-00:03:17.717 --> 00:03:20.766
+00:03:17.917 --> 00:03:20.966
 Die fertigen Auswertungen werden bei Ihnen vor
 Ort
 
-00:03:20.766 --> 00:03:23.450
+00:03:20.966 --> 00:03:23.650
 installiert und wachsen Schritt für Schritt.
 
-00:03:24.740 --> 00:03:27.623
+00:03:24.940 --> 00:03:27.823
 Was wäre für Sie noch interessant?
 
-00:03:27.623 --> 00:03:30.760
+00:03:27.823 --> 00:03:30.960
 Und wie sähe das mit Ihren Daten aus?

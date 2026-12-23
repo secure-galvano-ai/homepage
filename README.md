@@ -327,14 +327,17 @@ Vorschau `video-vorschau` (einmal je Seitenaufruf). **Englische Seiten bekommen 
 **Live-Demo-Video auf `agentic-ai.html`** *(Stefan, 15.12.2026)*: seit dem Abend desselben Tages
 direkt unter dem Kopf (`#video`, Aufbau oben), vorher beim Beispiel „Anlage beschreiben, Zwilling
 entsteht" (`#live-demo`, dort steht nur noch die Skizze) - die vertonte Serie „Verzinkung Musterfirma"
-V1 + V2 Ishikawa, Stimme Christoph (Azure). **Stand 16.12.2026 abends (Neubau nach OP-57 bis OP-60):**
-Serie neu gebaut (Fach 19:21-19:35, ohne die Reste „V3“/„Mail-Aktion“/Algorithmenname), Homepage-Fassung
-3:32 mit Live-Bau aus dem Bauprotokoll, darin zwei gesprochene Saetze und auf rund 12 s gerafft
-(`BD/areas/brand/videoprozess.md`), Untertitel `zwilling-live-demo.vtt`, Sprungmarken 0 / 21 / 96 / 138 s.
-Selbst gehostet als `assets/video/zwilling-live-demo.mp4` (720p, 5,3 MB, -14,2 LUFS; Kodierung einzig in
-`demo_video.py web`) mit `zwilling-live-demo-poster.webp` (Bild aus dem Live-Bau bei 37 s, ohne
-Algorithmennamen). Master `Demo-Video Homepage.mp4` und Workshop-Fassung `Demo-Video.mp4` im Serienordner
-`03_Live-Demo`. **Bewusst kein `.ev`:** das Video
+V1 + V2 Ishikawa, Stimme Christoph (Azure). **Stand 23.12.2026 (Neubau gegen den Videostandard,
+freigegeben Stefan 23.12., OP-179; Ausloeser: vier stumme Strecken 5,6-8,6 s im Video vom 16.12.):**
+Inhalt wie die Fassung vom 16.12. (Neubau nach OP-57 bis OP-60), jetzt ohne stumme Strecke ueber 5 s
+(laengste 4,8 s Titelkarte), die Stimme sagt die Reiterwechsel an; Homepage-Fassung 3:32 mit Live-Bau aus
+dem Bauprotokoll, auf rund 12 s gerafft (`BD/areas/brand/videoprozess.md`), Untertitel
+`zwilling-live-demo.vtt`, Sprungmarken 0 / 21 / 98 / 139 s.
+Selbst gehostet als `assets/video/zwilling-live-demo.mp4` (720p, 5,5 MB, -14,2 LUFS; Kodierung einzig in
+`demo_video.py web`) mit `zwilling-live-demo-poster.webp` (Bild aus dem Live-Bau, ohne
+Algorithmennamen). Master `20261223_Live-Demo Zwilling Homepage.mp4` samt `.vtt` in
+`06_Präsentationsmaterialien/Videos & Podcasts` (der vom 16.12. im Archiv daneben), Workshop-Fassung
+`20261216_Lea baut einen digitalen Zwilling live_Workshop-Fassung.mp4` ebendort. **Bewusst kein `.ev`:** das Video
 lebt vom Ton und ist dreieinhalb Minuten lang - keine stumme Vorschau, die die Datei vorab laedt, sondern
 natives `<video controls preload="none">` in der gemeinsamen Buehne `.demo-buehne`.
 Quelle: neue Demo-Serie ueber das Fach (`Typ: Demo`, `Video: ja`); Schnitt, Stimme und Web-Kodierung
@@ -350,8 +353,9 @@ die `data-t` nachziehen** (Stellen: Auftrag = 0, Lea baut = Beginn Live-Aufbau, 
 Marke Version 2, Nutzen = Marke „Ihr Mehrwert“; Zeiten: `demo_video.py web` meldet die Sprungmarken).
 **Untertitel** *(OP-60)*: `<track kind="subtitles" srclang="de" label="Deutsch">` auf die `.vtt`,
 die `demo_video.py web` neben das Video legt - bei jedem neuen Video **ohne `default`** (beim Start
-aus, nie eingebrannt; Regel: Videoprozess § 1 Punkt 2). Ausnahme Bestand: `zwilling-live-demo` vom
-16.12.2026 behaelt `default` (Stefan 16.12.2026: bleibt, wie es ist). Schalter: Zeile entfernen.
+aus, nie eingebrannt; Regel: Videoprozess § 1 Punkt 2); seit dem Tausch 23.12.2026 auch
+`zwilling-live-demo` (die Bestandsausnahme mit `default` galt nur fuer das Video vom 16.12.). Schalter:
+Zeile entfernen.
 
 **Der Einseiter zum Weiterleiten** *(02.09.2026)*: `docs/anwendung-ueberblick.pdf`, verlinkt
 **unter den drei Punkten**, bewusst **nicht** als Nebenweg unter dem CTA — dort konkurrierte er mit
