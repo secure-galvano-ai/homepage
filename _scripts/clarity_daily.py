@@ -22,6 +22,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta
@@ -91,8 +92,7 @@ def abrufen(token: str, dimensions: list[str], tage: int = 1) -> list[dict]:
         headers={"Authorization": f"Bearer {token}"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=30) as antwort:
-            return json.loads(antwort.read().decode("utf-8"))
+        return _mit_netzgeduld(req)
     except urllib.error.HTTPError as fehler:
         if fehler.code == 429:
             # Tageskontingent erschoepft. Kein Retry -- ein Wiederholungsversuch
@@ -102,6 +102,28 @@ def abrufen(token: str, dimensions: list[str], tage: int = 1) -> list[dict]:
         if fehler.code == 401:
             sys.exit("Token abgelehnt (HTTP 401). Neues Token in Clarity erzeugen.")
         raise
+
+
+# Anlass 24.12.2026: Der Lauf nach dem Aufwachen (09:36) scheiterte an "The handshake operation
+# timed out" -- das WLAN stand noch nicht. Ein ausgefallener Tag ist danach nur noch als markierte
+# 3-Tage-Summe zu haben, deshalb wartet der Lauf auf das Netz. Wiederholt werden nur Netzfehler
+# ohne HTTP-Antwort: die verbrauchen kein Tageskontingent (HTTPError ist Unterklasse von URLError
+# und wird vorher durchgereicht).
+NETZ_PAUSEN_S = (30, 60, 120)
+
+
+def _mit_netzgeduld(req: urllib.request.Request, pausen=NETZ_PAUSEN_S, schlafen=time.sleep):
+    for pause in (*pausen, None):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as antwort:
+                return json.loads(antwort.read().decode("utf-8"))
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if pause is None:
+                raise
+            schlafen(pause)
+    raise AssertionError("unerreichbar")
 
 
 def bereits_vorhanden() -> set[str]:
